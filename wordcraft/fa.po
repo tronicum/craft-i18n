@@ -28,8 +28,17 @@ msgstr "(تصویر یا شیء)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "۰ کاراکتر یا بیشتر"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "۱. محدودیت‌های قالب‌بندی"
@@ -37,8 +46,17 @@ msgstr "۱. محدودیت‌های قالب‌بندی"
 msgid "1.5 Line Spacing"
 msgstr "فاصلهٔ خط ۱٫۵"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "فاصلهٔ یک‌چهارم Em"
+
+msgid "100%"
+msgstr ""
+
+msgid "1×"
+msgstr ""
 
 msgid "1×2 Empty Matrix"
 msgstr "ماتریس خالی ۱×۲"
@@ -82,6 +100,9 @@ msgstr "سه‌بعدی"
 msgid "3. Start enforcement"
 msgstr "۳. آغاز اعمال محدودیت"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "ماتریس خالی ۳×۱"
 
@@ -103,6 +124,38 @@ msgstr "<< کمتر"
 msgid "<< Remove"
 msgstr "<< حذف"
 
+msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
+msgstr ""
+
+msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
+msgstr ""
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "a diagram holds at most {MAX_ITEMS} items"
+msgstr ""
+
 msgid "a drawing canvas can't be ungrouped"
 msgstr "بوم ترسیم را نمی‌توان از گروه خارج کرد"
 
@@ -118,8 +171,14 @@ msgstr "یک واژه‌پرداز آزاد و متن‌باز که از صفر 
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "گروهی که جوهر Word دارد هنوز نمی‌تواند از گروه خارج شود"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "یک فیلد ادغام نامه"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "یک دنبالهٔ شماره‌دار (شکل‌ها، جدول‌ها…)"
@@ -127,8 +186,23 @@ msgstr "یک دنبالهٔ شماره‌دار (شکل‌ها، جدول‌ها
 msgid "A password is required to open this document."
 msgstr "برای باز کردن این سند به گذرواژه نیاز است."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
+msgid "a shape inside a drawing canvas is placed by the canvas"
+msgstr ""
+
 msgid "A table of contents"
 msgstr "یک فهرست مطالب"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "A window for “{name}” could not be opened, so that document has no window."
+msgstr ""
 
 msgid "A xor B"
 msgstr "A xor B"
@@ -147,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "دربارهٔ WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "بالای نمودار"
@@ -190,8 +267,14 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "پذیرفتن این تغییر"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "بازدید در"
+
+msgid "Accessibility findings"
+msgstr ""
 
 msgid "Accessibility Pane"
 msgstr "پنجرهٔ دسترس‌پذیری"
@@ -214,11 +297,17 @@ msgstr "افزودن زبان…"
 msgid "Add a period with double-space"
 msgstr ""
 
+msgid "Add a reply"
+msgstr ""
+
 msgid "Add a Table"
 msgstr "افزودن جدول"
 
 msgid "Add at least one field."
 msgstr "حداقل یک فیلد اضافه کنید."
+
+msgid "Add Blank Paragraphs Between"
+msgstr ""
 
 msgid "Add Chart Element"
 msgstr "افزودن عنصر نمودار"
@@ -240,6 +329,9 @@ msgstr "افزودن شماره‌گذاری خط"
 
 msgid "Add New Source…"
 msgstr "افزودن منبع جدید…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "افزودن شیء به انتخاب"
@@ -289,6 +381,12 @@ msgstr "افزودن به گالری سبک"
 msgid "Add whether it is above or below"
 msgstr "افزودن اینکه بالا است یا پایین"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "افزودن/ویرایش\nکتاب‌نامه"
 
@@ -322,11 +420,20 @@ msgstr "بلوک نشانی"
 msgid "Address labels"
 msgstr "برچسب‌های نشانی"
 
+msgid "Address part"
+msgstr ""
+
+msgid "Address parts"
+msgstr ""
+
 msgid "Address:"
 msgstr "نشانی:"
 
 msgid "Address\nBlock"
 msgstr "بلوک\nنشانی"
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
 
 msgid "Advanced Find"
 msgstr "جست‌وجوی پیشرفته"
@@ -340,11 +447,38 @@ msgstr ""
 msgid "Afrikaans"
 msgstr "آفریکانس"
 
+msgid "After"
+msgstr ""
+
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "پس از:"
 
 msgid "Agents"
 msgstr "عامل‌ها"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
+
+msgid "Agents can't open or save files: there is no agent folder. Choose one below."
+msgstr ""
+
+msgid "Agents can't open or save files: {error}"
+msgstr ""
 
 msgid "Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not."
 msgstr ""
@@ -353,6 +487,12 @@ msgid "Ah, Latin. The language of deadlines."
 msgstr ""
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
+msgstr ""
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
 msgstr ""
 
 msgid "Albanian"
@@ -400,10 +540,16 @@ msgstr "همهٔ حاشیه‌ها"
 msgid "All caps"
 msgstr "همه حروف بزرگ"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "همهٔ فرمان‌ها"
 
 msgid "All documents based on the Normal template?"
+msgstr ""
+
+msgid "All done. We made {n} replacements."
 msgstr ""
 
 msgid "All Fonts"
@@ -418,11 +564,20 @@ msgstr "همهٔ نشانه‌گذاری"
 msgid "All pages in the range"
 msgstr "همهٔ صفحه‌های محدوده"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "همهٔ مجموعه‌های نماد"
 
 msgid "All system fonts are already available."
 msgstr "همهٔ قلم‌های سیستم از قبل در دسترس‌اند."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "اجازه دادن به نشانه‌گذاری آویزان"
@@ -460,6 +615,15 @@ msgstr ""
 msgid "An installed Language pack is used after this folder."
 msgstr "بستهٔ زبان نصب‌شده پس از این پوشه استفاده می‌شود."
 
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
+
 msgid "And"
 msgstr "و"
 
@@ -477,6 +641,9 @@ msgstr "آنگولا"
 
 msgid "Animate the caret (it glides and fades)"
 msgstr "جان‌بخشی به نشانگر (می‌سُرد و محو می‌شود)"
+
+msgid "Animation effects are turned off because the window is drawn using software rendering."
+msgstr ""
 
 msgid "Animation effects:"
 msgstr "جلوه‌های پویانمایی:"
@@ -505,8 +672,17 @@ msgstr "هر رقم"
 msgid "Any field"
 msgstr "هر فیلد"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "هر حرف"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "هر کسی می‌تواند این سند را باز کند. برای خصوصی نگه‌داشتن آن، با گذرواژه رمزگذاری کنید."
@@ -516,6 +692,9 @@ msgstr "هر کسی که سند را باز کند به این گذرواژه ن
 
 msgid "APA"
 msgstr "APA"
+
+msgid "Applies the next time WordCraft starts."
+msgstr ""
 
 msgid "Apply as you type"
 msgstr "اعمال هم‌زمان با تایپ"
@@ -531,6 +710,9 @@ msgstr "اعمال سبک"
 
 msgid "Apply Styles"
 msgstr "اعمال سبک‌ها"
+
+msgid "Apply to the whole document"
+msgstr ""
 
 msgid "Arabic"
 msgstr "عربی"
@@ -551,8 +733,17 @@ msgstr "آرژانتین"
 msgid "Armenian"
 msgstr "ارمنی"
 
+msgid "Around"
+msgstr ""
+
+msgid "Arrange All"
+msgstr ""
+
 msgid "Arrange\nAll"
 msgstr "چیدن\nهمه"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "مقالهٔ I."
@@ -575,10 +766,16 @@ msgstr "قلم متن آسیایی:"
 msgid "Asian Typography"
 msgstr "حروف‌چینی آسیایی"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr ""
 
 msgid "Assistant Suggestions"
+msgstr ""
+
+msgid "At"
 msgstr ""
 
 msgid "At least"
@@ -607,6 +804,9 @@ msgstr "اتریش"
 
 msgid "Auto orientation"
 msgstr "جهت‌گیری خودکار"
+
+msgid "Auto-Collapse Iconic Panels"
+msgstr ""
 
 msgid "AutoCorrect"
 msgstr "تصحیح خودکار"
@@ -668,6 +868,9 @@ msgstr "افزودن خودکار واژه‌ها به فهرست (حرف اول
 msgid "Automatically add words to list (INitial CAps)"
 msgstr "افزودن خودکار واژه‌ها به فهرست (حروف بزرگ ابتدایی)"
 
+msgid "Automatically as you type"
+msgstr ""
+
 msgid "Automatically hyphenate document"
 msgstr "خط‌تیره‌گذاری خودکار سند"
 
@@ -703,6 +906,18 @@ msgstr "B4 (JIS)   ۱۰٫۱۲\" × ۱۴٫۳۳\""
 
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   ۷٫۱۷\" × ۱۰٫۱۲\""
+
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
 
 msgid "Balloons"
 msgstr "حباب‌ها"
@@ -749,6 +964,12 @@ msgstr "ون پایه"
 msgid "Bayes' rule"
 msgstr "قاعدهٔ بیز"
 
+msgid "Before"
+msgstr ""
+
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "پیش از:"
 
@@ -773,6 +994,9 @@ msgstr "زیر متن"
 msgid "Below the item"
 msgstr "زیر مورد"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "میان"
 
@@ -791,6 +1015,9 @@ msgstr "ضریب دوجمله‌ای با کروشه‌های زاویه‌دا�
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "بازکردن دوجمله‌ای (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "خالی"
 
@@ -802,6 +1029,9 @@ msgstr "سند خالی"
 
 msgid "Blank Page"
 msgstr "صفحهٔ خالی"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "مسدودکردن\nنویسندگان"
@@ -830,6 +1060,9 @@ msgstr "عنوان کتاب"
 msgid "Book title"
 msgstr "عنوان کتاب"
 
+msgid "Booklets: duplex on the short edge. Blank pages are added at the end."
+msgstr ""
+
 msgid "Bookmark"
 msgstr "نشانک"
 
@@ -838,6 +1071,9 @@ msgstr "نام نشانک:"
 
 msgid "Bookmark text"
 msgstr "متن نشانک"
+
+msgid "Bookmark:"
+msgstr ""
 
 msgid "Bookmarks"
 msgstr "نشانک‌ها"
@@ -857,6 +1093,9 @@ msgstr "حاشیه‌ها و سایه‌اندازی"
 msgid "Borders and Shading…"
 msgstr "حاشیه‌ها و سایه‌اندازی…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "بوسنی و هرزگوین"
 
@@ -869,6 +1108,9 @@ msgstr "هر دو طرف"
 msgid "Bottom Border"
 msgstr "حاشیهٔ پایین"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "خانهٔ پایین چپ"
 
@@ -877,6 +1119,9 @@ msgstr "حاشیهٔ پایین"
 
 msgid "Bottom of Page"
 msgstr "پایین صفحه"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "خانهٔ پایین راست"
@@ -950,14 +1195,23 @@ msgstr "سبک‌های توکار حذف‌شدنی نیستند."
 msgid "Bulgarian"
 msgstr "بلغاری"
 
+msgid "Bullet character"
+msgstr ""
+
 msgid "Bullet Library"
 msgstr "کتابخانهٔ گلوله"
 
 msgid "Bullets"
 msgstr "گلوله‌ها"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "بر پایهٔ نویسنده"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "کیپ‌ورد"
@@ -980,8 +1234,23 @@ msgstr "در سطر اول نمی‌توان تقسیم کرد"
 msgid "Canada"
 msgstr "کانادا"
 
+msgid "Cancel printing"
+msgstr ""
+
+msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "عضو بوم"
+
+msgid "Cap type"
+msgstr ""
 
 msgid "Capitalize Each Word"
 msgstr "بزرگ‌کردن حرف اول هر واژه"
@@ -997,6 +1266,9 @@ msgstr "بزرگ‌کردن نام روزها"
 
 msgid "Capitalize the first word of a sentence"
 msgstr "بزرگ‌کردن واژهٔ اول جمله"
+
+msgid "Caps Only"
+msgstr ""
 
 msgid "Caption Numbering"
 msgstr "شماره‌گذاری عنوان"
@@ -1016,8 +1288,14 @@ msgstr ""
 msgid "Caret Character"
 msgstr "کاراکتر نشانگر"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "تغییرات حالت حروف"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "حالت‌ها (سه شرط)"
@@ -1058,8 +1336,20 @@ msgstr "حاشیه‌های\nخانه"
 msgid "Center Glow"
 msgstr "درخشش مرکزی"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "وسط‌چین به‌عنوان گروه"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "تغییر نوع نمودار"
@@ -1124,7 +1414,13 @@ msgstr "تغییر به سطح ۸"
 msgid "Change to Level 9"
 msgstr "تغییر به سطح ۹"
 
+msgid "Change to Level {n}"
+msgstr ""
+
 msgid "Change to:"
+msgstr ""
+
+msgid "Change view"
 msgstr ""
 
 msgid "Change\nChart Type"
@@ -1187,11 +1483,17 @@ msgstr "کاراکترها (بدون فاصله)"
 msgid "Characters (with spaces)"
 msgstr "کاراکترها (با فاصله)"
 
+msgid "Characters per line"
+msgstr ""
+
 msgid "Characters per line:"
 msgstr "کاراکتر در هر خط:"
 
 msgid "Chart"
 msgstr "نمودار"
+
+msgid "Chart data"
+msgstr ""
 
 msgid "Chart Design"
 msgstr "طراحی نمودار"
@@ -1202,6 +1504,9 @@ msgstr "چیدمان‌های نمودار"
 msgid "Chart Title"
 msgstr "عنوان نمودار"
 
+msgid "Chart types"
+msgstr ""
+
 msgid "charts and diagrams can't be moved or resized yet"
 msgstr "نمودارها و ترسیم‌ها هنوز جابه‌جا یا تغییر اندازه نمی‌شوند"
 
@@ -1210,6 +1515,12 @@ msgstr "بررسی"
 
 msgid "Check Accessibility"
 msgstr "بررسی دسترس‌پذیری"
+
+msgid "Check Again"
+msgstr ""
+
+msgid "Check box"
+msgstr ""
 
 msgid "Check Box Content Control"
 msgstr "کنترل محتوای کادر انتخابی"
@@ -1223,6 +1534,9 @@ msgstr "بررسی خطاها"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "بررسی املا هم‌زمان با تایپ"
 
@@ -1232,6 +1546,9 @@ msgstr "بررسی املا هم‌زمان با تایپ"
 msgid "Check\nAccessibility"
 msgstr "بررسی\nدسترس‌پذیری"
 
+msgid "Checked"
+msgstr ""
+
 msgid "Checked styles are allowed:"
 msgstr "سبک‌های تیک‌خورده مجازند:"
 
@@ -1239,6 +1556,9 @@ msgid "Checked symbol"
 msgstr "نماد تیک‌خورده"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1268,6 +1588,15 @@ msgstr "یک فرمان انتخاب کنید"
 msgid "Choose a shortcut"
 msgstr "یک میان‌بر انتخاب کنید"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose date"
+msgstr ""
+
+msgid "Choose item"
+msgstr ""
+
 msgid "Choose List Item"
 msgstr "انتخاب مورد فهرست"
 
@@ -1285,6 +1614,9 @@ msgstr "به‌علاوهٔ دایره‌وار"
 
 msgid "Circled Times"
 msgstr "ضرب دایره‌وار"
+
+msgid "Citation Provider"
+msgstr ""
 
 msgid "Citation Style"
 msgstr "سبک ارجاع"
@@ -1307,8 +1639,17 @@ msgstr "پاک‌کردن سبک کاراکتر"
 msgid "Clear Formatting Level"
 msgstr "پاک‌کردن سطح قالب‌بندی"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "پاک‌کردن قالب‌بندی پاراگراف"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "برای ادغام، روی حاشیهٔ میان دو خانه کلیک کنید. Esc توقف می‌دهد."
@@ -1322,6 +1663,9 @@ msgstr "برای ویرایش روی سطح کلیک کنید:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "روی جعبهٔ متن خالی که متن باید در آن ادامه یابد کلیک کنید (Esc لغو می‌کند)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "برای بازگشت به درج‌کردن کلیک کنید"
 
@@ -1333,6 +1677,9 @@ msgstr "موارد کلیپ‌بورد"
 
 msgid "Clipboard Pane"
 msgstr "پنجرهٔ کلیپ‌بورد"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1349,6 +1696,21 @@ msgstr "بستن نمای رئوس"
 msgid "Close Outline\nView"
 msgstr "بستن نمای\nرئوس"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
+msgid "Close\nOutline View"
+msgstr ""
+
 msgid "Clustered Bar"
 msgstr "میله‌ای خوشه‌ای"
 
@@ -1361,8 +1723,29 @@ msgstr "سانتی‌متر"
 msgid "Col #:"
 msgstr "ستون #:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "جمع‌کردن انتخاب"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "ترتیب‌دادن نسخه‌ها"
@@ -1382,6 +1765,9 @@ msgstr "مدل رنگ:"
 msgid "Color only"
 msgstr "فقط رنگ"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "رنگ: {color}"
 
@@ -1393,6 +1779,9 @@ msgstr "ستون"
 
 msgid "Column Break"
 msgstr "شکست ستون"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "انتخاب ستون"
@@ -1415,11 +1804,17 @@ msgstr "فرمان‌ها"
 msgid "Commas"
 msgstr "ویرگول‌ها"
 
+msgid "Comment edits paused. Reopen the comment with the draft."
+msgstr ""
+
 msgid "Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text."
 msgstr "نظرها کنار هر صفحه و تغییرات ردیابی‌شده در PDF‌ها، چاپ‌ها و تصاویر؛ فهرست نظرها در پایان صفحه‌های وب، Markdown و متن."
 
 msgid "Comments Pane"
 msgstr "پنجرهٔ نظرها"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "اشیای تأکیدی رایج"
@@ -1472,6 +1867,9 @@ msgstr "مقایسه با فایل دیگر به اپ رومیزی نیاز دا
 msgid "Comparison settings"
 msgstr "تنظیمات مقایسه"
 
+msgid "Completed"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "فشرده‌سازی تصاویر"
 
@@ -1493,6 +1891,9 @@ msgstr "تأیید گذرواژه:"
 msgid "Connect Shapes"
 msgstr "اتصال شکل‌ها"
 
+msgid "Connection sites"
+msgstr ""
+
 msgid "Container Title"
 msgstr "عنوان ظرف"
 
@@ -1501,6 +1902,9 @@ msgstr "کنترل محتوا در انتخاب"
 
 msgid "Content Control Properties"
 msgstr "ویژگی‌های کنترل محتوا"
+
+msgid "Content controls"
+msgstr ""
 
 msgid "Contents can't be edited"
 msgstr "محتوا ویرایش‌شدنی نیست"
@@ -1511,6 +1915,12 @@ msgstr "زمینه"
 msgctxt "numerals"
 msgid "Context"
 msgstr "زمینه"
+
+msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual Tabs"
+msgstr ""
 
 msgid "Continue from previous section"
 msgstr "ادامه از بخش پیشین"
@@ -1536,6 +1946,9 @@ msgstr "انتگرال خطی با حدود انباشته"
 msgid "Contour Integrals"
 msgstr "انتگرال‌های خطی"
 
+msgid "Control Port"
+msgstr ""
+
 msgid "Controls"
 msgstr "کنترل‌ها"
 
@@ -1545,8 +1958,17 @@ msgstr "تبدیل‌ها"
 msgid "Convert between built-up and linear form"
 msgstr "تبدیل میان شکل ساخته‌شده و خطی"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "تبدیل یادداشت‌ها"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "تبدیل متن به جدول"
@@ -1580,6 +2002,9 @@ msgstr "رونوشتی از متنی که نشانک علامت‌گذاری م�
 
 msgid "Copy Styles"
 msgstr "رونوشت سبک‌ها"
+
+msgid "Copy text"
+msgstr ""
 
 msgid "Copy to"
 msgstr "رونوشت به"
@@ -1617,6 +2042,9 @@ msgstr "تابع کتانژانت"
 msgid "Could not check for updates:\n{error}"
 msgstr ""
 
+msgid "Could not save the preferences: {error}"
+msgstr ""
+
 msgid "Couldn't download {name}: {error}"
 msgstr "دانلود {name} ناموفق بود: {error}"
 
@@ -1626,13 +2054,22 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "تعیین WordCraft به‌عنوان پیش‌فرض ناموفق بود: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "باز کردن {path} ناموفق بود: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
+msgstr ""
+
+msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
@@ -1646,6 +2083,9 @@ msgstr "شمارش بر پایهٔ:"
 
 msgid "Count words in text boxes and notes"
 msgstr "شمارش واژه‌ها در جعبه‌های متن و یادداشت‌ها"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "لقب"
@@ -1668,11 +2108,20 @@ msgstr "ساختن نگاره"
 msgid "Create Link"
 msgstr "ساختن پیوند"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "ساختن سبک جدید"
 
 msgid "Create Source"
 msgstr "ساختن منبع"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "کروات"
@@ -1682,6 +2131,9 @@ msgstr "برش روی صفحه فقط روی تصاویر چرخش‌نیافت�
 
 msgid "Cross-reference"
 msgstr "ارجاع متقابل"
+
+msgid "Cross-reference text:"
+msgstr ""
 
 msgid "Cross-reference:"
 msgstr "ارجاع متقابل:"
@@ -1739,6 +2191,9 @@ msgstr "حاشیه‌های سفارشی…"
 
 msgid "Custom mark:"
 msgstr "نشان سفارشی:"
+
+msgid "Custom Properties"
+msgstr ""
 
 msgid "Custom range"
 msgstr "محدودهٔ سفارشی"
@@ -1812,6 +2267,9 @@ msgstr "تیره‌تر −۲۰٪"
 msgid "Darkroom"
 msgstr "تاریک‌خانه"
 
+msgid "Dash type"
+msgstr ""
+
 msgid "Data Labels"
 msgstr "برچسب‌های داده"
 
@@ -1827,11 +2285,23 @@ msgstr "کنترل محتوای انتخابگر تاریخ"
 msgid "Day"
 msgstr "روز"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "اعشاری"
 
+msgid "Decorative"
+msgstr ""
+
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "اشیای تزئینی فقط جذابیت بصری می‌افزایند: صفحه‌خوان‌ها از آن‌ها می‌گذرند."
+
+msgid "Decorative Text"
+msgstr ""
+
+msgid "Decorative Text Styles"
+msgstr ""
 
 msgid "Decrease Indent"
 msgstr "کاهش تورفتگی"
@@ -1839,7 +2309,19 @@ msgstr "کاهش تورفتگی"
 msgid "Deep"
 msgstr "عمیق"
 
+msgid "Default (field language)"
+msgstr ""
+
+msgid "Default font"
+msgstr ""
+
+msgid "Default format saved."
+msgstr ""
+
 msgid "Default formatting"
+msgstr ""
+
+msgid "Default local file location:"
 msgstr ""
 
 msgid "Default Paragraph Font"
@@ -1850,6 +2332,9 @@ msgstr "ایستگاه‌های تب پیش‌فرض:"
 
 msgid "Define New Bullet"
 msgstr "تعریف گلولهٔ جدید"
+
+msgid "Define New Bullet…"
+msgstr ""
 
 msgid "Define New Multilevel List"
 msgstr "تعریف فهرست چندسطحی جدید"
@@ -1863,11 +2348,26 @@ msgstr "تعریف قالب شمارهٔ جدید"
 msgid "Deflate"
 msgstr "تُخلیه"
 
+msgid "Degrees"
+msgstr ""
+
+msgid "Delete All Comments in Document"
+msgstr ""
+
+msgid "Delete All Resolved Comments"
+msgstr ""
+
 msgid "Delete Around Caret in Equation"
 msgstr "حذف پیرامون نشانگر در معادله"
 
 msgid "Delete Back in Equation"
 msgstr "حذف به عقب در معادله"
+
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
 
 msgid "Delete Bookmark"
 msgstr "حذف نشانک"
@@ -1884,6 +2384,9 @@ msgstr "حذف ستون‌ها"
 msgid "Delete Comment"
 msgstr "حذف نظر"
 
+msgid "Delete Current State"
+msgstr ""
+
 msgid "Delete in Equation"
 msgstr "حذف در معادله"
 
@@ -1892,6 +2395,9 @@ msgstr "حذف برچسب"
 
 msgid "Delete Next Word"
 msgstr "حذف واژهٔ بعدی"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "حذف واژهٔ پیشین"
@@ -1926,6 +2432,9 @@ msgstr "تنزل"
 msgid "Demote to Body Text"
 msgstr "تنزل به متن بدنه"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "مشتق به‌صورت حد"
 
@@ -1947,6 +2456,9 @@ msgstr "جداکردن قالب"
 msgid "Detect language automatically"
 msgstr "تشخیص خودکار زبان"
 
+msgid "Devanagari"
+msgstr ""
+
 msgid "Developer"
 msgstr "توسعه‌دهنده"
 
@@ -1956,6 +2468,15 @@ msgstr "ساخت توسعه"
 msgid "Diagonal Dots"
 msgstr "نقطه‌های مورب"
 
+msgid "Diagram"
+msgstr ""
+
+msgid "Diagram Design"
+msgstr ""
+
+msgid "Diagram Styles"
+msgstr ""
+
 msgid "Dictate"
 msgstr "دیکته"
 
@@ -1964,6 +2485,9 @@ msgstr "واژه‌نامه‌ها"
 
 msgid "Dictionaries folder:"
 msgstr "پوشهٔ واژه‌نامه‌ها:"
+
+msgid "Dictionary file:"
+msgstr ""
 
 msgid "Dictionary files"
 msgstr "پرونده‌های واژه‌نامه"
@@ -1995,6 +2519,9 @@ msgstr "قالب‌بندی مستقیم"
 msgid "Directory"
 msgstr "پوشه"
 
+msgid "Discard recovery copy"
+msgstr ""
+
 msgid "Discard the recovery copy of {name}?"
 msgstr "نسخهٔ بازیابی {name} دور انداخته شود؟"
 
@@ -2006,6 +2533,9 @@ msgstr "انجمن Discord"
 
 msgid "Display for Review"
 msgstr "نمایش برای مرور"
+
+msgid "Display server:"
+msgstr ""
 
 msgid "Display text"
 msgstr "متن نمایش"
@@ -2052,8 +2582,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "پایان سند"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "قالب‌بندی سند"
@@ -2067,11 +2606,20 @@ msgstr "اطلاعات سند"
 msgid "Document name"
 msgstr "نام سند"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "ویژگی سند"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "آغاز سند"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "قالب سند:"
@@ -2109,7 +2657,16 @@ msgstr "خط‌تیره نکن"
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "ارجاع‌ها و کتاب‌نامه‌های Zotero، Mendeley یا EndNote را نخوان"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
+msgstr ""
+
+msgid "Don't show this again"
 msgstr ""
 
 msgid "Dot dash"
@@ -2190,6 +2747,9 @@ msgstr "دونات"
 msgid "Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads."
 msgstr ""
 
+msgid "Download the font. If it comes as a .zip file, unpack it."
+msgstr ""
+
 msgid "Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub."
 msgstr "بارگیری خاموش است. با کلیک روی «افزودن زبان…» یا «نصب» روشن می‌شود: آن‌گاه WordCraft بسته‌های زبان و قلم‌ها را از GitHub بارگیری می‌کند."
 
@@ -2204,6 +2764,12 @@ msgstr "پیش‌نویس"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "برای کشیدن جدول یک مستطیل بکشید، یا برای تقسیم خانه‌ها خطی روی آن‌ها بکشید. Esc توقف می‌دهد."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "ترسیم جوهر"
@@ -2244,13 +2810,25 @@ msgstr "افتاده"
 msgid "Drops all formatting and pastes plain text."
 msgstr "همهٔ قالب‌بندی را رها می‌کند و متن ساده می‌چسباند."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "هلندی، Nederlands یا nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "پیام‌های ایمیل"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
 msgstr ""
 
 msgid "Ecuador"
@@ -2279,6 +2857,9 @@ msgstr "ویرایش پاصفحه"
 
 msgid "Edit Header"
 msgstr "ویرایش سرصفحه"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "ویرایش سندهای تکی…"
@@ -2340,6 +2921,9 @@ msgstr "رابط آرنجی"
 msgid "Emphasis"
 msgstr "تأکید"
 
+msgid "Emphasis Mark"
+msgstr ""
+
 msgid "Empty Matrices"
 msgstr "ماتریس‌های خالی"
 
@@ -2355,6 +2939,9 @@ msgstr "رمزگذاری با گذرواژه"
 msgid "Encrypt with Password…"
 msgstr "رمزگذاری با گذرواژه…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "پایان سند"
 
@@ -2363,6 +2950,9 @@ msgstr "پایان بخش"
 
 msgid "End of Word"
 msgstr "پایان کلمه"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "ارجاع پانویس پایان"
@@ -2469,6 +3059,9 @@ msgstr "مساوی:"
 msgid "Equation"
 msgstr "معادله"
 
+msgid "Equation frame"
+msgstr ""
+
 msgid "Equation Gallery"
 msgstr "گالری معادله"
 
@@ -2481,14 +3074,26 @@ msgstr "شمارهٔ معادله"
 msgid "Equation Options"
 msgstr "گزینه‌های معادله"
 
+msgid "Equation options"
+msgstr ""
+
 msgid "Equatorial Guinea"
 msgstr "گینهٔ استوایی"
 
 msgid "Erase Ink"
 msgstr "پاک‌کردن جوهر"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "خطاها ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "اسپرانتو"
@@ -2532,14 +3137,41 @@ msgstr "استثناها (اختیاری)"
 msgid "Exceptions…"
 msgstr "استثناها…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   ۷٫۲۵\" × ۱۰٫۵۰\""
 
 msgid "Existing File or Web Page"
 msgstr "فایل موجود یا صفحهٔ وب"
 
+msgid "Exit Focus"
+msgstr ""
+
+msgid "Exit Focus (Esc)"
+msgstr ""
+
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "باز یا جمع‌کردن سرتیتر"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "نمایی"
@@ -2562,13 +3194,31 @@ msgstr "گسترش انتخاب بر حسب واحدها"
 msgid "Extra space"
 msgstr "فاصلهٔ اضافی"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
+msgstr ""
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
+
+msgid "Field Code"
 msgstr ""
 
 msgid "Field code:"
@@ -2576,6 +3226,9 @@ msgstr "کد فیلد:"
 
 msgid "Field Codes"
 msgstr "کدهای فیلد"
+
+msgid "Field codes"
+msgstr ""
 
 msgid "Field codes:"
 msgstr "کدهای فیلد:"
@@ -2601,6 +3254,9 @@ msgstr "فیلد…"
 msgid "Figure"
 msgstr "شکل"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "مکان‌های فایل"
 
@@ -2610,8 +3266,14 @@ msgstr "نام فایل:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "فایل › جدید قالب‌های .dotx و .dotm را اینجا زیر شخصی فهرست می‌کند؛ «ذخیره به‌عنوان قالب Word» از اینجا آغاز می‌شود."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "رنگ پُرکننده:"
@@ -2625,8 +3287,20 @@ msgstr "فیلم"
 msgid "Filter and Sort"
 msgstr "پالایش و مرتب‌سازی"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "پالایش گیرندگان"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "یافتن در فهرست:"
@@ -2634,11 +3308,17 @@ msgstr "یافتن در فهرست:"
 msgid "Find Next Editable Region"
 msgstr "یافتن ناحیهٔ ویرایش‌پذیر بعدی"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "یافتن پیشین"
 
 msgid "Find Recipient"
 msgstr "یافتن گیرنده"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "یافتن عبارت"
@@ -2648,6 +3328,9 @@ msgstr "یافتن متن"
 
 msgid "Find what:"
 msgstr "یافتن چه:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "یافتن «{text}» در سند"
@@ -2688,11 +3371,20 @@ msgstr "رکورد اول"
 msgid "First row of data contains column headers"
 msgstr "سطر اول داده شامل سرسطرهای ستون است"
 
+msgid "Fit One Page"
+msgstr ""
+
+msgid "Fit\nOne Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "تثبیت موقعیت روی صفحه"
 
 msgid "Fixed Column Width"
 msgstr "عرض ثابت ستون"
+
+msgid "Flat OpenDocument Text (*.fodt)"
+msgstr ""
 
 msgid "Float"
 msgstr ""
@@ -2700,11 +3392,23 @@ msgstr ""
 msgid "Floor"
 msgstr "کف"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "پی‌آمدن شماره با:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "رنگ قلم"
@@ -2718,8 +3422,26 @@ msgstr "رنگ قلم:"
 msgid "Font Dialog"
 msgstr "گفت‌وگوی قلم"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "قلم: {font}"
+
+msgid "Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you."
+msgstr ""
 
 msgid "Font…"
 msgstr "قلم…"
@@ -2727,8 +3449,14 @@ msgstr "قلم…"
 msgid "Footer"
 msgstr "پاصفحه"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "پانویس و پانویس پایان"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "ارجاع پانویس"
@@ -2805,8 +3533,14 @@ msgstr "کسر"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "کسرها (1/2) به‌صورت کاراکتر کسر (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
 msgstr "قاب‌ها و جلوه‌ها"
+
+msgid "Frames/Second"
+msgstr ""
 
 msgid "France"
 msgstr "فرانسه"
@@ -2840,6 +3574,9 @@ msgstr ""
 
 msgid "From:"
 msgstr "از:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "صفحهٔ کامل از برچسب یکسان"
@@ -2877,7 +3614,16 @@ msgstr "آلمانی (آلمان)"
 msgid "Germany"
 msgstr "آلمان"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
+msgstr ""
+
+msgid "Get the Missing Fonts"
+msgstr ""
+
+msgid "Get the Missing Fonts…"
 msgstr ""
 
 msgid "getartcraft.com/apps/wordcraft"
@@ -2887,6 +3633,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "فهرست بسته‌های زبان و سپس بستهٔ این زبان را، اگر وجود داشته باشد، می‌گیرد."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -2949,10 +3698,16 @@ msgstr "گراو"
 msgid "Gray 0%"
 msgstr "خاکستری ۰٪"
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3006,11 +3761,29 @@ msgstr "بزرگ‌کردن قلم ۱ نقطه"
 msgid "Guatemala"
 msgstr "گواتمالا"
 
+msgid "Gujarati"
+msgstr ""
+
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "H:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "تورفتگی آویزان"
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "هاروارد (آنگلیا)"
@@ -3023,6 +3796,9 @@ msgstr "سرصفحه"
 
 msgid "Header & Footer"
 msgstr "سرصفحه و پاصفحه"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "سطر سرصفحه"
@@ -3057,8 +3833,14 @@ msgstr "متن سرتیتر"
 msgid "Heading {n}"
 msgstr "سرتیتر {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "عبری"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "مبنای ۱۶:"
@@ -3069,8 +3851,17 @@ msgstr ""
 msgid "Hidden bookmarks"
 msgstr "نشانک‌های پنهان"
 
+msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
+msgstr ""
+
 msgid "Hide Codes"
 msgstr "پنهان‌کردن کدها"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "پنهان‌کردن از فهرست‌های سبک"
@@ -3080,6 +3871,9 @@ msgstr "پنهان‌کردن جوهر"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "پنهان‌کردن نوارابزار دسترسی سریع"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "پنهان‌کردن فضای خالی"
@@ -3092,6 +3886,12 @@ msgstr "سلسله‌مراتب"
 
 msgid "Highlight"
 msgstr "برجسته‌سازی"
+
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
 
 msgid "Highlight Merge Fields"
 msgstr "برجسته‌سازی فیلدهای ادغام"
@@ -3106,6 +3906,12 @@ msgctxt "numerals"
 msgid "Hindi"
 msgstr "هندی"
 
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
+
 msgid "Home folder"
 msgstr "پوشهٔ خانه"
 
@@ -3114,6 +3920,9 @@ msgstr "هندوراس"
 
 msgid "Hong Kong SAR"
 msgstr "منطقهٔ ویژهٔ اداری هنگ‌کنگ"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "خط افقی"
@@ -3138,6 +3947,9 @@ msgstr "مجاری"
 
 msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's."
 msgstr "فایل‌های .aff و .dic هان‌اسپل اینجا (pl_PL، pt_BR، it_IT، hr_HR، tr_TR) پیش از فایل‌های سیستم استفاده می‌شوند."
+
+msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder."
+msgstr ""
 
 msgid "Hyperbolic Cosecant Function"
 msgstr "تابع کسکانت هذلولوی"
@@ -3175,6 +3987,9 @@ msgstr "گزینه‌های خط‌تیره‌گذاری…"
 msgid "Hyphenation zone:"
 msgstr "ناحیهٔ خط‌تیره‌گذاری:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "خط‌تیره‌ها (--) به‌صورت خط بلند (—)"
 
@@ -3208,11 +4023,17 @@ msgstr "ماتریس‌های همانی"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "اگر…آنگاه…وگرنه"
 
 msgid "If…Then…Else…"
 msgstr "اگر…آنگاه…وگرنه…"
+
+msgid "Ignore Once"
+msgstr ""
 
 msgid "Ignore punctuation characters"
 msgstr "نادیده‌گرفتن کاراکترهای نشانه‌گذاری"
@@ -3231,6 +4052,9 @@ msgstr "نادیده‌گرفتن واژه‌های دارای عدد"
 
 msgid "Illustrations"
 msgstr "تصویرسازی‌ها"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "غوطه‌ور"
@@ -3280,8 +4104,14 @@ msgstr "افزایش تورفتگی"
 msgid "Indent"
 msgstr "تورفتگی"
 
+msgid "Indent from left"
+msgstr ""
+
 msgid "Indent from left:"
 msgstr "تورفتگی از چپ:"
+
+msgid "Indent Leading Spaces"
+msgstr ""
 
 msgid "Indentation"
 msgstr "تورفتگی"
@@ -3295,6 +4125,9 @@ msgstr "تورفتگی‌ها"
 msgid "Indents and Spacing"
 msgstr "تورفتگی‌ها و فاصله‌گذاری"
 
+msgid "Indents to Leading Spaces"
+msgstr ""
+
 msgid "Index and Tables"
 msgstr "نمایه و جدول‌ها"
 
@@ -3306,6 +4139,12 @@ msgstr "نمایه {n}"
 
 msgid "India"
 msgstr "هند"
+
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
 
 msgid "Indonesian"
 msgstr "اندونزیایی"
@@ -3319,8 +4158,14 @@ msgstr "حروف ابتدایی:"
 msgid "Ink"
 msgstr "جوهر"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "پخش دوبارهٔ جوهر"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "جوهر به شکل"
@@ -3349,6 +4194,9 @@ msgstr "درج در بالا"
 msgid "Insert Below"
 msgstr "درج در پایین"
 
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
+
 msgid "Insert Caption"
 msgstr "درج عنوان"
 
@@ -3369,6 +4217,9 @@ msgstr "درج ستون‌ها در راست"
 
 msgid "Insert Date Field"
 msgstr "درج فیلد تاریخ"
+
+msgid "Insert Diagram"
+msgstr ""
 
 msgid "Insert Endnote"
 msgstr "درج پانویس پایان"
@@ -3457,6 +4308,9 @@ msgstr "درج\nارجاع"
 msgid "Insert\nFootnote"
 msgstr "درج\nپانویس"
 
+msgid "Inserted"
+msgstr ""
+
 msgid "Insertions and Deletions"
 msgstr "درج‌ها و حذف‌ها"
 
@@ -3494,6 +4348,9 @@ msgid "Installed"
 msgstr ""
 
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
+msgstr ""
+
+msgid "Installing…"
 msgstr ""
 
 msgid "Installing… {percent}%"
@@ -3549,6 +4406,18 @@ msgstr "اشتراک با حد پایین"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "اشتراک با حدود زیرنویس-بالانویس"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Inverse"
+msgstr ""
 
 msgid "Inverse Cosecant Function"
 msgstr "تابع کسکانت معکوس"
@@ -3625,11 +4494,20 @@ msgstr ""
 msgid "Italy"
 msgstr "ایتالیا"
 
+msgid "Item Color"
+msgstr ""
+
 msgid "Its dictionary couldn't be read: {reason}"
 msgstr "واژه‌نامهٔ آن خوانده نشد: {reason}"
 
+msgid "Its licence limits who may use it: read the terms first."
+msgstr ""
+
 msgid "Jamaica"
 msgstr "جامائیکا"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "به انجمن ArtCraft در Discord بپیوندید"
@@ -3646,11 +4524,20 @@ msgstr "نشریه"
 msgid "Journal article"
 msgstr "مقالهٔ نشریه"
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "ترازبندی معادلهٔ نمایشی"
 
 msgid "Justified"
 msgstr "هم‌تراز"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "قزاقستان"
@@ -3703,6 +4590,12 @@ msgstr ""
 msgid "Language Packs"
 msgstr ""
 
+msgid "Language packs"
+msgstr ""
+
+msgid "Language packs aren't available in the browser"
+msgstr ""
+
 msgid "Language packs aren't available in the browser."
 msgstr ""
 
@@ -3715,8 +4608,14 @@ msgstr ""
 msgid "Language Preferences…"
 msgstr "تنظیمات زبان…"
 
+msgid "Languages"
+msgstr ""
+
 msgid "Large\nOperator"
 msgstr "عملگر\nبزرگ"
+
+msgid "Larger Thumbnails"
+msgstr ""
 
 msgid "Largest Only"
 msgstr "فقط بزرگ‌ترین"
@@ -3724,11 +4623,21 @@ msgstr "فقط بزرگ‌ترین"
 msgid "Lasso Select"
 msgstr "انتخاب کمندی"
 
+msgid "Lasso selection"
+msgstr ""
+
 msgid "Last Column"
 msgstr "ستون آخر"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "آخرین تغییر"
+
 msgid "Last Name"
 msgstr "نام خانوادگی"
+
+msgid "Last Opened"
+msgstr ""
 
 msgid "Last Record"
 msgstr "رکورد آخر"
@@ -3736,11 +4645,17 @@ msgstr "رکورد آخر"
 msgid "Last, First; Last, First"
 msgstr "خانوادگی، نام؛ خانوادگی، نام"
 
+msgid "Latin"
+msgstr ""
+
 msgid "Latin text font:"
 msgstr "قلم متن لاتین:"
 
 msgid "Latvian"
 msgstr "لتونیایی"
+
+msgid "Layout & Properties"
+msgstr ""
 
 msgid "Layout Summary"
 msgstr "خلاصهٔ چیدمان"
@@ -3823,6 +4738,9 @@ msgstr "قلاب رو به چپ در بالا"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   ۸٫۵۰\" × ۱۴٫۰۰\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "شماره‌گذاری سبک حقوقی"
 
@@ -3838,12 +4756,18 @@ msgstr "کمتر از"
 msgid "Less than or equal"
 msgstr "کمتر یا مساوی"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "Letter"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   ۸٫۵۰\" × ۱۱٫۰۰\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "سرتیترهای نمایه"
@@ -3879,6 +4803,12 @@ msgid "Levels:"
 msgstr "سطوح:"
 
 msgid "Licence: {licence}. Source: {source}"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
 msgstr ""
 
 msgid "Liechtenstein"
@@ -3980,17 +4910,32 @@ msgstr "خطوط و کاراکترها"
 msgid "Lines only"
 msgstr "فقط خطوط"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "خط در هر صفحه:"
 
 msgid "Lines to drop:"
 msgstr "خطوط برای افتادن:"
 
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
+
 msgid "Link entries to their headings"
 msgstr "پیوند مدخل‌ها به سرتیترهایشان"
 
 msgid "Link level to style:"
 msgstr "پیوند سطح به سبک:"
+
+msgid "Link Text Box"
+msgstr ""
 
 msgid "Link to Previous"
 msgstr "پیوند به پیشین"
@@ -4006,6 +4951,9 @@ msgstr "پیوندها و ارجاع‌ها"
 
 msgid "Link…"
 msgstr "پیوند…"
+
+msgid "Linux display server"
+msgstr ""
 
 msgid "List Definition"
 msgstr "تعریف فهرست"
@@ -4043,6 +4991,9 @@ msgstr "بارگذاری قلم‌های نصب‌شدهٔ سیستم…"
 msgid "Loaded {count} system fonts."
 msgstr "{count} قلم سیستم بارگذاری شد."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "دسترسی به قلم محلی توسط مرورگر شما پشتیبانی نمی‌شود."
 
@@ -4060,6 +5011,9 @@ msgstr "قفل نسبت ابعاد"
 
 msgid "Lock Fields"
 msgstr "قفل فیلدها"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "لگاریتم"
@@ -4081,6 +5035,9 @@ msgstr "OR منطقی"
 
 msgid "Logical OR with Limits"
 msgstr "OR منطقی با حدود"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr ""
@@ -4124,6 +5081,9 @@ msgstr "WordCraft را پیش‌فرض سندهای Word کنید…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "روبان، منوها و گفت‌وگوها را بزرگ‌تر یا کوچک‌تر می‌کند. حالت خودکار از مقیاس نمایش سیستم شما پیروی می‌کند؛ ۱۰۰٪ یعنی یک پیکسل صفحه برای هر نقطه. بزرگ‌نمایی سند جداگانه است."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "مالزی"
 
@@ -4135,6 +5095,9 @@ msgstr "مدیریت سبک‌ها"
 
 msgid "Manage Styles…"
 msgstr "مدیریت سبک‌ها…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "خط‌تیره‌گذاری دستی"
@@ -4181,14 +5144,35 @@ msgstr "علامت‌گذاری مدخل نمایه"
 msgid "Mark selected text as:"
 msgstr "علامت‌گذاری متن انتخاب‌شده به‌عنوان:"
 
+msgid "Mark the whole document as:"
+msgstr ""
+
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "علامت‌گذاری\nارجاع"
 
 msgid "Mark\nEntry"
 msgstr "علامت‌گذاری\nمدخل"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
+
+msgid "Markdown Source"
+msgstr ""
+
+msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
+msgstr ""
 
 msgid "Match case"
 msgstr "تطبیق حالت حروف"
@@ -4214,6 +5198,9 @@ msgstr "ماتریس‌ها با کروشه"
 msgid "Matrix"
 msgstr "ماتریس"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "نمونهٔ بیشینه"
 
@@ -4222,6 +5209,12 @@ msgstr "سنجیده با"
 
 msgid "Measurement units:"
 msgstr "واحدهای اندازه‌گیری:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "ادغام خانه‌ها پیش از تقسیم"
@@ -4232,8 +5225,17 @@ msgstr "ادغام قالب‌بندی"
 msgid "Merge Record #"
 msgstr "رکورد ادغام #"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "مزوسفر"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "مکزیک"
@@ -4241,8 +5243,17 @@ msgstr "مکزیک"
 msgid "Midline Dots"
 msgstr "نقطه‌های میان‌خط"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "منهای مساوی"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "تورفتگی‌های آینه‌ای"
@@ -4253,8 +5264,17 @@ msgstr "حاشیه‌های آینه‌ای"
 msgid "Mirrored"
 msgstr "آینه‌ای"
 
+msgid "Missing Fonts"
+msgstr ""
+
+msgid "Missing fonts"
+msgstr ""
+
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4283,14 +5303,23 @@ msgstr "دوشنبه"
 msgid "Monaco"
 msgstr "موناکو"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "مونته‌نگرو"
 
 msgid "Month"
 msgstr "ماه"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "بیشتر >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "رنگ‌های بیشتر…"
@@ -4328,6 +5357,12 @@ msgstr "زیرخط‌های بیشتر…"
 msgid "Morocco"
 msgstr "مراکش"
 
+msgid "Mouse wheel scroll speed:"
+msgstr ""
+
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "جابه‌جایی در معادله"
 
@@ -4335,6 +5370,15 @@ msgid "Move or Resize"
 msgstr "جابه‌جایی یا تغییر اندازه"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4351,6 +5395,9 @@ msgstr "عبور از\nارجاع"
 
 msgid "Move Selected Ink"
 msgstr "جابه‌جایی جوهر انتخاب‌شده"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "جابه‌جایی جدول با کشیدن"
@@ -4385,6 +5432,9 @@ msgstr "فهرست چندسطحی"
 msgid "Multilevel List Library"
 msgstr "کتابخانهٔ فهرست چندسطحی"
 
+msgid "Multiple"
+msgstr ""
+
 msgid "Multiple Pages"
 msgstr "صفحه‌های متعدد"
 
@@ -4414,6 +5464,9 @@ msgstr "طبیعت"
 
 msgid "Navigation Pane"
 msgstr "پنجرهٔ ناوبری"
+
+msgid "Navigation views"
+msgstr ""
 
 msgid "Negated Relations"
 msgstr "رابطه‌های نفی‌شده"
@@ -4505,6 +5558,12 @@ msgstr "پانویس بعدی"
 msgid "Next Record"
 msgstr "رکورد بعدی"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "بخش بعدی"
 
@@ -4513,6 +5572,9 @@ msgstr "جملهٔ بعدی"
 
 msgid "Next sentence"
 msgstr "جملهٔ بعدی"
+
+msgid "Next sheet"
+msgstr ""
 
 msgid "Nib floats over the window with tips and the occasional remark."
 msgstr ""
@@ -4532,6 +5594,15 @@ msgstr "بدون حاشیه"
 msgid "No changes (read only)"
 msgstr "بدون تغییر (فقط خواندنی)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "هیچ دادهٔ مشارکت‌کننده‌ای در این نسخه ساخته نشده است."
 
@@ -4541,14 +5612,29 @@ msgstr "هیچ سندی باز نیست. ابتدا سندی بسازید یا �
 msgid "no equation at the caret"
 msgstr "معادله‌ای در محل نشانگر نیست"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "خطایی یافت نشد: هر فیلد ادغام در فهرست گیرندگان است."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "بدون پُرکننده"
 
 msgid "No fill"
 msgstr "بدون پُرکننده"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "بدون درخشش"
@@ -4562,8 +5648,14 @@ msgstr "بدون شبکه"
 msgid "No header row"
 msgstr "بدون سطر سرصفحه"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "هیچ نمادی با جست‌وجوی شما مطابقت ندارد."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "موردی برای نمایش نیست."
@@ -4574,14 +5666,29 @@ msgstr "هیچ زبانی با جستجوی شما مطابقت ندارد."
 msgid "No languages to show yet."
 msgstr "هنوز زبانی برای نمایش وجود ندارد."
 
+msgid "No line"
+msgstr ""
+
 msgid "No Markup"
 msgstr "بدون نشانه‌گذاری"
+
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
 
 msgid "No model credits were built into this copy."
 msgstr "هیچ اعتبار مدلی در این نسخه ساخته نشده است."
 
 msgid "No new sources in that file"
 msgstr "منبع جدیدی در آن فایل نیست"
+
+msgid "No other WordCraft windows are open."
+msgstr ""
 
 msgid "No Outline"
 msgstr "بدون خط دور"
@@ -4591,6 +5698,9 @@ msgstr "بدون فاصلهٔ پاراگراف"
 
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "هیچ چاپگری یافت نشد. یک چاپگر سیستمی پیکربندی کنید یا PDF برون‌بری کنید."
+
+msgid "No properties"
+msgstr ""
 
 msgid "No recovery copies."
 msgstr "نسخهٔ بازیابی‌ای نیست."
@@ -4603,6 +5713,9 @@ msgstr "بدون مقیاس"
 
 msgid "No Shadow"
 msgstr "بدون سایه"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "بدون لبه‌های نرم"
@@ -4636,6 +5749,9 @@ msgstr "بدون‌عرض شکست اختیاری"
 
 msgid "Nonbreaking Hyphen"
 msgstr "خط‌تیرهٔ نشکستنی"
+
+msgid "None of the fonts this document is missing can be downloaded free of charge from their publisher."
+msgstr ""
 
 msgid "Normal  {size} all"
 msgstr "عادی  {size} همه"
@@ -4685,7 +5801,19 @@ msgstr "در حال ویرایش معادله نیستید"
 msgid "Not equal to"
 msgstr "مساوی نیست با"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
+
+msgid "Not installed — shown as"
 msgstr ""
 
 msgid "Not linked: click a text box"
@@ -4703,17 +5831,29 @@ msgstr "هنوز ذخیره نشده"
 msgid "Not set"
 msgstr "تنظیم‌نشده"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "تنظیم‌نشده: مکان‌های معمول سیستم"
 
 msgid "Not used by any command"
 msgstr "توسط هیچ فرمانی استفاده نمی‌شود"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "نه {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "هیچ‌چیز"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "هنوز چیزی گردآوری نشده. مواردی که رونوشت یا برش می‌دهید اینجا ظاهر می‌شوند."
@@ -4723,6 +5863,24 @@ msgstr "چیزی انتخاب نشده"
 
 msgid "Nothing of this type in the document."
 msgstr "چیزی از این نوع در سند نیست."
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
+msgstr ""
 
 msgid "Now used by {command}"
 msgstr "اکنون توسط {command} استفاده می‌شود"
@@ -4739,8 +5897,17 @@ msgstr "تراز شماره:"
 msgid "Number format"
 msgstr "قالب شماره"
 
+msgid "Number of columns"
+msgstr ""
+
 msgid "Number of columns:"
 msgstr "شمار ستون‌ها:"
+
+msgid "Number of Pages"
+msgstr ""
+
+msgid "Number of rows"
+msgstr ""
 
 msgid "Number of rows:"
 msgstr "شمار سطرها:"
@@ -4781,6 +5948,9 @@ msgstr "ماتریس همانی n×n"
 msgid "n×n Matrix"
 msgstr "ماتریس n×n"
 
+msgid "Object frame"
+msgstr ""
+
 msgid "Odd Banded Columns"
 msgstr "ستون‌های نواری فرد"
 
@@ -4789,6 +5959,12 @@ msgstr "سطرهای نواری فرد"
 
 msgid "Odd Page"
 msgstr "صفحهٔ فرد"
+
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
 
 msgid "Office"
 msgstr "Office"
@@ -4826,14 +6002,26 @@ msgstr "افست: بالا چپ"
 msgid "Offset: Top Right"
 msgstr "افست: بالا راست"
 
+msgid "Old menu keys"
+msgstr ""
+
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "کلیدهای منوی قدیمی: Alt، {keys}. به تایپ ادامه دهید، یا برای لغو Esc را بزنید."
+
+msgid "Oldstyle"
+msgstr ""
+
+msgid "On X11, the touchpad follows the mouse wheel speed."
+msgstr ""
 
 msgid "On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off."
 msgstr "روشن: نشانگر هنگام تایپ یا استفاده از کلیدهای جهت به جای جدید می‌سُرد و چشمک‌زدنش محو می‌شود. خاموش: می‌پرد و چشمک می‌زند."
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "روشن: WordCraft روی فایل › خانه باز می‌شود، با سند خالی، قالب‌ها و سندهای اخیر شما. خاموش: یک سند خالی باز می‌کند."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "یک"
@@ -4853,17 +6041,32 @@ msgstr "یک صفحه"
 msgid "One-sided"
 msgstr "یک‌طرفه"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "فقط این نوع ویرایش را مجاز کن:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "فقط می‌توان نظر افزود، جز در نواحی علامت‌خورده به‌عنوان ویرایش‌پذیر."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "فقط برای متن انتخاب‌شده"
 
 msgid "Only form fields can be filled in."
 msgstr "فقط فیلدهای فرم می‌توانند پر شوند."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "فقط در نمای رئوس"
@@ -4880,10 +6083,16 @@ msgstr ""
 msgid "Only the allowed styles can be applied."
 msgstr "فقط سبک‌های مجاز می‌توانند اعمال شوند."
 
+msgid "only the desktop app has several windows"
+msgstr ""
+
 msgid "Only web (http, https) and email (mailto) links can be followed"
 msgstr "فقط پیوندهای وب (http، https) و ایمیل (mailto) را می‌توان دنبال کرد"
 
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
+msgstr ""
+
+msgid "opacity, transparency"
 msgstr ""
 
 msgctxt "spacing"
@@ -4896,11 +6105,26 @@ msgstr "ابتدا یک سند باز کنید"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "وقتی گفت‌وگوی فایل سیستم ظاهر نمی‌شود، فایل را با مرورگر خود WordCraft باز کن."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument Text (*.odt)"
 
+msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "گشودن گفت‌وگوی چاپ…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "از این پس فایل‌های .docx، .doc، .rtf و .odt و قالب‌های Word را با WordCraft باز می‌کند."
@@ -4923,8 +6147,20 @@ msgstr "خط‌تیرهٔ اختیاری"
 msgid "Or"
 msgstr "یا"
 
+msgid "Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft."
+msgstr ""
+
+msgid "Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft."
+msgstr ""
+
+msgid "Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft."
+msgstr ""
+
 msgid "Or save a copy in another format:"
 msgstr "یا نسخه‌ای را با قالب دیگر ذخیره کنید:"
+
+msgid "Order"
+msgstr ""
 
 msgid "Ordinals (1st) as superscript"
 msgstr "اعداد ترتیبی (1st) به‌صورت بالانویس"
@@ -4952,6 +6188,9 @@ msgstr "دیگر:"
 
 msgid "Otherwise insert:"
 msgstr "در غیر این صورت درج کن:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "سطح رئوس"
@@ -4997,6 +6236,9 @@ msgstr "بازنویسی"
 
 msgid "Overtype (typing replaces the characters after the caret)"
 msgstr "بازنویسی (تایپ کاراکترهای پس از نشانگر را جایگزین می‌کند)"
+
+msgid "Own name and code"
+msgstr ""
 
 msgid "Page Background"
 msgstr "پس‌زمینهٔ صفحه"
@@ -5061,6 +6303,9 @@ msgstr "صفحه‌ای که قطعهٔ نشانک‌دار در آن قرار �
 msgid "Page Setup"
 msgstr "تنظیم صفحه"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "عنوان صفحه"
 
@@ -5076,8 +6321,17 @@ msgstr "عرض صفحه"
 msgid "Page X of Y"
 msgstr "صفحهٔ X از Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "صفحهٔ {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "حاشیه‌های\nصفحه"
@@ -5097,10 +6351,22 @@ msgstr "صفحه‌هایی مانند ۱-۳، ۵"
 msgid "Pages of bookmark:"
 msgstr "صفحه‌های نشانک:"
 
+msgid "Pages per sheet"
+msgstr ""
+
 msgid "Panama"
 msgstr "پاناما"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5130,8 +6396,14 @@ msgstr "فاصله‌گذاری پاراگراف"
 msgid "Paragraph style"
 msgstr "سبک پاراگراف"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "پاراگراف بالا"
+
+msgid "Paragraph\nTools"
+msgstr ""
 
 msgid "Paragraphs"
 msgstr "پاراگراف‌ها"
@@ -5148,6 +6420,9 @@ msgstr "پرانتز"
 msgid "Parentheses with Separator"
 msgstr "پرانتز با جداکننده"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "دیفرانسیل جزئی"
 
@@ -5159,6 +6434,9 @@ msgstr "چسباندن (⌘V)"
 
 msgid "Paste All"
 msgstr "چسباندن همه"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "چسباندن به‌عنوان:"
@@ -5181,11 +6459,17 @@ msgstr "چسباندن: فقط متن"
 msgid "Paste: Merge Formatting"
 msgstr "چسباندن: ادغام قالب‌بندی"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "تصویر کلیپ‌بورد را می‌چسباند."
 
 msgid "Paused"
 msgstr "مکث‌شده"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "سند PDF (*.pdf)"
@@ -5195,6 +6479,9 @@ msgstr "قلم‌ها"
 
 msgid "People"
 msgstr "افراد"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "نشریه"
@@ -5229,8 +6516,29 @@ msgstr "پی روی ۲"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "یک گروه سفارشی انتخاب کنید (New Group یکی می‌سازد)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "یک فیلد از فهرست انتخاب کنید"
+
+msgid "Pick a template on the desktop app"
+msgstr ""
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
+msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
+msgstr ""
+
+msgid "Picked objects"
+msgstr ""
 
 msgid "Picture"
 msgstr "تصویر"
@@ -5247,6 +6555,12 @@ msgstr "کنترل محتوای تصویر"
 msgid "Picture Format"
 msgstr "قالب تصویر"
 
+msgid "Picture right-click menu"
+msgstr ""
+
+msgid "Picture source"
+msgstr ""
+
 msgid "Picture Styles"
 msgstr "سبک‌های تصویر"
 
@@ -5261,6 +6575,27 @@ msgstr "تصاویر"
 
 msgid "Pie"
 msgstr "دایره‌ای"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "جای‌گذاری در این سند"
@@ -5301,11 +6636,32 @@ msgstr "پرتغالی (پرتغال)"
 msgid "Possible spelling mistake"
 msgstr "احتمال خطای املایی"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "کد پستی"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "سری توانی (1+x)ⁿ"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
+
+msgid "Preferred width"
+msgstr ""
 
 msgid "Preferred width:"
 msgstr "عرض ترجیحی:"
@@ -5318,6 +6674,12 @@ msgstr "گرادیان‌های پیش‌تنظیم"
 
 msgid "Press a key combination"
 msgstr "یک ترکیب کلید بزنید"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "پیش‌نمایش نتایج"
@@ -5337,6 +6699,12 @@ msgstr "فیلد پیشین"
 msgid "Previous Record"
 msgstr "رکورد پیشین"
 
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
+
 msgid "Previous Section"
 msgstr "بخش پیشین"
 
@@ -5345,6 +6713,9 @@ msgstr "جملهٔ پیشین"
 
 msgid "Previous sentence"
 msgstr "جملهٔ پیشین"
+
+msgid "Previous sheet"
+msgstr ""
 
 msgid "Print Documents"
 msgstr "چاپ سندها"
@@ -5390,6 +6761,9 @@ msgstr "پیش‌فرض چاپگر"
 
 msgid "Printer discovery failed."
 msgstr "یافتن چاپگر ناموفق بود."
+
+msgid "Printing cancelled. Nothing was sent to the printer."
+msgstr ""
 
 msgid "Privacy for this document"
 msgstr "حریم خصوصی این سند"
@@ -5448,6 +6822,9 @@ msgstr ""
 msgid "Protect Document"
 msgstr "محافظت از سند"
 
+msgid "Provider"
+msgstr ""
+
 msgid "pt"
 msgstr "pt"
 
@@ -5459,6 +6836,9 @@ msgstr "پورتوریکو"
 
 msgid "Put the caret in a content control first."
 msgstr "ابتدا نشانگر را در یک کنترل محتوا بگذارید."
+
+msgid "Put the caret in a table first."
+msgstr ""
 
 msgid "Put the default commands back on the Quick Access Toolbar?"
 msgstr "فرمان‌های پیش‌فرض به نوارابزار دسترسی سریع برگردانده شوند؟"
@@ -5492,6 +6872,9 @@ msgstr "رادیکال‌ها"
 
 msgid "Raised/lowered"
 msgstr "بالا/پایین‌برده"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "خواندن با صدای بلند"
@@ -5541,6 +6924,9 @@ msgstr "محتوای وب کلیپ‌بورد را می‌خواند و قالب
 msgid "Recent documents to show:"
 msgstr "سندهای اخیر برای نمایش:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "قلم‌های اخیراً استفاده‌شده"
 
@@ -5553,6 +6939,9 @@ msgstr "فهرست گیرندگان"
 msgid "Recipient lists"
 msgstr "فهرست‌های گیرندگان"
 
+msgid "Recipients"
+msgstr ""
+
 msgid "Recipients: {count}"
 msgstr "گیرندگان: {count}"
 
@@ -5562,8 +6951,17 @@ msgstr "بازرنگ‌آمیزی تصویر یک‌رنگ، مانند یک ن�
 msgid "Recolor Selected Ink"
 msgstr "بازرنگ‌آمیزی جوهر انتخاب‌شده"
 
+msgid "Record"
+msgstr ""
+
 msgid "Record Macro"
 msgstr "ضبط ماکرو"
+
+msgid "Recording"
+msgstr ""
+
+msgid "Records"
+msgstr ""
 
 msgid "Record…"
 msgstr ""
@@ -5592,11 +6990,17 @@ msgstr "نوع ارجاع:"
 msgid "References"
 msgstr "ارجاع‌ها"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "بازتاب"
 
 msgid "Refresh printers"
 msgstr "بازخوانی چاپگرها"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "منطقه:"
@@ -5625,14 +7029,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "رد تغییر"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "رابطه"
 
 msgid "Relative to original picture size"
 msgstr "نسبت به اندازهٔ اصلی تصویر"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "حذف قلم افزوده‌شده"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "حذف شرط"
@@ -5645,6 +7061,12 @@ msgstr "همهٔ میان‌برهای سفارشی حذف و کلیدهای ت�
 
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "همهٔ زبانه‌ها و گروه‌های سفارشی حذف و همهٔ زبانه‌ها دوباره نمایش داده شوند؟"
+
+msgid "Remove Extra Spaces"
+msgstr ""
+
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
 
 msgid "Remove field"
 msgstr "حذف فیلد"
@@ -5665,6 +7087,18 @@ msgid "Remove Hyperlink"
 msgstr "حذف پیوند"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr ""
+
+msgid "Remove Line Breaks"
+msgstr ""
+
+msgid "Remove Link"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -5700,11 +7134,29 @@ msgstr "فاصله پیش از نشانه‌گذاری را حذف کن"
 msgid "Remove Watermark"
 msgstr "حذف واترمارک"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
+msgid "Removed {count} documents from the recent list"
+msgstr ""
+
+msgid "Removed {name} from the recent list"
+msgstr ""
+
 msgid "Rename Document"
 msgstr "تغییر نام سند"
 
+msgid "Rendering…"
+msgstr ""
+
 msgid "Reopen"
 msgstr "بازگشایی"
+
+msgid "Reopen this comment to recover its draft."
+msgstr ""
 
 msgid "Repeat as header row on each page"
 msgstr "تکرار به‌عنوان سطر سرصفحه در هر صفحه"
@@ -5712,8 +7164,14 @@ msgstr "تکرار به‌عنوان سطر سرصفحه در هر صفحه"
 msgid "Repeat Header Rows"
 msgstr "تکرار سطرهای سرصفحه"
 
+msgid "Repeated word"
+msgstr ""
+
 msgid "Repeating Section Content Control"
 msgstr "کنترل محتوای بخش تکرارشونده"
+
+msgid "Replace & Find"
+msgstr ""
 
 msgid "Replace All"
 msgstr "جایگزینی همه"
@@ -5724,11 +7182,20 @@ msgstr "جایگزینی هم‌زمان با تایپ"
 msgid "Replace Document Text"
 msgstr "جایگزینی متن سند"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "جایگزینی متن هم‌زمان با تایپ"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "جایگزینی با:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "پخش دوباره"
@@ -5745,6 +7212,9 @@ msgstr "Researcher به یک سرویس آنلاین نیاز دارد؛ WordCra
 msgid "Reset All…"
 msgstr "بازنشانی همه…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "بازنشانی قالب‌بندی کاراکتر"
 
@@ -5757,13 +7227,25 @@ msgstr ""
 msgid "Reset Graphic"
 msgstr "بازنشانی نگاره"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "بازنشانی قالب‌بندی پاراگراف"
 
 msgid "Reset Picture"
 msgstr "بازنشانی تصویر"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
+msgstr ""
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
 msgstr ""
 
 msgid "Reset to Normal"
@@ -5795,6 +7277,12 @@ msgstr "شروع دوباره در هر بخش"
 
 msgid "Restart list after:"
 msgstr "شروع دوبارهٔ فهرست پس از:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr "«بازیابی» یک نسخهٔ ذخیره‌نشده باز می‌کند. فایل اصلی شما بدون تغییر می‌ماند."
@@ -5837,6 +7325,9 @@ msgstr "روبان"
 
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "روبان و نوارابزار دسترسی سریع:"
+
+msgid "Ribbon menu"
+msgstr ""
 
 msgid "Ribbon tabs"
 msgstr "زبانه‌های روبان"
@@ -5916,11 +7407,17 @@ msgstr "چرخش راست ۹۰°"
 msgid "Rotate with shape"
 msgstr "چرخش با شکل"
 
+msgid "rotate, turn, spin"
+msgstr ""
+
 msgid "Rounded"
 msgstr "گردشده"
 
 msgid "Row"
 msgstr "سطر"
+
+msgid "Row height is"
+msgstr ""
 
 msgid "Row:"
 msgstr "سطر:"
@@ -5949,6 +7446,15 @@ msgstr "رزومه"
 msgid "SAMPLE"
 msgstr "نمونه"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "شنبه:"
 
@@ -5958,11 +7464,17 @@ msgstr "اشباع و بازرنگ‌آمیزی"
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "نسخه‌ای را با قالب دیگر ذخیره کنید. چاپ از طریق PDFی انجام می‌شود که می‌توانید آن را از هر نمایشگری چاپ کنید."
 
+msgid "Save and Update"
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "ذخیره به‌عنوان قالب Word…"
 
 msgid "Save documents"
 msgstr "ذخیرهٔ سندها"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "برای روشن‌کردن ذخیرهٔ خودکار سند را ذخیره کنید"
@@ -5973,11 +7485,17 @@ msgstr "برای روشن‌کردن ذخیرهٔ خودکار سند را ذخ�
 msgid "Save these pages as PDF…"
 msgstr "ذخیرهٔ این صفحه‌ها به‌صورت PDF…"
 
+msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
+msgstr ""
+
 msgid "Saved. Saved again. Still saved. It's very saved."
 msgstr ""
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "یک قالب .dotx در پوشهٔ قالب‌های شما ذخیره می‌کند. در فایل › جدید زیر شخصی ظاهر می‌شود."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "ذخیرهٔ {name} لغو شد، بنابراین هنوز باز است و چیزی از دست نرفت."
@@ -5997,11 +7515,41 @@ msgstr ""
 msgid "Scale to paper size"
 msgstr "مقیاس به اندازهٔ کاغذ"
 
+msgid "scale, resize"
+msgstr ""
+
 msgid "Scatter"
 msgstr "پراکندگی"
 
+msgid "Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence."
+msgstr ""
+
+msgid "Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged."
+msgstr ""
+
+msgid "Screen Paper Color"
+msgstr ""
+
+msgid "Screen paper color:"
+msgstr ""
+
+msgid "Screen Text Smoothing"
+msgstr ""
+
+msgid "Screen text smoothing:"
+msgstr ""
+
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "خط"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "پیمایش روبان به چپ"
@@ -6009,11 +7557,29 @@ msgstr "پیمایش روبان به چپ"
 msgid "Scroll ribbon right"
 msgstr "پیمایش روبان به راست"
 
+msgid "Scrolling"
+msgstr ""
+
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "جست‌وجوی فرمان‌ها"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "جست‌وجوی فرمان‌ها و راهنما"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "جست‌وجو در سند"
@@ -6024,14 +7590,26 @@ msgstr "جست‌وجوی قالب‌ها"
 msgid "Search icons"
 msgstr "جست‌وجوی نمادها"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "گزینه‌های جست‌وجو"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "جستجو:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "تابع سکانت"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "بخش ۱.۰۱"
@@ -6044,6 +7622,9 @@ msgstr "شکست‌های بخش"
 
 msgid "Section Character"
 msgstr "کاراکتر بخش"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "جهت بخش:"
@@ -6065,6 +7646,9 @@ msgstr "نخست یک نمودار انتخاب کنید"
 
 msgid "select a connector first"
 msgstr "نخست یک رابط انتخاب کنید"
+
+msgid "select a diagram first"
+msgstr ""
 
 msgid "select a drawing canvas first"
 msgstr "نخست یک بوم ترسیم انتخاب کنید"
@@ -6099,6 +7683,12 @@ msgstr ""
 msgid "select a shape first"
 msgstr "نخست یک شکل انتخاب کنید"
 
+msgid "select a shape or decorative text first"
+msgstr ""
+
+msgid "Select a shape, text box or drawing canvas to format it."
+msgstr ""
+
 msgid "Select a shape, text box or drawing canvas to format its fill."
 msgstr "برای قالب‌بندی پُرکننده، یک شکل، جعبهٔ متن یا بوم ترسیم انتخاب کنید."
 
@@ -6110,6 +7700,12 @@ msgstr "نخست یک جعبهٔ متن انتخاب کنید"
 
 msgid "select a text box linked to another first"
 msgstr "نخست یک جعبهٔ متن پیوندشده به دیگری انتخاب کنید"
+
+msgid "select an embedded object first"
+msgstr ""
+
+msgid "Select Canvas Member"
+msgstr ""
 
 msgid "Select Cell"
 msgstr "انتخاب خانه"
@@ -6174,6 +7770,9 @@ msgstr "نخست دو یا چند تصویر یا شکل انتخاب کنید (
 msgid "Select Word"
 msgstr "انتخاب واژه"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "انتخاب\nگیرندگان"
 
@@ -6197,6 +7796,9 @@ msgstr "جمله"
 
 msgid "Sentence case."
 msgstr "حالت جمله."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "جداکردن متن در"
@@ -6224,6 +7826,9 @@ msgstr "نام سری"
 
 msgid "Series {n}"
 msgstr "سری {n}"
+
+msgid "Serif"
+msgstr ""
 
 msgid "Set As Default"
 msgstr "تعیین به‌عنوان پیش‌فرض"
@@ -6267,6 +7872,18 @@ msgstr "تعیین قالب‌بندی پاراگراف"
 msgid "Set Proofing Language…"
 msgstr "تعیین زبان بررسی…"
 
+msgid "Set status"
+msgstr ""
+
+msgid "Set the colors in the Text Pane to use custom colors."
+msgstr ""
+
+msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
+msgstr ""
+
 msgid "Setting:"
 msgstr "تنظیم:"
 
@@ -6275,6 +7892,9 @@ msgstr "سایه‌اندازی"
 
 msgid "Shadow, glow and soft edges"
 msgstr "سایه، درخشش و لبه‌های نرم"
+
+msgid "Shape color"
+msgstr ""
 
 msgid "Shape Fill"
 msgstr "پُرکنندهٔ شکل"
@@ -6287,6 +7907,12 @@ msgstr "خط دور شکل"
 
 msgid "Shape Styles"
 msgstr "سبک‌های شکل"
+
+msgid "Sheet {page} of {pages}"
+msgstr ""
+
+msgid "Sheets"
+msgstr ""
 
 msgid "Shift+Enter starts a new line without starting a new paragraph."
 msgstr ""
@@ -6302,6 +7928,9 @@ msgstr "کلید میان‌بر:"
 
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "نمایش خطوط راهنمای تراز هنگام جابه‌جایی تصاویر و شکل‌ها"
+
+msgid "Show all"
+msgstr ""
 
 msgid "Show all formatting marks"
 msgstr "نمایش همهٔ نشانه‌های قالب‌بندی"
@@ -6327,11 +7956,26 @@ msgstr "نمایش سندها با رنگ‌های معکوس، مانند نم�
 msgid "Show every bibliography field"
 msgstr "نمایش همهٔ فیلدهای کتاب‌نامه"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "نمایش فقط خط اول"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "نمایش در گالری سبک‌ها"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "نمایش شمارهٔ فهرستش"
@@ -6344,6 +7988,9 @@ msgstr "نمایش شمارهٔ آن با همهٔ سطوح بالاتر"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "نمایش KeyTips (Alt یا F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "نمایش سطح"
@@ -6378,6 +8025,9 @@ msgstr "نمایش سطح ۹"
 msgid "Show Markup"
 msgstr "نمایش نشانه‌گذاری"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "نمایش یادداشت‌ها"
 
@@ -6393,8 +8043,17 @@ msgstr "نمایش یا پنهان‌کردن سبک"
 msgid "Show Quick Access Toolbar"
 msgstr "نمایش نوارابزار دسترسی سریع"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "نمایش بازنگری‌ها در حباب‌ها"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "نمایش قالب‌بندی متن"
@@ -6423,6 +8082,15 @@ msgstr "نمایش صفحهٔ شروع هنگام راه‌اندازی WordCraf
 msgid "Show the tips you asked not to see again."
 msgstr ""
 
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
+
+msgid "Show {row}"
+msgstr ""
+
 msgid "Show/Hide ¶"
 msgstr "نمایش/پنهان‌کردن ¶"
 
@@ -6437,6 +8105,12 @@ msgstr "نمایش\nنظرها"
 
 msgid "Showing the first {count} items."
 msgstr "نمایش {count} مورد اول."
+
+msgid "Shown as {fonts} · {publisher}"
+msgstr ""
+
+msgid "Shown in substitute fonts. Click for details."
+msgstr ""
 
 msgid "Shows a tree: each item below the item it belongs to."
 msgstr "درختی نشان می‌دهد: هر مورد زیر موردی که به آن تعلق دارد."
@@ -6479,6 +8153,9 @@ msgstr "ضلع‌های یک مثلث قائم‌الزاویه"
 
 msgid "Signature Line"
 msgstr "خط امضا"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr "قاب ساده"
@@ -6567,11 +8244,23 @@ msgstr "گذر از رکورد اگر"
 msgid "Skip Record If…"
 msgstr "گذر از رکورد اگر…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "شیب رو به پایین"
 
 msgid "Slant Up"
 msgstr "شیب رو به بالا"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "اسلواکی"
@@ -6579,11 +8268,17 @@ msgstr "اسلواکی"
 msgid "Slovenian"
 msgstr "اسلوونیایی"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "حروف بزرگ کوچک"
 
 msgid "Small change"
 msgstr "تغییر کوچک"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "گیومه‌های هوشمند به‌جای گیومه‌های راست"
@@ -6609,17 +8304,32 @@ msgstr "لبه‌های نرم"
 msgid "Soft Glow"
 msgstr "درخشش نرم"
 
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
+
 msgid "Solid Accent"
 msgstr "تأکیدی توپُر"
 
 msgid "Solid fill"
 msgstr "پُرکنندهٔ توپُر"
 
+msgid "Solid line"
+msgstr ""
+
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr ""
 
 msgid "Sort by:"
 msgstr "مرتب‌سازی بر پایهٔ:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "ترتیب مرتب‌سازی:"
@@ -6666,6 +8376,12 @@ msgstr "فاصله پیش از: {pt} pt"
 msgid "Spacing (pt):"
 msgstr "فاصله‌گذاری (pt):"
 
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
+
 msgid "Spain"
 msgstr "اسپانیا"
 
@@ -6687,6 +8403,9 @@ msgstr "ماتریس‌های تنک"
 msgid "Special Characters"
 msgstr "کاراکترهای ویژه"
 
+msgid "Specify height"
+msgstr ""
+
 msgid "Specify height:"
 msgstr "تعیین ارتفاع:"
 
@@ -6705,6 +8424,9 @@ msgstr "املا و دستور به انگلیسی (ایالات متحده) ب�
 msgid "Spelling and grammar are checked in {language}."
 msgstr "املا و دستور به {language} بررسی می‌شوند."
 
+msgid "Spelling dictionaries and hyphenation for more languages. English is built in."
+msgstr ""
+
 msgid "Spelling Suggestions"
 msgstr "پیشنهادهای املا"
 
@@ -6713,6 +8435,9 @@ msgstr "واژه‌بانک"
 
 msgid "Split Cells"
 msgstr "تقسیم خانه‌ها"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "تقسیم جدول"
@@ -6765,10 +8490,28 @@ msgstr "راه‌اندازی"
 msgid "State"
 msgstr "حالت"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   ۵٫۵۰\" × ۸٫۵۰\""
 
+msgid "Status bar"
+msgstr ""
+
+msgid "Status bar count:"
+msgstr ""
+
+msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
+msgstr ""
+
 msgid "Still there? I can hear you thinking."
+msgstr ""
+
+msgid "Stop color"
 msgstr ""
 
 msgid "Stop Protection"
@@ -6780,6 +8523,9 @@ msgstr "توقف خواندن"
 msgid "Stop Recording"
 msgstr ""
 
+msgid "Stop recording first"
+msgstr ""
+
 msgid "Stopped"
 msgstr "متوقف‌شده"
 
@@ -6788,6 +8534,9 @@ msgstr "رابط فلش‌دار راست"
 
 msgid "Straight Connector"
 msgstr "رابط راست"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "ضربهٔ {n} از {total}"
@@ -6804,11 +8553,17 @@ msgstr "ساختارها"
 msgid "Studio cover"
 msgstr "جلد Studio"
 
+msgid "Studio handbook"
+msgstr "کتاب راهنمای Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "کتاب راهنمای Studio (نمونه)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "سبک بر پایهٔ:"
+
+msgid "Style Color"
+msgstr ""
 
 msgid "Style Inspector"
 msgstr "بازرس سبک"
@@ -6818,6 +8573,9 @@ msgstr "نام سبک:"
 
 msgid "Style Set"
 msgstr "مجموعهٔ سبک"
+
+msgid "Style Sets"
+msgstr ""
 
 msgid "Style: APA"
 msgstr "سبک: APA"
@@ -6837,11 +8595,17 @@ msgstr "سبک‌ها:"
 msgid "Subentry:"
 msgstr "زیرمدخل:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "ارسال کار چاپ"
 
 msgid "Submitting print job…"
 msgstr "ارسال کار چاپ…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "زیرنویس-بالانویس"
@@ -6857,6 +8621,9 @@ msgstr "تأکید ملایم"
 
 msgid "Subtle Reference"
 msgstr "ارجاع ملایم"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "پیشنهادی"
@@ -6915,6 +8682,9 @@ msgstr "سواحیلی"
 msgid "Swap footnotes and endnotes"
 msgstr "جابه‌جایی پانویس‌ها و پانویس‌های پایان"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "سوئدی"
 
@@ -6932,6 +8702,12 @@ msgstr ""
 
 msgid "Switzerland"
 msgstr "سوئیس"
+
+msgid "Symbol…"
+msgstr ""
+
+msgid "Synchronous Scrolling"
+msgstr ""
 
 msgid "Synonyms"
 msgstr "مترادف‌ها"
@@ -6970,11 +8746,17 @@ msgstr "عرض ستون جدول"
 msgid "Table Design"
 msgstr "طراحی جدول"
 
+msgid "Table direction"
+msgstr ""
+
 msgid "Table direction:"
 msgstr "جهت جدول:"
 
 msgid "Table Grid"
 msgstr "شبکهٔ جدول"
+
+msgid "Table gridlines"
+msgstr ""
 
 msgid "Table Layout"
 msgstr "چیدمان جدول"
@@ -7003,6 +8785,9 @@ msgstr "ویژگی‌های جدول"
 msgid "Table Properties…"
 msgstr "ویژگی‌های جدول…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "ارتفاع سطر جدول"
 
@@ -7012,8 +8797,14 @@ msgstr "اندازهٔ جدول"
 msgid "Table Style Options"
 msgstr "گزینه‌های سبک جدول"
 
+msgid "Table style preview"
+msgstr ""
+
 msgid "Table Styles"
 msgstr "سبک‌های جدول"
+
+msgid "Table styles are edited from Table Design."
+msgstr ""
 
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   ۱۱٫۰۰\" × ۱۷٫۰۰\""
@@ -7045,6 +8836,9 @@ msgstr "فرمول تانژانت"
 msgid "Tangent Function"
 msgstr "تابع تانژانت"
 
+msgid "Task Panes"
+msgstr ""
+
 msgid "TC entry fields"
 msgstr "فیلدهای مدخل TC"
 
@@ -7053,6 +8847,15 @@ msgstr ""
 
 msgid "Technology"
 msgstr "فناوری"
+
+msgid "Tell me when a document's missing fonts can be downloaded"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
+msgid "Template"
+msgstr ""
 
 msgid "Templates and Add-ins"
 msgstr "قالب‌ها و افزودنی‌ها"
@@ -7063,14 +8866,23 @@ msgstr "قالب‌هایی که در پوشهٔ قالب‌های خود ذخی
 msgid "Text Box"
 msgstr "جعبهٔ متن"
 
+msgid "Text box frame"
+msgstr ""
+
 msgid "Text boxes"
 msgstr "جعبه‌های متن"
 
 msgid "text boxes can't go inside a text box"
 msgstr "جعبه‌های متن نمی‌توانند درون جعبهٔ متن قرار گیرند"
 
+msgid "Text cursor"
+msgstr ""
+
 msgid "Text Direction"
 msgstr "جهت متن"
+
+msgid "Text direction"
+msgstr ""
 
 msgid "Text Effects"
 msgstr "جلوه‌های متن"
@@ -7086,6 +8898,9 @@ msgstr "متن از فایل"
 
 msgid "Text Highlight Color"
 msgstr "رنگ برجسته‌سازی متن"
+
+msgid "Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge."
+msgstr ""
 
 msgid "Text indent at:"
 msgstr "تورفتگی متن در:"
@@ -7126,6 +8941,12 @@ msgstr "واترمارک متنی"
 msgid "Text Wrapping"
 msgstr "شکستن متن"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "جعبهٔ\nمتن"
 
@@ -7141,11 +8962,20 @@ msgstr "آن قالب همه‌چیز را نگه نمی‌دارد، بنابر
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "آن گذرواژه درست نیست. آن را بررسی کنید (گذرواژه‌ها به بزرگی و کوچکی حروف حساس‌اند) و دوباره تلاش کنید."
 
+msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
 msgid "The clipboard is empty."
 msgstr "کلیپ‌بورد خالی است."
 
 msgid "the Clipboard pane is empty"
 msgstr "پنجرهٔ کلیپ‌بورد خالی است"
+
+msgid "The comment was removed. Its draft could not be saved."
+msgstr ""
 
 msgid "the cursor isn't in a table"
 msgstr "نشانگر در جدول نیست"
@@ -7171,6 +9001,21 @@ msgstr "سند با گذرواژه ذخیره می‌شود. برای محافظ
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "سندی که ویرایش می‌کنید نام‌ها و تاریخ‌ها را نگه می‌دارد؛ فقط فایل ذخیره‌شده آن‌ها را حذف می‌کند."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "حاشیه‌ها روی صفحه‌ای به این اندازه جا نمی‌شوند؛ نخست حاشیه‌ها را کوچک‌تر کنید."
 
@@ -7179,6 +9024,9 @@ msgstr "اندازه باید میان {min} و {max} باشد."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "سبک جدید قالب‌بندی پاراگراف جاری را می‌گیرد."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr ""
@@ -7200,6 +9048,21 @@ msgstr "گذرواژه اختیاری است؛ بدون آن هر کسی می‌
 
 msgid "The password is removed. Save the document to keep the change."
 msgstr "گذرواژه حذف شد. برای نگه‌داشتن تغییر، سند را ذخیره کنید."
+
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
+msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
+msgstr ""
+
+msgid "The preview could not be drawn"
+msgstr ""
 
 msgid "The printer, two-sided printing and pages per sheet are chosen in that dialog."
 msgstr "چاپگر، چاپ دورو و صفحه در هر برگ در همان گفت‌وگو انتخاب می‌شوند."
@@ -7225,8 +9088,20 @@ msgstr "گفت‌وگوی فایل سیستم در دسترس نیست، بنا�
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "متن در محل درج به‌عنوان «املا یا دستور را بررسی نکن» علامت‌گذاری شده است."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "زمان همین حالا"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7245,6 +9120,9 @@ msgstr "فهرست پوسته"
 
 msgid "Themes"
 msgstr "پوسته‌ها"
+
+msgid "Then add it to WordCraft"
+msgstr ""
 
 msgid "Then by"
 msgstr "سپس بر پایهٔ"
@@ -7273,6 +9151,12 @@ msgstr "این نشانه‌ها حتی وقتی نمایش/پنهان‌کرد�
 msgid "These merge fields aren't in the recipient list:"
 msgstr "این فیلدهای ادغام در فهرست گیرندگان نیستند:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "این تنظیمات برای سندهای جدید استفاده می‌شوند."
 
@@ -7291,8 +9175,20 @@ msgstr "این قابل واگرد نیست. فایل اصلی شما بدون �
 msgid "this chart was made in another program: WordCraft shows it but can't edit it"
 msgstr "این نمودار در برنامهٔ دیگری ساخته شده است: WordCraft آن را نشان می‌دهد اما نمی‌تواند ویرایشش کند"
 
+msgid "This comment is resolved. Reopen it to save the draft."
+msgstr ""
+
+msgid "this diagram can't be edited"
+msgstr ""
+
+msgid "this diagram was made in another program: WordCraft shows it but can't edit it"
+msgstr ""
+
 msgid "This document"
 msgstr "این سند"
+
+msgid "This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back."
+msgstr ""
 
 msgid "This document has no custom properties."
 msgstr ""
@@ -7303,11 +9199,17 @@ msgstr ""
 msgid "This field has no options."
 msgstr "این فیلد گزینه‌ای ندارد."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "این پوشه خوانده نمی‌شود: {error}"
 
 msgid "This font has no characters to show."
 msgstr "این قلم کاراکتری برای نمایش ندارد."
+
+msgid "This is not a valid regular expression"
+msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "این مورد از قبل در سطح بالا است"
@@ -7336,6 +9238,9 @@ msgstr "این SmartArt در برنامهٔ دیگری ساخته شده است:
 msgid "this text box is already linked: break the link first"
 msgstr "این جعبهٔ متن از قبل پیوند شده است: نخست پیوند را بشکنید"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "سه"
 
@@ -7347,6 +9252,9 @@ msgstr "تنگ"
 
 msgid "Tilde"
 msgstr "مدک"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr ""
@@ -7403,6 +9311,9 @@ msgstr "بالا و پایین"
 msgid "Top Border"
 msgstr "حاشیهٔ بالا"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "خانهٔ بالا چپ"
 
@@ -7415,11 +9326,20 @@ msgstr "بالای صفحه"
 msgid "Top of the Document"
 msgstr "بالای سند"
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "خانهٔ بالا راست"
 
 msgid "Total Row"
 msgstr "سطر مجموع"
+
+msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
+msgstr ""
 
 msgid "Track Changes"
 msgstr "ردیابی تغییرات"
@@ -7490,6 +9410,12 @@ msgstr "تورابیان"
 msgid "Turkish"
 msgstr "ترکی"
 
+msgid "turn on View Side by Side first"
+msgstr ""
+
+msgid "Turning object"
+msgstr ""
+
 msgid "Turquoise"
 msgstr ""
 
@@ -7516,6 +9442,9 @@ msgstr "تایپ فهرست جدید…"
 
 msgid "Type a page number, or +2 / -1."
 msgstr "یک شمارهٔ صفحه، یا +2 / -1 تایپ کنید."
+
+msgid "Type a size in any unit, such as 3 cm or 300 px."
+msgstr ""
 
 msgid "Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions."
 msgstr "اندازه‌ای با هر واحدی تایپ کنید، مانند ۵ cm یا ۳۰۰ px. ضلع دیگر پیروی می‌کند، بنابراین تصویر تناسب خود را نگه می‌دارد."
@@ -7564,6 +9493,9 @@ msgstr "اوکراین"
 
 msgid "Ukrainian"
 msgstr "اوکراینی"
+
+msgid "Unchecked"
+msgstr ""
 
 msgid "Unchecked symbol"
 msgstr "نماد تیک‌نخورده"
@@ -7619,11 +9551,28 @@ msgstr "اجتماع با حدود زیرنویس-بالانویس"
 msgid "Unions and Intersections"
 msgstr "اجتماع‌ها و اشتراک‌ها"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "بریتانیا"
 
 msgid "United States"
 msgstr "ایالات متحده"
+
+msgid "Unknown author"
+msgstr ""
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "unknown decorative text style `{id}`"
+msgstr ""
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "لغو پیوند فیلدها"
@@ -7634,13 +9583,34 @@ msgstr "لغو پیوند\nارجاع‌ها"
 msgid "Unlock Fields"
 msgstr "بازکردن قفل فیلدها"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "نقطه‌های مورب رو به بالا"
 
 msgid "Up one level"
 msgstr "یک سطح بالاتر"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -7649,8 +9619,14 @@ msgstr "به‌روزرسانی فیلد"
 msgid "Update fields before printing"
 msgstr "به‌روزرسانی فیلدها پیش از چاپ"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "به‌روزرسانی نمایه"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "به‌روزرسانی سبک برای تطبیق با انتخاب"
@@ -7670,6 +9646,12 @@ msgstr "به‌روزرسانی برای تطبیق"
 msgid "Update to Match Selection"
 msgstr "به‌روزرسانی برای تطبیق با انتخاب"
 
+msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
+msgstr ""
+
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "فوری"
 
@@ -7679,11 +9661,17 @@ msgstr "URL"
 msgid "Uruguay"
 msgstr "اروگوئه"
 
+msgid "US Business Card"
+msgstr ""
+
 msgid "Use \"a\" before a consonant sound"
 msgstr "استفاده از «a» پیش از صدای صامت"
 
 msgid "Use \"an\" before a vowel sound"
 msgstr "استفاده از «an» پیش از صدای مصوت"
+
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr ""
 
 msgid "Use an Existing List…"
 msgstr "استفاده از فهرست موجود…"
@@ -7715,6 +9703,12 @@ msgstr "نام کاربری:"
 msgid "User templates:"
 msgstr "قالب‌های کاربر:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "بردار A"
 
@@ -7730,6 +9724,9 @@ msgstr "تاریخچهٔ نسخه"
 msgid "Version {version} ({build})"
 msgstr "نسخهٔ {version} ({build})"
 
+msgid "Vertical alignment"
+msgstr ""
+
 msgid "Vertical alignment:"
 msgstr "تراز عمودی:"
 
@@ -7738,6 +9735,9 @@ msgstr "میله‌های عمودی"
 
 msgid "Vertical Dots"
 msgstr "نقطه‌های عمودی"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "ویتنامی"
@@ -7750,6 +9750,9 @@ msgstr ""
 
 msgid "View Gridlines"
 msgstr "مشاهدهٔ خطوط شبکه"
+
+msgid "View Side by Side"
+msgstr ""
 
 msgid "View State"
 msgstr "وضعیت نما"
@@ -7765,6 +9768,9 @@ msgstr ""
 
 msgid "Views"
 msgstr "نماها"
+
+msgid "Visibility {row}"
+msgstr ""
 
 msgid "Visual effects"
 msgstr "جلوه‌های بصری"
@@ -7784,6 +9790,9 @@ msgstr "انتگرال حجمی با حدود"
 msgid "Volume Integral with Stacked Limits"
 msgstr "انتگرال حجمی با حدود انباشته"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "پیش از بستن، منتظر بمانید ارسال کار چاپ تمام شود."
 
@@ -7792,6 +9801,9 @@ msgstr "در انتظار پایان ذخیره…"
 
 msgid "Waiting for Zotero…"
 msgstr "در انتظار Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "گرادیان گرم با خط دور"
@@ -7823,6 +9835,9 @@ msgstr "ولزی"
 msgid "West"
 msgstr "غرب"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "زمانی که این سند نخست ساخته شد"
 
@@ -7831,6 +9846,9 @@ msgstr "زمانی که این سند آخرین بار چاپ شد"
 
 msgid "When this document was most recently saved"
 msgstr "زمانی که این سند آخرین بار ذخیره شد"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "فضای خالی"
@@ -7852,6 +9870,9 @@ msgstr "کل جدول"
 
 msgid "Whole words"
 msgstr "کل واژه‌ها"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "پهن"
@@ -7895,6 +9916,9 @@ msgstr "واژه به راست"
 msgid "Word sources"
 msgstr "منابع Word"
 
+msgid "Word template"
+msgstr ""
+
 msgid "Word XML Document (*.xml)"
 msgstr "سند XML Word (*.xml)"
 
@@ -7915,6 +9939,9 @@ msgstr ""
 
 msgid "Words only"
 msgstr "فقط واژه‌ها"
+
+msgid "Work without a window"
+msgstr ""
 
 msgid "Wrap Text"
 msgstr "شکستن متن"
@@ -7937,11 +9964,17 @@ msgstr ""
 msgid "x bar"
 msgstr "x خط‌دار"
 
+msgid "Yards"
+msgstr ""
+
 msgid "Year"
 msgstr "سال"
 
 msgid "Yields"
 msgstr "نتیجه می‌دهد"
+
+msgid "You can also right-click the count in the status bar to change it."
+msgstr ""
 
 msgid "You haven't saved in a while, and AutoSave is off. Save now?"
 msgstr ""
@@ -7967,6 +10000,12 @@ msgstr "جلوه‌های پویانمایی در سیستم شما خاموش �
 msgid "Your system has animation effects turned on."
 msgstr "جلوه‌های پویانمایی در سیستم شما روشن است."
 
+msgid "Zoom to"
+msgstr ""
+
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -7982,11 +10021,41 @@ msgstr "{added}؛ {count} مورد خوانده نشد: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}؛ {n} مورد نادیده گرفته شد (حد {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
+msgid "{chars} characters"
+msgstr ""
+
+msgid "{chars} characters (no spaces)"
+msgstr ""
+
 msgid "{cols}×{rows} Table"
 msgstr "جدول {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "{contributors} مشارکت‌کننده · {commits} کامیت"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} مورد برجسته شد"
@@ -7997,7 +10066,31 @@ msgstr "{count} از {total} صفحه چاپ می‌شود"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} از {total} گیرنده ادغام می‌شود."
 
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
+msgstr ""
+
+msgid "{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list."
 msgstr ""
 
 msgid "{group} settings"
@@ -8029,6 +10122,12 @@ msgstr "{key}+کلیک برای دنبال‌کردن پیوند"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}، {columns} × {rows}، {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (پیش‌فرض)"
@@ -8069,41 +10168,181 @@ msgstr "{name}   {height} × {width} اینچ"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} میلی‌متر"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} از قبل وجود دارد. برای جایگزینی دوباره ذخیره را بزنید."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} با گذرواژه محافظت شده است."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "گزینه‌های {name}"
+
+msgid "{name} vertical"
+msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} یافت نشد."
 
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} entries marked."
 msgstr "{n} مدخل علامت‌گذاری شد."
 
+msgid "{n} ft"
+msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} ساعت پیش"
+msgstr[1] "{n} ساعت پیش"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} خط"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
+msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} دقیقه پیش"
+msgstr[1] "{n} دقیقه پیش"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} mm"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
 msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
 
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} yd"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n}/in"
+msgstr ""
+
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"
+
+msgid "{selected} of {chars} characters"
+msgstr ""
+
+msgid "{selected} of {chars} characters (no spaces)"
+msgstr ""
 
 msgid "{selected} of {words} words"
 msgstr "{selected} از {words} واژه"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
+
+msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr "{width} × {height} میلی‌متر"
@@ -8123,8 +10362,17 @@ msgstr ""
 msgid "{words} words. That's {words} more than I've written today."
 msgstr ""
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "«{text}» ({row}، {series}) یک عدد نیست."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ هیچ‌کدام"

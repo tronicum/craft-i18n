@@ -284,8 +284,9 @@ msgstr "স্বয়ংক্রিয়"
 msgid "Automatically"
 msgstr "স্বয়ংক্রিয়ভাবে"
 
+#, fuzzy
 msgid "AutoSave"
-msgstr ""
+msgstr "স্বয়ংক্রিয় সংরক্ষণ"
 
 msgid "Available"
 msgstr "উপলব্ধ"
@@ -1147,8 +1148,9 @@ msgstr "উপবৃত্ত"
 msgid "Ellipse Tool"
 msgstr "উপবৃত্ত টুল"
 
+#, fuzzy
 msgid "Ellipsis"
-msgstr "উপবৃত্তাকার"
+msgstr "এলিপসিস"
 
 msgid "Em Dash"
 msgstr "এম ড্যাশ"
@@ -2065,8 +2067,9 @@ msgstr "মাস্ক"
 msgid "Matte"
 msgstr "ম্যাট"
 
+#, fuzzy
 msgid "Maximize"
-msgstr "সর্বোচ্চ"
+msgstr "বড় করুন"
 
 msgid "Maximum"
 msgstr "সর্বোচ্চ"
@@ -2134,8 +2137,9 @@ msgstr "মিডটোন"
 msgid "Millimeters"
 msgstr "মিলিমিটার"
 
+#, fuzzy
 msgid "Minimize"
-msgstr "ন্যূনতম"
+msgstr "ছোট করুন"
 
 msgid "Minimum"
 msgstr "ন্যূনতম"
@@ -3824,11 +3828,12 @@ msgctxt "unit"
 msgid "{n} B"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} byte"
 msgid_plural "{n} bytes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} বাইট"
+msgstr[1] "{n} বাইট"
 
 msgctxt "@plural"
 msgid "{n} commit"

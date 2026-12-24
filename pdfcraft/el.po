@@ -205,6 +205,12 @@ msgstr "Ένα κουμπί"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Μια εφαρμογή PDF ανοικτού κώδικα, αναπτυγμένη ανεξάρτητα σε Rust. Άδεια MIT ή Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -244,6 +250,9 @@ msgstr "το έγγραφο πρέπει να διατηρεί τουλάχισ�
 msgid "A document needs at least one page: copy instead"
 msgstr "Ένα έγγραφο πρέπει να έχει τουλάχιστον μία σελίδα: χρησιμοποιήστε αντιγραφή"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Μια χρονοσήμανση εγγράφου καλύπτει όλο το αρχείο και δεν είναι υπογραφή κανενός, οπότε δεν μπορεί να αφαιρεθεί μόνη της."
 
@@ -259,6 +268,9 @@ msgstr ""
 msgid "A form field has additional actions"
 msgstr "Ένα πεδίο φόρμας περιέχει πρόσθετες ενέργειες"
 
+msgid "A form field has text that can't be kept yet."
+msgstr ""
+
 msgid "A form XObject is a transparency group"
 msgstr ""
 
@@ -268,16 +280,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +347,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "Ένα λογότυπο ή όνομα αριστερά από τις καρτέλες, εκεί όπου θα το έδειχνε μια γραμμή τίτλου: του PdfCraft ή της εταιρείας σας."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +385,17 @@ msgstr "Ένα αρχείο PNG ή SVG. Διαβάζεται από αυτή τ�
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "Μια δέσμη ενεργειών"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -382,6 +436,9 @@ msgstr ""
 msgid "A stream uses LZW compression"
 msgstr "Μια ροή χρησιμοποιεί συμπίεση LZW"
 
+msgid "A string is longer than 32767 bytes"
+msgstr ""
+
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Η σύνοψη περιγράφει τον σκοπό και τη διάταξη του πίνακα. Προσθέστε ιδιότητα «Σύνοψη» σε κάθε πίνακα."
 
@@ -393,6 +450,9 @@ msgstr ""
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Ένας πίνακας που συνεχίζεται σε πολλές σελίδες μένει ενωμένος· οι σελίδες ακολουθούν η μία μετά την άλλη στο φύλλο."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr ""
@@ -436,6 +496,9 @@ msgstr "Αποδοχή"
 msgid "Accept entire page"
 msgstr "Αποδοχή ολόκληρης σελίδας"
 
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
+
 msgid "Accepted"
 msgstr "Αποδεκτό"
 
@@ -463,6 +526,9 @@ msgstr "Η άδεια προσβασιμότητας είναι ενεργοπο
 msgid "Accessibility Report"
 msgstr ""
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -477,6 +543,12 @@ msgstr "Acrobat 7.0 και νεότερες εκδόσεις (AES 128 bit)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X και νεότερες εκδόσεις (AES 256 bit)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "Όνομα ενέργειας:"
@@ -498,6 +570,9 @@ msgstr "Πραγματικό μέγεθος"
 
 msgid "Actual text"
 msgstr "Πραγματικό κείμενο"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "Προσθήκη σελιδοδείκτη για κάθε αρχείο"
@@ -582,6 +657,12 @@ msgstr "Προσθήκη φόντου"
 
 msgid "Add background…"
 msgstr "Προσθήκη φόντου…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
+
+msgid "Add Bates numbering to files…"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Προσθήκη αρίθμησης Bates…"
@@ -748,6 +829,12 @@ msgstr "Προσθήκη αυτοκόλλητης σημείωσης"
 msgid "Add strikethrough"
 msgstr "Προσθήκη διακριτής διαγραφής"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "Προσθήκη κειμένου"
 
@@ -808,6 +895,9 @@ msgstr "Προστέθηκε περισσότερες από μία φορές"
 msgid "Added text"
 msgstr "Προστιθέμενο κείμενο"
 
+msgid "Added text frame"
+msgstr ""
+
 msgid "Added the first {n} files in {folder}"
 msgstr "Προστέθηκαν τα πρώτα {n} αρχεία από το {folder}"
 
@@ -855,6 +945,9 @@ msgstr "Advanced…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "Μετά την Υπογραφή, εισαγάγετε τον κωδικό OTT από την εφαρμογή mSzafir στο παράθυρο του CloudSigner και εγκρίνετε την υπογραφή στην εφαρμογή. Με ενεργό τον μόνιμο κωδικό OTT του CloudSigner, ο κωδικός ζητείται μόνο μία φορά κάθε λίγα λεπτά."
+
+msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
+msgstr ""
 
 msgid "AI Assistant"
 msgstr "Βοηθός AI"
@@ -1015,13 +1108,22 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
+msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
 msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1052,6 +1154,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "Ένα άλλο παράθυρο επιλογής αρχείου παραμένει ανοιχτό. Ολοκληρώστε πρώτα τη διαδικασία εκεί."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1136,6 +1241,12 @@ msgstr "Προσαρμοσμένη μάσκα"
 msgid "Archive documents"
 msgstr "Αρχειοθέτηση εγγράφων"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1207,6 +1318,9 @@ msgstr "Τουλάχιστον μία υπογραφή είναι μη έγκυ�
 
 msgid "At most"
 msgstr "Το πολύ"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr ""
@@ -1375,6 +1489,9 @@ msgstr "Πριν από τον αριθμό"
 msgid "Behind text and images"
 msgstr "Πίσω από κείμενο και εικόνες"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr "Καλύτερο για: ένα επίπεδο πάνω σε ποιότητα, ακόμα ελαφρύ"
 
@@ -1414,6 +1531,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr ""
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "Μαύρο σε λευκό"
 
@@ -1432,11 +1552,17 @@ msgstr "Ανάμειξη με το περιεχόμενο της σελίδας"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "Φυλλάδιο"
 
 msgid "Booklet subset:"
 msgstr "Επιλογή όψεων φυλλαδίου:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "Επιλογές σελιδοδεικτών"
@@ -1477,6 +1603,9 @@ msgstr "Και οι δύο μηχανές, συνδυασμένες κατά τ�
 msgid "Bottom left"
 msgstr "Κάτω αριστερά"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "Κάτω δεξιά"
 
@@ -1492,6 +1621,9 @@ msgstr ""
 msgid "Box"
 msgstr "Πλαίσιο"
 
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
+
 msgid "Bring All to Front"
 msgstr "Μεταφορά όλων μπροστά"
 
@@ -1506,6 +1638,9 @@ msgstr "Χρήση δικού σας μοντέλου (απενεργοποιη�
 
 msgid "Browser's print dialog"
 msgstr "Παράθυρο εκτύπωσης του προγράμματος περιήγησης"
+
+msgid "Built-in"
+msgstr ""
 
 msgid "Bulleted list"
 msgstr "Λίστα με κουκκίδες"
@@ -1528,6 +1663,12 @@ msgstr "Στυλ κουμπιού:"
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Τα κουμπιά με ίδιο όνομα και τιμή επιλέγονται μαζί"
 
+msgid "by"
+msgstr ""
+
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Με τους τυπικούς τύπους συσκευών· δεν εφαρμόζονται προφίλ."
 
@@ -1540,8 +1681,14 @@ msgstr "Υπογραφή CAdES (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "Φάκελος υπογραφής CAdES"
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Σειρά υπολογισμού"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "Βαθμονόμηση με δύο σημεία"
@@ -1555,6 +1702,9 @@ msgstr ""
 msgid "Callout"
 msgstr "Πλαίσιο επεξήγησης"
 
+msgid "Camera image"
+msgstr ""
+
 msgid "Can't be read: {e}"
 msgstr "Δεν είναι δυνατή η ανάγνωση: {e}"
 
@@ -1566,6 +1716,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "Ακύρωση σχεδίασης"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Cancel reverse sides"
@@ -1586,6 +1739,9 @@ msgid "Card driver (PKCS #11)"
 msgstr ""
 
 msgid "Card PIN"
+msgstr ""
+
+msgid "Card size"
 msgstr ""
 
 msgid "Case-sensitive"
@@ -1626,6 +1782,12 @@ msgstr "Πιστοποιητικό"
 
 msgid "Certificate authority"
 msgstr "Αρχή πιστοποίησης"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Η κρυπτογράφηση με πιστοποιητικό θα εφαρμοστεί κατά την αποθήκευση"
@@ -1698,6 +1860,9 @@ msgstr ""
 
 msgid "Change link properties"
 msgstr "Αλλαγή ιδιοτήτων συνδέσμου"
+
+msgid "Change marked text"
+msgstr ""
 
 msgid "Change reading options"
 msgstr "Αλλαγή επιλογών ανάγνωσης"
@@ -1783,6 +1948,9 @@ msgstr "Έλεγχος προσβασιμότητας"
 msgid "Check for accessibility…"
 msgstr "Έλεγχος προσβασιμότητας…"
 
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
+
 msgid "Check for updates…"
 msgstr "Έλεγχος για ενημερώσεις…"
 
@@ -1843,6 +2011,9 @@ msgstr "Έλεγχος εγκατάστασης ουγγρικού OCR…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Επιλογές ελέγχου ({on} από 32 σε όλες τις κατηγορίες)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "Έλεγχος σελίδων…"
 
@@ -1867,6 +2038,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1884,6 +2058,9 @@ msgstr "Επιλέξτε φάκελο για τα εξαγόμενα αρχεί�
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Επιλέξτε φάκελο για τις εξαγόμενες σελίδες"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "Επιλέξτε φάκελο για τα αποτελέσματα"
@@ -1905,6 +2082,9 @@ msgstr "Επιλέξτε διάταξη:"
 
 msgid "Choose a logo"
 msgstr "Επιλογή λογότυπου"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Επιλέξτε εικόνα PNG ή JPEG (έως 4 MiB). Η διαφάνεια διατηρείται."
@@ -1990,6 +2170,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr ""
 
@@ -2007,6 +2190,9 @@ msgid "Cleaned up the scan on {n} page."
 msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2101,6 +2287,9 @@ msgstr "Κλείσιμο αναδυόμενου παραθύρου σχολίο�
 msgid "Close file"
 msgstr "Κλείσιμο αρχείου"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2150,6 +2339,9 @@ msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
 msgid "Code sent"
+msgstr ""
+
+msgid "Code set"
 msgstr ""
 
 msgid "Collapse all"
@@ -2212,11 +2404,20 @@ msgstr "Πλάτη στηλών"
 msgid "Column {n}"
 msgstr "Στήλη {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "Διαχωρισμός σε θέσεις"
 
 msgid "Comb of characters"
 msgstr "Χαρακτήρες σε χωριστά πλαίσια"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "Συνδυασμός αρχείων"
@@ -2254,6 +2455,9 @@ msgstr ""
 msgid "Comment list"
 msgstr "Λίστα σχολίων"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "Προσθήκη σχολίων"
 
@@ -2274,6 +2478,9 @@ msgstr "Σχόλια και πεδία φόρμας"
 
 msgid "Comments and markups"
 msgstr "Σχόλια και επισημάνσεις"
+
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
 
 msgid "Comments only"
 msgstr "Μόνο σχόλια"
@@ -2470,6 +2677,9 @@ msgstr "Αντιγράφηκε: {what}"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Τα αντίγραφα, η εκτύπωση διπλής όψης και το χρώμα επιλέγονται στο παράθυρο εκτύπωσης του προγράμματος περιήγησης."
 
@@ -2491,10 +2701,22 @@ msgstr "Αντιγράψτε πρώτα σχόλια"
 msgid "Copy example"
 msgstr ""
 
+msgid "Copy field into grid"
+msgstr ""
+
 msgid "Copy Image"
 msgstr ""
 
 msgid "Copy Image in Original Format"
+msgstr ""
+
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
 msgstr ""
 
 msgid "Copy or cut pages first"
@@ -2544,6 +2766,9 @@ msgstr "διορθώθηκε"
 
 msgid "Corrected scan"
 msgstr "Διορθωμένη σάρωση"
+
+msgid "Corrected text"
+msgstr ""
 
 msgid "Corrected text (Enter commits)"
 msgstr "Διορθωμένο κείμενο (το Enter επιβεβαιώνει)"
@@ -2611,6 +2836,9 @@ msgstr "Δεν ήταν δυνατή η εισαγωγή της εικόνας �
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Δεν ήταν δυνατό το άνοιγμα της αναθεώρησης {n}: {e}"
 
@@ -2628,6 +2856,9 @@ msgstr "Δεν ήταν δυνατό το άνοιγμα της υπογεγρα
 
 msgid "Couldn't open Windows default app settings: {error}"
 msgstr "Δεν ήταν δυνατό το άνοιγμα των ρυθμίσεων προεπιλεγμένων εφαρμογών των Windows: {error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr ""
 
 msgid "Couldn't optimize the file"
 msgstr "Δεν ήταν δυνατή η βελτιστοποίηση του αρχείου"
@@ -2649,6 +2880,9 @@ msgstr "Δεν ήταν δυνατή η ανάγνωση του προφίλ ICC
 
 msgid "Couldn't read {name}: {e}"
 msgstr "Δεν ήταν δυνατή η ανάγνωση του {name}: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Δεν ήταν δυνατή η ανάκτηση του {name}: {e}"
@@ -2776,6 +3010,9 @@ msgstr "Δημιουργία PDF από το πρόχειρο"
 msgid "Create PDF from file…"
 msgstr "Δημιουργία PDF από αρχείο…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "Δημιουργία PDF από εικόνες"
 
@@ -2833,6 +3070,9 @@ msgstr "Δημιουργός"
 msgid "Credit Cards"
 msgstr "Πιστωτικές κάρτες"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr ""
 
@@ -2879,6 +3119,9 @@ msgstr ""
 msgid "Cursor coordinates"
 msgstr "Συντεταγμένες δρομέα"
 
+msgid "Custom calculation script:"
+msgstr ""
+
 msgid "Custom Color"
 msgstr ""
 
@@ -2887,6 +3130,9 @@ msgstr "Προσαρμοσμένη γραμματοσειρά"
 
 msgid "Custom page…"
 msgstr "Προσαρμοσμένη σελίδα…"
+
+msgid "Custom properties"
+msgstr ""
 
 msgid "Custom role"
 msgstr "Προσαρμοσμένος ρόλος"
@@ -2903,14 +3149,26 @@ msgstr "Προσαρμοσμένη επιλογή"
 msgid "Custom size"
 msgstr "Προσαρμοσμένο μέγεθος"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Οι προσαρμοσμένες σφραγίδες θα διατεθούν στη διαδικτυακή έκδοση με επιλογή αρχείων εικόνας"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "Προσαρμοσμένο κείμενο:"
 
 msgid "Custom theme"
 msgstr "Προσαρμοσμένο θέμα"
+
+msgid "Custom zoom (%)"
+msgstr ""
 
 msgid "Custom:"
 msgstr "Προσαρμοσμένο:"
@@ -3106,6 +3364,9 @@ msgstr "Διαγραφή σελίδας"
 msgid "Delete page {label}"
 msgstr "Διαγραφή σελίδας {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "Διαγραφή σελίδων"
 
@@ -3196,6 +3457,12 @@ msgstr "Εντοπίστηκε 1 πεδίο φόρμας"
 msgid "Detected {n} form fields"
 msgstr "Εντοπίστηκαν {n} πεδία φόρμας"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "Χρησιμοποιείται χρώμα συσκευής, αλλά δεν έχει οριστεί προφίλ εξόδου PDF/A"
 
@@ -3217,6 +3484,9 @@ msgstr ""
 msgid "Diagnostic details"
 msgstr "Διαγνωστικές λεπτομέρειες"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "Ψηφιακή ταυτότητα"
 
@@ -3225,6 +3495,9 @@ msgstr "Κωδικός πρόσβασης ψηφιακής ταυτότητας"
 
 msgid "Digital ID required"
 msgstr "Απαιτείται ψηφιακή ταυτότητα"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr ""
@@ -3273,6 +3546,12 @@ msgstr "Αφαίρεση ενσωματωμένων μικρογραφιών σ�
 
 msgid "Discard embedded print settings"
 msgstr "Αφαίρεση ενσωματωμένων ρυθμίσεων εκτύπωσης"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "Αφαίρεση περιεχομένου κρυφών επιπέδων"
@@ -3409,8 +3688,11 @@ msgstr "Χρονοσήμανση εγγράφου"
 msgid "Document title is showing in title bar"
 msgstr "Ο τίτλος του εγγράφου εμφανίζεται στη γραμμή τίτλου"
 
-msgid "Document: {name}"
+msgid "Document view"
 msgstr ""
+
+msgid "Document: {name}"
+msgstr "Έγγραφο: {name}"
 
 msgid "Documents and view"
 msgstr "Έγγραφα και προβολή"
@@ -3457,6 +3739,9 @@ msgstr "Μέγεθος λήψης: {size}"
 msgid "Download with Ollama"
 msgstr "Λήψη με Ollama"
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "Έγινε λήψη του {name}"
 
@@ -3486,6 +3771,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "Μείωση ανάλυσης σε"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "Η τιμή DPI καθορίζει το μέγεθος της εκτυπωμένης σελίδας χωρίς επαναδειγματοληψία της εικόνας."
@@ -3598,6 +3886,12 @@ msgstr "Σύρετε εδώ PDF ή φακέλους ή επιλέξτε τα."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Σύρετε εδώ PDF, εικόνες, αρχεία κειμένου ή φακέλους, ή επιλέξτε τα."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "Αναπτυσσόμενη λίστα"
 
@@ -3636,6 +3930,9 @@ msgstr "Δημιουργία αντιγράφων σελίδων — μετον�
 
 msgid "Duplicate Tab"
 msgstr "Αντιγραφή καρτέλας"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Δυναμική φόρμα XFA με διάταξη από το πρότυπό της: {pages}, {fields}."
@@ -3713,6 +4010,9 @@ msgstr "Επεξεργασία PDF"
 msgid "Edit Action"
 msgstr "Επεξεργασία ενέργειας"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "Επεξεργασία σχολίου"
 
@@ -3721,6 +4021,9 @@ msgstr "Επεξεργασία περιεχομένου"
 
 msgid "Edit content"
 msgstr "Επεξεργασία περιεχομένου"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "Επεξεργασία JavaScript εγγράφου"
@@ -3757,6 +4060,9 @@ msgstr "Επεξεργασία κειμένου…"
 
 msgid "Edit this PDF"
 msgstr "Επεξεργασία αυτού του PDF"
+
+msgid "Edit toolbar"
+msgstr ""
 
 msgid "Edit {field}'s formula"
 msgstr "Επεξεργασία του τύπου του {field}"
@@ -3834,6 +4140,9 @@ msgstr "Τελική οντότητα"
 msgid "Endpoints"
 msgstr "Τελικά σημεία"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "ΜΗΧΑΝΗ · ΣΤΡΑΤΗΓΙΚΗ"
 
@@ -3903,6 +4212,9 @@ msgstr "Εισαγάγετε τον κωδικό δικαιωμάτων για �
 msgid "Enter token PIN"
 msgstr ""
 
+msgid "Enter valid page numbers"
+msgstr ""
+
 msgid "Entire page"
 msgstr "Ολόκληρη η σελίδα"
 
@@ -3924,6 +4236,9 @@ msgstr "Σφάλματα"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "Εκτιμώμενο μέγεθος: περίπου {size}"
@@ -4141,6 +4456,9 @@ msgstr "Έγινε εξαγωγή του {name}"
 msgid "Exported {n} images"
 msgstr "Εξήχθησαν {n} εικόνες"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "Εξαγωγή… {d} από {t}"
 
@@ -4266,6 +4584,9 @@ msgstr "Πεδίο: {field} στη σελίδα {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Πεδία προς επαναφορά (χωρισμένα με κόμματα· κενό: όλα)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Εικόνα {i} από {n}{page}"
 
@@ -4307,6 +4628,9 @@ msgstr "Αρχεία για το {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Τα αρχεία που ανοίγετε στο PdfCraft εμφανίζονται εδώ. Σύρετε ένα PDF οπουδήποτε για να το ανοίξετε."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "Συμπλήρωση και υπογραφή"
@@ -4764,6 +5088,9 @@ msgstr ""
 msgid "Form fill-in and digital signatures"
 msgstr "Συμπλήρωση φορμών και ψηφιακές υπογραφές"
 
+msgid "Form mode"
+msgstr ""
+
 msgid "Form sent to {url} (HTTP {status})."
 msgstr ""
 
@@ -4825,6 +5152,9 @@ msgstr "Από χρώμα"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Από το Finder: επιλέξτε αρχεία, μετά δεξί κλικ > Γρήγορες ενέργειες > “Combine files in PdfCraft”. Δεν εμφανίζεται; Ενεργοποιήστε το μία φορά στο Γρήγορες ενέργειες > Προσαρμογή."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "From scanner…"
 
@@ -4852,11 +5182,17 @@ msgstr "Fronts scanned: {n}. Flip the stack so the last sheet is on top, reload 
 msgid "Full area"
 msgstr "Full area"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "Λειτουργία πλήρους οθόνης"
 
 msgid "Full screen mode ({key}); Esc leaves it"
 msgstr "Λειτουργία πλήρους οθόνης ({key}); Esc"
+
+msgid "Full screen mode with menu bar"
+msgstr ""
 
 msgid "Full-side strip"
 msgstr ""
@@ -4936,6 +5272,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "Επιλογή ομάδας"
 
@@ -4981,6 +5320,9 @@ msgstr "Περιέχει ενέργειες JavaScript (εκτελούνται �
 msgid "Header and footer"
 msgstr "Κεφαλίδα και υποσέλιδο"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Τα κελιά κεφαλίδων (TH) ενημερώνουν για το περιεχόμενο κάθε στήλης ή γραμμής. Επισημάνετε τα κελιά κεφαλίδας."
 
@@ -5010,6 +5352,9 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "Σε αναμονή από τον εκτυπωτή"
+
+msgid "Held for a capture"
+msgstr ""
 
 msgid "Help…"
 msgstr ""
@@ -5098,6 +5443,9 @@ msgstr "Επισήμανση κάλυψης άνω του"
 msgid "Highlight fields"
 msgstr "Επισήμανση πεδίων"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "Στυλ επισήμανσης:"
 
@@ -5127,6 +5475,9 @@ msgid "Home / End"
 msgstr "Home / End"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5192,6 +5543,9 @@ msgstr "Εικόνες και κείμενο (μετατροπή σε PDF)"
 msgid "Images on dark pages"
 msgstr "Εικόνες σε σκοτεινές σελίδες"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5216,6 +5570,12 @@ msgstr "Εισαγωγή του {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Η εισαγωγή δεδομένων θα διατεθεί στη διαδικτυακή έκδοση με επιλογή αρχείων δεδομένων"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "Σε πολλά αρχεία"
 
@@ -5230,6 +5590,9 @@ msgstr "Χρήση Flate αντί για LZW στις ροές με κωδικο
 
 msgid "In tab order"
 msgstr "Με τη σειρά των καρτελών"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "Σε αυτό το αρχείο"
@@ -5257,6 +5620,9 @@ msgstr "Αύξηση εσοχής"
 
 msgid "Information"
 msgstr "Πληροφορίες"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "Αρχική προβολή"
@@ -5484,6 +5850,9 @@ msgstr "παρέμενε στο έγγραφο μετά την αφαίρεση,
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "Λίστα στοιχείων"
 
@@ -5499,6 +5868,9 @@ msgstr ""
 msgid "its alternate text, actual text or expansion has no language (Lang)"
 msgstr ""
 
+msgid "Its certificate chains to {} in the trust list “{}”."
+msgstr ""
+
 msgid "its ID is another Note's too"
 msgstr ""
 
@@ -5510,6 +5882,12 @@ msgstr "Η δέσμη ενεργειών του διαβάζει επίσης π
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Οι ρυθμίσεις ασφαλείας του δεν επιτρέπουν την αντιγραφή σελίδων"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "Ιανουάριος"
@@ -5731,6 +6109,9 @@ msgstr "Κείμενο αριστερής κεφαλίδας"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "Παραλείφθηκαν: {names}"
 
@@ -5767,6 +6148,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Όπως στο macOS (πιο γεμάτες πινελιές, τοποθέτηση υπο-εικονοστοιχείου)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "Όριο"
 
@@ -5779,11 +6163,20 @@ msgstr ""
 msgid "Line ending"
 msgstr "Τέλος γραμμής"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "Αδιαφάνεια γραμμής"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "Στυλ γραμμής:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "Πάχος γραμμής"
@@ -5814,6 +6207,9 @@ msgstr "Εμφάνιση συνδέσμου"
 
 msgid "Link Properties"
 msgstr "Ιδιότητες συνδέσμου"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "Τύπος συνδέσμου:"
@@ -5901,6 +6297,9 @@ msgstr "Κλείδωμα τώρα"
 
 msgid "Lock your signature into the page?"
 msgstr "Κλείδωμα της υπογραφής σας στη σελίδα;"
+
+msgid "locked field"
+msgstr ""
 
 msgid "Logical Reading Order"
 msgstr "Λογική σειρά ανάγνωσης"
@@ -6056,6 +6455,9 @@ msgstr "Επισήμανση εύρους σελίδων"
 msgid "Mark pages for redaction"
 msgstr "Σήμανση σελίδων για οριστική απόκρυψη"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "Σήμανση αυτής της σελίδας ως ελεγμένης (Ctrl+T)"
 
@@ -6064,6 +6466,9 @@ msgstr "Σήμανση με σημάδι επιλογής"
 
 msgid "Marked"
 msgstr "Επισημασμένο"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6120,6 +6525,9 @@ msgstr ""
 msgid "Measure area"
 msgstr "Μέτρηση εμβαδού"
 
+msgid "Measure diameter"
+msgstr ""
+
 msgid "Measure distance"
 msgstr "Μέτρηση απόστασης"
 
@@ -6131,6 +6539,9 @@ msgstr ""
 
 msgid "Measure perimeter"
 msgstr "Μέτρηση περιμέτρου"
+
+msgid "Measure radius"
+msgstr ""
 
 msgid "Measured length"
 msgstr ""
@@ -6149,6 +6560,9 @@ msgstr "Προσκόλληση κατά τη μέτρηση"
 
 msgid "Measuring tool"
 msgstr "Εργαλείο μέτρησης"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr "ΜΕΣΑΙΑ (70-89%)"
@@ -6175,6 +6589,12 @@ msgid "Merging data files needs the desktop app"
 msgstr "Η συγχώνευση αρχείων δεδομένων απαιτεί την εφαρμογή υπολογιστή"
 
 msgid "metadata"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
 msgstr ""
 
 msgid "Metres"
@@ -6216,6 +6636,9 @@ msgstr "Μοντέλο:"
 
 msgid "Modern print"
 msgstr "Σύγχρονη τυπογραφία"
+
+msgid "Modes"
+msgstr ""
 
 msgid "Modify page"
 msgstr "Τροποποίηση σελίδας"
@@ -6331,6 +6754,9 @@ msgstr "Μετακίνηση ετικέτας αργότερα"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "Μετακίνηση σε ομάδα"
 
@@ -6352,6 +6778,9 @@ msgstr "Μετακίνηση πάνω"
 msgid "Moved page"
 msgstr "Μετακινημένη σελίδα"
 
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
+
 msgid "Moves only what must move"
 msgstr "Μετακινεί μόνο ό,τι πρέπει"
 
@@ -6372,6 +6801,9 @@ msgstr "Πολλές λέξεις ή φράσεις"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Πολλαπλασιάζει το φόντο με τη σελίδα: οι λευκές περιοχές το δείχνουν και το κείμενο μένει σκούρο."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "Το N ή το {row} είναι ο αριθμός γραμμής, το {col} ο αριθμός στήλης και το {seq} ο αριθμός κελιού. Χωρίς κανένα από αυτά, ο αριθμός γραμμής μπαίνει στο τέλος."
@@ -6474,6 +6906,12 @@ msgstr "Νέο αρχείο:"
 
 msgid "New file: {name}"
 msgstr "Νέο αρχείο: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "Νέα ετικέτα"
@@ -6607,6 +7045,9 @@ msgstr "Οι σελίδες δεν αναφέρονται σε γραμματο�
 msgid "No form fields were detected"
 msgstr "Δεν εντοπίστηκαν πεδία φόρμας"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6699,6 +7140,9 @@ msgstr ""
 
 msgid "No preview"
 msgstr "Δεν υπάρχει προεπισκόπηση"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "Δεν βρέθηκαν εκτυπωτές. Ελέγξτε ότι ο εκτυπωτής είναι εγκατεστημένος και ότι η ουρά εκτύπωσης εκτελείται και, στη συνέχεια, ανοίξτε ξανά την Εκτύπωση."
@@ -6929,6 +7373,9 @@ msgstr "Δεν υπάρχει ενέργεια για αναίρεση"
 msgid "nothing to undo"
 msgstr "δεν υπάρχει ενέργεια προς αναίρεση"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "Νοέμβριος"
 
@@ -6951,11 +7398,17 @@ msgstr "Αρίθμηση σελίδων"
 msgid "Number pages…"
 msgstr "Αρίθμηση σελίδων…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Αριθμημένη λίστα"
 
 msgid "OCR complete — no text recognized on this page."
 msgstr "Το OCR ολοκληρώθηκε — δεν αναγνωρίστηκε κείμενο σε αυτή τη σελίδα."
+
+msgid "OCR options"
+msgstr ""
 
 msgid "OCR results rejected."
 msgstr "Τα αποτελέσματα OCR απορρίφθηκαν."
@@ -7086,6 +7539,9 @@ msgstr ""
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr ""
 
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
+
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "Μόνο ο κάτοχος μπορεί να αλλάξει την προστασία (ανοίξτε το με τον κωδικό δικαιωμάτων)"
 
@@ -7097,6 +7553,9 @@ msgstr "Αλλάζει μόνο το περιεχόμενο των σελίδω�
 
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "Μόνο οι παραλήπτες μπορούν να ανοίξουν το έγγραφο, ο καθένας με το ιδιωτικό κλειδί του δικού του πιστοποιητικού."
+
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
 
 msgid "Open a document first"
 msgstr "Ανοίξτε πρώτα ένα έγγραφο"
@@ -7200,6 +7659,9 @@ msgstr "ανοίξτε για να δείτε τι θα περιλαμβάνει
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "Άνοιξε από φάκελο υπογραφής CAdES — μόνο για ανάγνωση."
 
@@ -7230,6 +7692,9 @@ msgstr "Ανοίγει τις προτιμήσεις του προγράμματ
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Optical resolution {x} × {y} dpi."
 
@@ -7254,6 +7719,9 @@ msgstr "Βελτιστοποίηση σαρωμένων εγγράφων"
 msgid "Optimize scanned documents…"
 msgstr "Βελτιστοποίηση σαρωμένων εγγράφων…"
 
+msgid "Optimizing"
+msgstr ""
+
 msgid "Optimizing… cleaning up"
 msgstr "Βελτιστοποίηση… εκκαθάριση"
 
@@ -7265,6 +7733,12 @@ msgstr "Βελτιστοποίηση… συγχώνευση πανομοιότ�
 
 msgid "Optimizing… merging image fragments"
 msgstr "Βελτιστοποίηση… συγχώνευση τμημάτων εικόνας"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "Βελτιστοποίηση… αφαίρεση δεδομένων χρήστη"
@@ -7310,6 +7784,9 @@ msgstr "Αρχικό (χωρίς απώλειες)"
 
 msgid "Original: replace pages"
 msgstr "Αρχικό: αντικατάσταση σελίδων"
+
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
 
 msgid "other changes"
 msgstr ""
@@ -7368,6 +7845,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "Προεπισκόπηση εξόδου"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Κωδικός κατόχου (χωρίς περιορισμούς)"
 
@@ -7376,6 +7856,9 @@ msgstr "Πακέτο: {name}"
 
 msgid "PAGE"
 msgstr "ΣΕΛΙΔΑ"
+
+msgid "Page actions"
+msgstr ""
 
 msgid "Page background"
 msgstr "Φόντο σελίδας"
@@ -7388,6 +7871,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "Περιεχόμενο σελίδας"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr ""
@@ -7413,14 +7899,29 @@ msgstr "Ετικέτες σελίδων"
 msgid "Page layout"
 msgstr "Διάταξη σελίδας"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "Μέγιστο σελίδας: {n}%"
 
 msgid "Page navigation"
 msgstr "Πλοήγηση σελίδων"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "Αριθμός σελίδας"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "Μόνο σελίδα"
@@ -7448,6 +7949,12 @@ msgstr "Εύρος σελίδων"
 
 msgid "Page Range Options"
 msgstr "Επιλογές περιοχής σελίδων"
+
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
 
 msgid "Page size"
 msgstr "Μέγεθος σελίδας"
@@ -7497,6 +8004,9 @@ msgstr ""
 msgid "Page {old} → Page {new}"
 msgstr "Σελίδα {old} → σελίδα {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Η σελίδα {pages} άλλαξε μετά την προσθήκη του φόντου, οπότε η δική της λευκή γέμιση μένει απενεργοποιημένη. Σε λευκό χαρτί φαίνεται ίδια."
 
@@ -7505,6 +8015,15 @@ msgstr "Η σελίδα {pages} έχει δική της λευκή γέμιση
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Η σελίδα {page} περιέχει περισσότερο περιεχόμενο από όσο μπορεί να διαβάσει το PdfCraft: ένα μέρος της δεν σχεδιάζεται και μόνο μέρος του κειμένου της μπορεί να αναζητηθεί ή να αντιγραφεί."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "Σελίδα {p}"
@@ -7542,7 +8061,13 @@ msgstr ""
 msgid "Page {p}: {n} untagged content items"
 msgstr ""
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
+msgstr ""
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
 msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
@@ -7587,6 +8112,9 @@ msgstr "Οι σελίδες που χρησιμοποιούν γραμματοσ
 msgid "Pages to Print"
 msgstr "Σελίδες προς εκτύπωση"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Σελίδες των οποίων το κείμενο δεν ήταν δυνατό να διαβαστεί: {n}. Αντιστοιχίες σε αυτές δεν εμφανίζονται."
 
@@ -7597,6 +8125,9 @@ msgid "Pages with renderable text are left alone and reported as skipped"
 msgstr "Οι σελίδες με κείμενο που αποδίδεται μένουν ως έχουν και αναφέρονται ως παραλειπόμενες"
 
 msgid "Pages without a TrimBox"
+msgstr ""
+
+msgid "Pages {pages}"
 msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -7638,6 +8169,9 @@ msgstr "Απόσταση παραγράφων"
 msgid "Part of"
 msgstr "Μέρος του"
 
+msgid "part of the content isn't drawn"
+msgstr ""
+
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "Μέρος αυτής της σελίδας δεν εμφανίζεται: το περιεχόμενό της υπερβαίνει το μέγιστο που σχεδιάζει το PdfCraft για μία σελίδα."
 
@@ -7664,6 +8198,9 @@ msgstr "Επικόλληση μετά"
 
 msgid "Paste an OpenRouter key"
 msgstr "Επικόλληση κλειδιού OpenRouter"
+
+msgid "Paste bookmarks"
+msgstr ""
 
 msgid "Paste comments"
 msgstr "Επικόλληση σχολίων"
@@ -7731,10 +8268,16 @@ msgstr "PDF, εικόνες και κείμενο"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, εικόνες, κείμενο και έγγραφα Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr "Συμβουλές για PDF/A και πρότυπα"
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
+msgstr ""
+
+msgid "PDF/A problems"
 msgstr ""
 
 msgid "PDF/A…"
@@ -7779,6 +8322,12 @@ msgstr ""
 msgid "PdfCraft {v} is available."
 msgstr "Η έκδοση {v} του PdfCraft είναι διαθέσιμη."
 
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
+
 msgid "PdfCraft's own"
 msgstr "Του PdfCraft"
 
@@ -7807,6 +8356,12 @@ msgid "Pick a tool in the quick bar, or type above."
 msgstr "Επιλέξτε εργαλείο από τη γραμμή γρήγορης πρόσβασης ή πληκτρολογήστε παραπάνω."
 
 msgid "Pick page position"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
 msgstr ""
 
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
@@ -7841,6 +8396,9 @@ msgstr "Καρφίτσωμα εργαλείου…"
 
 msgid "Pin folder to Home…"
 msgstr "Καρφίτσωμα φακέλου στην αρχική…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "Καρφίτσωμα στην Αρχική"
@@ -7964,6 +8522,9 @@ msgstr "Προετοιμασία για διανομή"
 
 msgid "Prepare for distribution…"
 msgstr "Προετοιμασία για διανομή…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr ""
@@ -8233,6 +8794,12 @@ msgstr "Νέο OCR ολόκληρης σελίδας"
 msgid "Re-OCR this region"
 msgstr "Νέο OCR αυτής της περιοχής"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "Πληκτρολογήστε ξανά τον κωδικό πρόσβασης"
 
@@ -8290,6 +8857,9 @@ msgstr "Προτιμήσεις ανάγνωσης"
 msgid "Reading preferences…"
 msgstr "Προτιμήσεις ανάγνωσης…"
 
+msgid "Reading the drawing for snapping…"
+msgstr ""
+
 msgid "Reading the printer's settings…"
 msgstr "Ανάγνωση των ρυθμίσεων του εκτυπωτή…"
 
@@ -8310,6 +8880,9 @@ msgstr "Διαβάζει το {name}, που υπολογίζεται αργότ
 
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Διαβάζει το {name}, που δεν υπάρχει στη φόρμα, οπότε δεν παίρνει τιμή από εκεί."
+
+msgid "Real distance"
+msgstr ""
 
 msgid "Real length"
 msgstr ""
@@ -8377,6 +8950,9 @@ msgstr "Αναγνωρίστηκαν {w} λέξεις σε 1 αρχείο"
 msgid "Recognized {w} words in {n} files"
 msgstr "Αναγνωρίστηκαν {w} λέξεις σε {n} αρχεία"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Αναγνώριση κειμένου… αρχείο {d} από {t}"
 
@@ -8412,6 +8988,9 @@ msgstr "Οριστική απόκρυψη σελίδων…"
 
 msgid "Redact text and images"
 msgstr "Οριστική απόκρυψη κειμένου και εικόνων"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "Χρώμα γεμίσματος περιοχής απόκρυψης:"
@@ -8554,6 +9133,9 @@ msgstr "Κατάργηση περικοπής"
 msgid "Remove crop"
 msgstr "Κατάργηση περικοπής"
 
+msgid "Remove from group"
+msgstr ""
+
 msgid "Remove from hotbar"
 msgstr ""
 
@@ -8595,6 +9177,9 @@ msgstr "Αφαίρεση σημάνσεων απόκρυψης"
 
 msgid "Remove saved {what}"
 msgstr "Αφαίρεση αποθηκευμένου στοιχείου: {what}"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "Κατάργηση προστασίας"
@@ -8752,6 +9337,9 @@ msgstr "Αντικατάσταση εικόνας"
 msgid "Replace Image…"
 msgstr "Αντικατάσταση εικόνας…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "Αντικατάσταση σελίδας"
 
@@ -8798,6 +9386,9 @@ msgstr "Αντικατάσταση: σελίδες του {name}"
 
 msgid "Replaces the existing one on those pages."
 msgstr "Αντικαθιστά το υπάρχον στοιχείο στις συγκεκριμένες σελίδες."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "Αντικατάσταση…"
@@ -8970,6 +9561,9 @@ msgstr "Κείμενο δεξιού υποσέλιδου"
 msgid "Right Header Text"
 msgstr "Κείμενο δεξιάς κεφαλίδας"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9088,6 +9682,9 @@ msgid "Rule Name"
 msgstr ""
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9223,7 +9820,13 @@ msgstr "Αποθήκευση συνημμένου…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Αποθήκευση αλλαγών στο «{name}» πριν από το κλείσιμο;"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
+msgstr ""
+
+msgid "Save copies"
 msgstr ""
 
 msgid "Save email draft…"
@@ -9304,8 +9907,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "Οι μετρήσεις αποθηκεύτηκαν."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "Αποθηκευμένες ρυθμίσεις"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "Το PDF για εκτύπωση αποθηκεύτηκε στο {path}"
@@ -9520,8 +10129,14 @@ msgstr "Αναζήτηση σχολίων"
 msgid "Search complete."
 msgstr "Η αναζήτηση ολοκληρώθηκε."
 
+msgid "Search for"
+msgstr ""
+
 msgid "Search panel"
 msgstr "Πίνακας αναζήτησης"
+
+msgid "Search printers"
+msgstr ""
 
 msgid "Search results"
 msgstr ""
@@ -9634,6 +10249,9 @@ msgstr "Επιλέξτε κατηγορία μορφής:"
 msgid "Select Icon"
 msgstr "Επιλογή εικονιδίου"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "Επιλογή σελίδας {label}"
 
@@ -9648,6 +10266,9 @@ msgstr "Επιλέξτε πρώτα κείμενο, πλαίσιο κειμέν�
 
 msgid "Select the items to remove from this document."
 msgstr "Επιλέξτε τα στοιχεία που θα αφαιρεθούν από αυτό το έγγραφο."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Επιλογή των {n} σελίδων με αποτέλεσμα, για εξαγωγή, εκτύπωση ή διαγραφή"
@@ -9673,6 +10294,15 @@ msgstr "Επιλεγμένη περιοχή (σελίδα {page}, {size})"
 msgid "Selected image files: {count}"
 msgstr "Επιλεγμένα αρχεία εικόνας: {count}"
 
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
+
 msgid "Selected points: {n}"
 msgstr ""
 
@@ -9681,6 +10311,9 @@ msgstr ""
 
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Η επιλογή αποτελέσματος εφαρμόζει αυτό το ερώτημα στην εύρεση του εγγράφου προορισμού."
+
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
 
 msgid "Self-signed"
 msgstr "Αυτοϋπογεγραμμένο"
@@ -9745,6 +10378,9 @@ msgstr ""
 
 msgid "Separating page {n}…"
 msgstr "Διαχωρισμός σελίδας {n}…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "Μορφή διαχωριστικών:"
@@ -10006,6 +10642,9 @@ msgstr "Εμφάνιση κωδικού πρόσβασης"
 msgid "Show Report"
 msgstr "Εμφάνιση αναφοράς"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "Εμφάνιση προτύπου {name}"
 
@@ -10090,6 +10729,9 @@ msgstr "Υπογραφή"
 msgid "signature"
 msgstr "υπογραφή"
 
+msgid "Signature actions"
+msgstr ""
+
 msgid "Signature added. Others can move it until it's locked."
 msgstr "Η υπογραφή προστέθηκε. Άλλοι μπορούν να τη μετακινήσουν μέχρι να κλειδωθεί."
 
@@ -10119,6 +10761,12 @@ msgstr "Η υπογραφή κλειδώθηκε στη σελίδα."
 
 msgid "Signature panel"
 msgstr "Πίνακας υπογραφών"
+
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
 
 msgid "Signature valid"
 msgstr "Έγκυρη υπογραφή"
@@ -10237,6 +10885,9 @@ msgstr "Συνεχής προβολή μίας σελίδας"
 msgid "Single word or phrase"
 msgstr "Μία λέξη ή φράση"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "Παράλειψη αρχείων που έχουν ήδη κείμενο"
 
@@ -10298,6 +10949,9 @@ msgstr ""
 msgid "Snapping"
 msgstr "Προσκόλληση"
 
+msgid "Snapshot area"
+msgstr ""
+
 msgid "Social Security Number"
 msgstr "Αριθμός κοινωνικής ασφάλισης"
 
@@ -10321,6 +10975,9 @@ msgstr "Ορισμένοι σελιδοδείκτες δεν εμφανίζον�
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Ορισμένο περιεχόμενο δεν ήταν δυνατό να ταξινομηθεί αξιόπιστα και παρέμεινε στην καταμέτρηση."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Ορισμένα ονόματα σχηματίζονται κατά την εκτέλεση"
@@ -10365,6 +11022,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "εκτείνεται σε δύο παραγράφους"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr "Ταχύτητα:"
 
@@ -10383,6 +11043,9 @@ msgstr "Οι ορθογραφικές σημάνσεις δεν αλλάζουν
 msgid "Spelling suggestions"
 msgstr "Ορθογραφικές προτάσεις"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "Διαχωρισμός εγγράφου"
 
@@ -10397,6 +11060,9 @@ msgstr "Διαχωρισμός σε αρχεία…"
 
 msgid "Split right"
 msgstr "Διαχωρισμός δεξιά"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr ""
@@ -10472,8 +11138,14 @@ msgstr "Έναρξη"
 msgid "Start Checking"
 msgstr "Έναρξη ελέγχου"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "Αρχικός αριθμός σελίδας"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "Βήματα"
@@ -10514,17 +11186,26 @@ msgstr "Αποθήκευση εικόνων JPEG ως JPEG XL (μικρότερ�
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "Ευθυγράμμιση σαρωμένης σελίδας"
 
 msgid "Straighten skewed scans"
 msgstr "Ευθυγράμμιση λοξών σαρώσεων"
 
+msgid "Straighten skewed text lines"
+msgstr ""
+
 msgid "Straighten the page"
 msgstr "Straighten the page"
 
 msgid "Straightens skewed text lines before reading"
 msgstr "Ισιώνει τις κεκλιμένες γραμμές κειμένου πριν από την ανάγνωση"
+
+msgid "Strategy"
+msgstr ""
 
 msgid "Strength: {s}"
 msgstr "Ισχύς: {s}"
@@ -10576,6 +11257,9 @@ msgstr ""
 msgid "Success"
 msgstr ""
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "Πρόταση αλλαγών"
 
@@ -10600,6 +11284,9 @@ msgstr "Σύνοψη με τεχνητή νοημοσύνη"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10618,6 +11305,9 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Μεταβείτε στην προβολή λίστας για να αλλάξετε ποιες σελίδες θα συμπεριληφθούν."
 
@@ -10632,6 +11322,9 @@ msgstr "Γραμματοσειρά συστήματος"
 
 msgid "System print dialog…"
 msgstr "Παράθυρο εκτύπωσης του συστήματος…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10663,6 +11356,9 @@ msgstr "Σειρά μετακίνησης με Tab: μετακινήστε έν�
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: ο επόμενος στόχος κάτω από τον δείκτη"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Τα κελιά του πίνακα πρέπει να βρίσκονται μέσα σε γραμμή. Διορθώστε τις ετικέτες του πίνακα."
 
@@ -10689,6 +11385,9 @@ msgstr "Προσθήκη ετικέτας {type} στο περιεχόμενο"
 
 msgid "Tag form fields"
 msgstr "Επισήμανση πεδίων φόρμας"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "Τύπος ετικέτας"
@@ -10726,6 +11425,9 @@ msgstr "Αφαιρέστε αυτό το μέγεθος χαρτιού από τ
 msgid "Task"
 msgstr "Εργασία"
 
+msgid "Tesseract"
+msgstr ""
+
 msgid "Test voice"
 msgstr "Δοκιμή φωνής"
 
@@ -10740,6 +11442,9 @@ msgstr "Δεν είναι δυνατή η διαγραφή κειμένου κα
 
 msgid "Text box"
 msgstr "Πλαίσιο κειμένου"
+
+msgid "Text box actions"
+msgstr ""
 
 msgid "Text box width"
 msgstr ""
@@ -10877,6 +11582,9 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr "Η ενσωματωμένη μηχανή (καθαρή Rust)"
 
@@ -10940,6 +11648,18 @@ msgstr "Τα αντιγραμμένα σχόλια είναι μεγαλύτερ
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Δεν ήταν δυνατή η εγγραφή του αντιγράφου για επισύναψη: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10950,6 +11670,9 @@ msgid "The device's digital ID isn't available any more; start signing again to 
 msgstr "Η ψηφιακή ταυτότητα της συσκευής δεν είναι πλέον διαθέσιμη· ξεκινήστε ξανά την υπογραφή για να εμφανιστεί."
 
 msgid "The display datum transformation is approximate."
+msgstr ""
+
+msgid "The dock does not allow that change to this panel"
 msgstr ""
 
 msgid "The Dock shows it the next time PdfCraft opens."
@@ -10972,6 +11695,9 @@ msgstr "Το έγγραφο τροποποιήθηκε ενώ επιλέγατε
 
 msgid "The document changed while you were editing field properties."
 msgstr "Το έγγραφο τροποποιήθηκε ενώ επεξεργαζόσασταν τις ιδιότητες των πεδίων."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "Δεν ήταν δυνατή η προετοιμασία του εγγράφου"
@@ -11060,6 +11786,9 @@ msgstr "Το έγγραφο συμμορφώνεται πλέον με το {lev
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Το έγγραφο ανοίγει χωρίς κωδικό. Ο κωδικός απαιτείται για αλλαγή των περιορισμών και εφαρμόζεται κατά την αποθήκευση."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11098,6 +11827,9 @@ msgstr "Οι ρυθμίσεις ασφαλείας του εγγράφου δε�
 
 msgid "The document's security settings don't allow this change"
 msgstr "Οι ρυθμίσεις ασφαλείας του εγγράφου δεν επιτρέπουν αυτή την αλλαγή"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr "Το προσχέδιο περιέχει συνημμένα PDF. Ανοίξτε το με μια εφαρμογή αλληλογραφίας που υποστηρίζει προσχέδια .eml. Στο Outlook.com, δημιουργήστε ένα μήνυμα και επισυνάψτε μόνοι σας τα αποθηκευμένα PDF."
@@ -11141,13 +11873,28 @@ msgstr "Δεν ήταν δυνατή η αλλαγή των ιδιοτήτων �
 msgid "The field properties dialog is no longer open."
 msgstr "Το παράθυρο ιδιοτήτων πεδίων δεν είναι πλέον ανοιχτό."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "Το πεδίο {name} δεν υπάρχει πλέον."
 
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Τα πεδία που κλείδωνε αυτή η υπογραφή ({names}) θα μπορούν να αλλάξουν ξανά."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "the file has no content"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11162,10 +11909,19 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
 msgstr ""
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr ""
+
 msgid "the first heading is an H{n}; headings should not skip levels"
+msgstr ""
+
+msgid "The first page is numbered {label}."
 msgstr ""
 
 msgid "the first row number can be at most {max}"
@@ -11200,6 +11956,9 @@ msgstr "Ο σκοπός της φόρμας και τα πεδία της (ον�
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "The fronts already scanned are kept for the reverse-side pass."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11297,11 +12056,20 @@ msgstr "Τα token της μονάδας δεν περιέχουν ψηφιακ�
 msgid "the name is not a plain file name"
 msgstr "το όνομα δεν είναι απλό όνομα αρχείου"
 
+msgid "the new document could not be opened"
+msgstr ""
+
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "Το νέο αρχείο δεν έχει πλέον καμία υπογραφή ούτε προηγούμενη αναθεώρηση που να τη διατηρεί."
 
 msgid "The newest {n} of {total} PDFs"
 msgstr "Τα {n} νεότερα από {total} PDF"
+
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
 
 msgid "The objects are already aligned."
 msgstr "Τα αντικείμενα είναι ήδη στοιχισμένα."
@@ -11343,6 +12111,9 @@ msgid "The output intent's profile isn't an output (printer) profile"
 msgstr ""
 
 msgid "The output profile can't convert colour to CMYK ({})"
+msgstr ""
+
+msgid "The page can't be previewed"
 msgstr ""
 
 msgid "The page could not be separated: {error}"
@@ -11423,6 +12194,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr ""
 
@@ -11431,6 +12205,9 @@ msgstr "Το PIN είναι λανθασμένο."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "Δεν ήταν δυνατή η ανάκτηση των ψηφιακών ταυτοτήτων από διακριτικά PKCS #11: {e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr ""
 
 msgid "The preview could not be shown."
 msgstr "The preview could not be shown."
@@ -11468,17 +12245,26 @@ msgstr "Ο εκτυπωτής απέρριψε το αίτημα"
 msgid "The printer stopped the job"
 msgstr "Ο εκτυπωτής σταμάτησε την εργασία"
 
+msgid "The printer's paper sizes are still being read"
+msgstr ""
+
 msgid "The printer's reply couldn't be understood"
 msgstr "Η απάντηση του εκτυπωτή δεν έγινε κατανοητή"
 
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "Η σελίδα του παρόχου δεν επέστρεψε εγκαίρως. Δοκιμάστε ξανά."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "Το ακατέργαστο κείμενο περικόπηκε."
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "Η νέα ανάγνωση δεν βρήκε κείμενο· οι υπάρχουσες λέξεις μένουν ως έχουν"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "Η απόκρυψη δεν χωρά στη σελίδα {page}· δεν σημάνθηκε καμία σελίδα."
@@ -11747,6 +12533,9 @@ msgstr "Τα διαχωρισμένα αρχεία δεν είναι προστ�
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr ""
 
@@ -11754,6 +12543,9 @@ msgid "The standard it must meet and where the file goes"
 msgstr "Το πρότυπο που πρέπει να πληροί και πού πηγαίνει το αρχείο"
 
 msgid "The standard structure type {} is mapped to a type that isn't standard"
+msgstr ""
+
+msgid "The start number must be at least 1."
 msgstr ""
 
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
@@ -11828,6 +12620,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11861,6 +12656,30 @@ msgstr "Δεν ήταν δυνατή η ανάκτηση των ψηφιακών
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
 msgstr ""
 
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
+msgstr ""
+
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
 msgstr ""
 
@@ -11892,6 +12711,9 @@ msgid "there are no redaction marks to apply"
 msgstr "δεν υπάρχουν σημάνσεις απόκρυψης προς εφαρμογή"
 
 msgid "There is more than one PDF/X output intent"
+msgstr ""
+
+msgid "There is no document to print."
 msgstr ""
 
 msgid "There is no folder to save the digital ID in."
@@ -12065,11 +12887,20 @@ msgstr "Αυτό το έγγραφο δεν βρίσκεται ακόμη σε �
 msgid "This document isn't password-protected"
 msgstr "Το έγγραφο δεν προστατεύεται με κωδικό"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
+msgid "This document's script is asking"
+msgstr "Το σενάριο αυτού του εγγράφου ρωτά"
+
 msgid "This drawing exceeds the snapping limit; only the first paths are used."
 msgstr "Το σχέδιο υπερβαίνει το όριο προσκόλλησης· χρησιμοποιούνται μόνο οι πρώτες διαδρομές."
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Το πεδίο είναι κλειδωμένο. Ξεκλειδώστε το για να αλλάξετε τις ιδιότητές του."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Η γραμματοσειρά αυτού του πεδίου δεν μπορεί να σχεδιάσει το «{c}» ({code}), γι' αυτό το PdfCraft δείχνει ? στη θέση του. Η τιμή αποθηκεύεται και άλλα προγράμματα προβολής PDF επανασχεδιάζουν το πεδίο από αυτήν."
@@ -12206,8 +13037,17 @@ msgstr "Αυτός ο εκτυπωτής εκτυπώνει μόνο στη μί
 msgid "This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…"
 msgstr "Το πρόγραμμα οδήγησης αυτού του εκτυπωτή δεν δέχεται ρυθμίσεις εκτύπωσης διπλής όψης από άλλα προγράμματα, οπότε ισχύει η δική του ρύθμιση. Αλλάξτε τη στις Ιδιότητες…"
 
+msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
+msgstr "Αυτό το αίτημα προέρχεται από το έγγραφο, όχι από το PdfCraft. Εισαγάγετε κωδικό πρόσβασης μόνο αν εμπιστεύεστε αυτό το έγγραφο."
+
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "αυτή η υπογραφή δεν μπορεί να αφαιρεθεί μόνη της"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr ""
@@ -12266,8 +13106,14 @@ msgstr ""
 msgid "to"
 msgstr "έως"
 
+msgid "to (of {n})"
+msgstr ""
+
 msgid "To change locked fields, also set Locked to No."
 msgstr "Για να αλλάξετε κλειδωμένα πεδία, ορίστε επίσης το «Κλειδωμένο» σε «Όχι»."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12314,6 +13160,9 @@ msgstr "Πάρα πολλά παράθυρα για αυτό το έγγραφο
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12331,6 +13180,9 @@ msgstr "Συμβουλή εργαλείου:"
 
 msgid "Top left"
 msgstr "Πάνω αριστερά"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "Πάνω δεξιά"
@@ -12399,6 +13251,12 @@ msgstr "Επαναφορά των εικόνων JPEG XL στα JPEG από τα
 msgid "Turn off continuous scrolling"
 msgstr "Απενεργοποίηση συνεχούς κύλισης"
 
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
+
 msgid "Turn on continuous scrolling"
 msgstr "Ενεργοποίηση συνεχούς κύλισης"
 
@@ -12419,6 +13277,9 @@ msgstr "Ισιώνει σελίδες που σαρώθηκαν πλάγια ή 
 
 msgid "two cells would both be named {name}"
 msgstr "δύο κελιά θα είχαν το ίδιο όνομα {name}"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "Προβολή δύο σελίδων"
@@ -12544,6 +13405,9 @@ msgstr "Ξεκαρφίτσωμα"
 msgid "Unpin from Home"
 msgstr "Ξεκαρφίτσωμα από την Αρχική"
 
+msgid "Unpin tab"
+msgstr ""
+
 msgid "Unpin tool"
 msgstr "Ξεκαρφίτσωμα εργαλείου"
 
@@ -12573,6 +13437,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "Μη υποστηριζόμενες μετρήσεις"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "Μη επισημασμένο περιεχόμενο"
@@ -12777,6 +13644,9 @@ msgstr "επικύρωση: έγκυρη"
 msgid "validated: validity unknown"
 msgstr "επικύρωση: άγνωστη εγκυρότητα"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "Λήξη ισχύος"
 
@@ -12841,6 +13711,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -12967,6 +13840,9 @@ msgstr "Τι θέλετε να πετύχετε (σειρά, εξαγωγή, δ�
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "Πού πηγαίνει το αρχείο και τι μετράει (μέγεθος, ποιότητα, συμβατότητα)"
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "Λευκό σε μαύρο"
 
@@ -13024,6 +13900,9 @@ msgstr "Λέξεις ή φράσεις για απόκρυψη"
 
 msgid "Work, Personal, a name…"
 msgstr "Εργασία, Προσωπική, ένα όνομα…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "Λειτουργίες χώρου εργασίας"
@@ -13310,6 +14189,9 @@ msgstr "{label} ({n} προβλήματα)"
 msgid "{label} failed: {e}"
 msgstr "Αποτυχία {label}: {e}"
 
+msgid "{list} and {last}"
+msgstr ""
+
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} MiB ({bytes} οκτάδες)"
 
@@ -13334,17 +14216,35 @@ msgstr "Η υπογραφή {names} πιστοποιεί αυτό το έγγρ�
 msgid "{name} (default)"
 msgstr "{name} (προεπιλογή)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (εσείς)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "Το {name} δεν μπορεί να συνδυαστεί: {why}"
 
+msgid "{name} can't be copied into a grid: only text fields and check boxes with one export value can"
+msgstr ""
+
 msgid "{name} has no action"
 msgstr "Το {name} δεν έχει ενέργεια"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "Το {name} είναι μόνο για ανάγνωση"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "Το αρχείο {name} είναι πολύ μεγάλο για λίστα λέξεων (μέγιστο 1 MB)."
@@ -13360,6 +14260,12 @@ msgstr "Τα {name}, {date} και {time} γίνονται το όνομά σα�
 
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: η επιλογή εικόνων θα διατεθεί στη διαδικτυακή έκδοση με επιλογή αρχείων εικόνας"
+
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
 
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: η ενέργεια {other} δεν υποστηρίζεται ακόμη"
@@ -13501,6 +14407,9 @@ msgstr ""
 
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "Δεν ήταν δυνατή η αναζήτηση σε {n} σελίδες· τα αποτελέσματα είναι ελλιπή."
+
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
 
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "{n} σελίδες περιέχουν περισσότερο περιεχόμενο από όσο μπορεί να διαβάσει το PdfCraft, πρώτη η σελίδα {page}: μέρη τους δεν σχεδιάζονται και μόνο μέρος του κειμένου τους μπορεί να αναζητηθεί ή να αντιγραφεί."

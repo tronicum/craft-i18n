@@ -205,6 +205,12 @@ msgstr "Mygtukas"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Švarių patalpų principu kuriama atvirojo kodo PDF programa, parašyta „Rust“ kalba. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr "Spalvotas vaizdas piešiamas {} ppi raiška"
 
@@ -244,6 +250,9 @@ msgstr "dokumente turi likti bent vienas puslapis"
 msgid "A document needs at least one page: copy instead"
 msgstr "Dokumente turi likti bent vienas puslapis: vietoj perkėlimo kopijuokite"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Dokumento laiko žyma apima visą failą ir nėra niekieno parašas, todėl jos negalima pašalinti atskirai."
 
@@ -259,6 +268,9 @@ msgstr "Šriftas neįdėtas"
 msgid "A form field has additional actions"
 msgstr "Formos laukas turi papildomų veiksmų"
 
+msgid "A form field has text that can't be kept yet."
+msgstr ""
+
 msgid "A form XObject is a transparency group"
 msgstr "Formos XObject yra skaidrumo grupė"
 
@@ -268,17 +280,47 @@ msgstr "Formos XObject nurodo kito failo puslapį (nuorodos XObject)"
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr "Formos XObject su pažymėtu turiniu (MCID) piešiamas kartų: {n}"
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr "Grafikos būsena nustato mažesnį nei 1 nepermatomumą"
 
 msgid "A graphics state uses a soft mask"
 msgstr "Grafikos būsena naudoja minkštąją kaukę"
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr "Grafikos būsena naudoja maišymo režimą {}"
 
 msgid "A gray image is drawn at {} ppi"
 msgstr "Pilkas vaizdas piešiamas {} ppi raiška"
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
+msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
 msgstr "antraštės langelis be Scope lentelėje, kurioje nenaudojama Headers"
@@ -306,6 +348,9 @@ msgstr "Logotipas arba pavadinimas kairėje nuo kortelių, kur jį rodytų antra
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr "Tinklelio šešėliavimo spalvos tarp kampų kinta per staigiai, kad būtų galima jas tiksliai konvertuoti į CMYK"
+
+msgid "A name is longer than 127 bytes"
+msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
 msgstr "Puslapių skaičius sustabdo tiekiklį po tiek lapų. Atšaukimas baigia perdavimą anksčiau; jau gauti puslapiai lieka dokumente."
@@ -340,8 +385,17 @@ msgstr "PNG arba SVG failas. Jis skaitomas iš šios vietos kiekvieną kartą pa
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr "PrinterMark anotacija persidengia su TrimBox arba ArtBox"
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "Scenarijus"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr "antras {} jo lentelėje"
@@ -382,6 +436,9 @@ msgstr "Srautas suglaudintas naudojant JBIG2"
 msgid "A stream uses LZW compression"
 msgstr "Srautas suglaudintas naudojant LZW"
 
+msgid "A string is longer than 32767 bytes"
+msgstr ""
+
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Santrauka apibūdina lentelės paskirtį ir išdėstymą. Kiekvienai lentelei pridėkite atributą „Summary“."
 
@@ -393,6 +450,9 @@ msgstr "lentelėje gali būti nuo 1 iki {max} eilučių"
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Per kelis puslapius einanti lentelė lieka vientisa; puslapiai lape eina vienas po kito žemyn."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr "Veiksmas {} neleidžiamas"
@@ -436,6 +496,9 @@ msgstr "Priimti"
 msgid "Accept entire page"
 msgstr "Priimti visą puslapį"
 
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
+
 msgid "Accepted"
 msgstr "Priimta"
 
@@ -463,6 +526,9 @@ msgstr "Prieinamumo leidimo požymis nustatytas"
 msgid "Accessibility Report"
 msgstr "Prieinamumo ataskaita"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -477,6 +543,12 @@ msgstr "„Acrobat 7.0“ ir naujesnės versijos (128 bitų AES)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "„Acrobat X“ ir naujesnės versijos (256 bitų AES)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "Veiksmo pavadinimas:"
@@ -498,6 +570,9 @@ msgstr "Faktinis dydis"
 
 msgid "Actual text"
 msgstr "Faktinis tekstas"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "Pridėti žymelę kiekvienam failui"
@@ -582,6 +657,12 @@ msgstr "Pridėti foną"
 
 msgid "Add background…"
 msgstr "Pridėti foną…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
+
+msgid "Add Bates numbering to files…"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Pridėti Bates numeraciją…"
@@ -748,6 +829,12 @@ msgstr "Pridėti lipnųjį raštelį"
 msgid "Add strikethrough"
 msgstr "Pridėti perbraukimą"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "Pridėti tekstą"
 
@@ -808,6 +895,9 @@ msgstr "Pridėta daugiau nei vieną kartą"
 msgid "Added text"
 msgstr "Pridėtas tekstas"
 
+msgid "Added text frame"
+msgstr ""
+
 msgid "Added the first {n} files in {folder}"
 msgstr "Pridėti pirmieji {n} failai iš aplanko {folder}"
 
@@ -855,6 +945,9 @@ msgstr "Išplėstiniai…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "Paspaudę „Pasirašyti“, „CloudSigner“ lange įveskite OTT kodą iš „mSzafir“ programėlės ir patvirtinkite parašą programėlėje. Įjungus nuolatinį „CloudSigner“ OTT kodą, kodo prašoma tik kartą per kelias minutes."
+
+msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
+msgstr ""
 
 msgid "AI Assistant"
 msgstr "DI asistentas"
@@ -1015,14 +1108,23 @@ msgstr "Paveikslėlis arba forma turi OPI informacijos"
 msgid "An image uses {} colour"
 msgstr "Vaizdas naudoja {} spalvą"
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr "Indeksuotos spalvų erdvės lentelė per trumpa, kad būtų galima ją konvertuoti"
 
 msgid "An inline image uses {} colour"
 msgstr "Įterptinis vaizdas naudoja {} spalvą"
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr "Objektas turi papildomų veiksmų (/AA)"
+
+msgid "an older header and footer (replaced with all others on those pages)"
+msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
 msgstr "Atvirojo kodo PDF aplinka — vietinė, privati ir valdoma scenarijais."
@@ -1052,6 +1154,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "Kitas failų dialogas dar atvertas. Pirmiausia užbaikite veiksmus jame."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1136,6 +1241,12 @@ msgstr "Pasirinktinė kaukė"
 msgid "Archive documents"
 msgstr "Archyvuoti dokumentus"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1207,6 +1318,9 @@ msgstr "Bent vienas parašas negalioja."
 
 msgid "At most"
 msgstr "Daugiausia"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr "Esant dabartinei {ppi} ppi skiriamajai gebai, ši linija turėtų būti {length} {unit}."
@@ -1375,6 +1489,9 @@ msgstr "Prieš numerį"
 msgid "Behind text and images"
 msgstr "Už teksto ir vaizdų"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr "Geriausia tinka: žingsnis aukščiau kokybe, vis tiek lengvas"
 
@@ -1414,6 +1531,9 @@ msgstr "Vieno bito vaizdai"
 msgid "Black & White Document"
 msgstr ""
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "Juoda baltame fone"
 
@@ -1432,11 +1552,17 @@ msgstr "Sulieti su puslapio turiniu"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "Brošiūra"
 
 msgid "Booklet subset:"
 msgstr "Brošiūros dalis:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "Žymelės parinktys"
@@ -1477,6 +1603,9 @@ msgstr "Abu varikliai, sujungiami pagal pasirinktą strategiją"
 msgid "Bottom left"
 msgstr "Apačioje kairėje"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "Apačioje dešinėje"
 
@@ -1492,6 +1621,9 @@ msgstr ""
 msgid "Box"
 msgstr "Stačiakampis"
 
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
+
 msgid "Bring All to Front"
 msgstr "Viską perkelti į priekį"
 
@@ -1506,6 +1638,9 @@ msgstr "Naudoti savo modelį (išjungta pagal numatytuosius parametrus)"
 
 msgid "Browser's print dialog"
 msgstr "Naršyklės spausdinimo dialogas"
+
+msgid "Built-in"
+msgstr ""
 
 msgid "Bulleted list"
 msgstr "Sąrašas su ženkleliais"
@@ -1528,6 +1663,12 @@ msgstr "Mygtuko stilius:"
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Mygtukai su tuo pačiu pavadinimu ir reikšme pasirenkami kartu"
 
+msgid "by"
+msgstr ""
+
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Pagal standartines įrenginių formules; profiliai netaikomi."
 
@@ -1540,8 +1681,14 @@ msgstr "CAdES parašas (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "CAdES parašo vokas"
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Skaičiavimo tvarka"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "Kalibruoti pagal du taškus"
@@ -1555,6 +1702,9 @@ msgstr "Kalibruoti…"
 msgid "Callout"
 msgstr "Išnaša"
 
+msgid "Camera image"
+msgstr ""
+
 msgid "Can't be read: {e}"
 msgstr "Nepavyksta perskaityti: {e}"
 
@@ -1566,6 +1716,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "Atšaukti piešimą"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Atšaukti kitas puses"
@@ -1587,6 +1740,9 @@ msgstr "Kortelės tvarkyklė (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "Kortelės PIN"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "Skiriamos didžiosios ir mažosios raidės"
@@ -1626,6 +1782,12 @@ msgstr "Sertifikatas"
 
 msgid "Certificate authority"
 msgstr "Sertifikavimo įstaiga"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Šifravimas sertifikatu bus pritaikytas įrašant"
@@ -1698,6 +1860,9 @@ msgstr "Keisti raktažodžius"
 
 msgid "Change link properties"
 msgstr "Keisti saito savybes"
+
+msgid "Change marked text"
+msgstr ""
 
 msgid "Change reading options"
 msgstr "Keisti skaitymo parinktis"
@@ -1783,6 +1948,9 @@ msgstr "Tikrinti prieinamumą"
 msgid "Check for accessibility…"
 msgstr "Tikrinti prieinamumą…"
 
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
+
 msgid "Check for updates…"
 msgstr "Tikrinti, ar yra naujinimų…"
 
@@ -1843,6 +2011,9 @@ msgstr "Tikrinamas vengrų kalbos OCR diegimas…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Tikrinimo parinktys (visose kategorijose: {on} iš 32)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "Tikrinami puslapiai…"
 
@@ -1867,6 +2038,9 @@ msgstr "Sėkmingos patikros"
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1884,6 +2058,9 @@ msgstr "Pasirinkite aplanką eksportuojamiems failams"
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Pasirinkite aplanką išskirtiems puslapiams"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "Pasirinkite aplanką rezultatams"
@@ -1905,6 +2082,9 @@ msgstr "Pasirinkite išdėstymą:"
 
 msgid "Choose a logo"
 msgstr "Pasirinkite logotipą"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Pasirinkite PNG arba JPEG paveikslėlį (iki 4 MiB). Skaidrumas išsaugomas."
@@ -1990,6 +2170,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Pasirinkite, kur įrašyti pasirašytą failą. Paslauga jį pasirašys, kai tai padarysite."
 
@@ -2008,6 +2191,9 @@ msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2102,6 +2288,9 @@ msgstr "Uždaryti komentaro iškylantįjį langą"
 msgid "Close file"
 msgstr "Užverti failą"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2152,6 +2341,9 @@ msgstr "CMYK spalvai reikia CMYK spausdinimo sąlygos"
 
 msgid "Code sent"
 msgstr "Kodas išsiųstas"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "Suskleisti viską"
@@ -2213,11 +2405,20 @@ msgstr "Stulpelių pločiai"
 msgid "Column {n}"
 msgstr "Stulpelis {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "Simbolių tinklelis:"
 
 msgid "Comb of characters"
 msgstr "Simboliai atskiruose langeliuose"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "Sujungti failus"
@@ -2255,6 +2456,9 @@ msgstr "Komentuoti ir peržiūrėti"
 msgid "Comment list"
 msgstr "Komentarų sąrašas"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "Komentavimas"
 
@@ -2275,6 +2479,9 @@ msgstr "Komentarai ir formos laukai"
 
 msgid "Comments and markups"
 msgstr "Komentarai ir žymėjimai"
+
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
 
 msgid "Comments only"
 msgstr "Tik komentarai"
@@ -2471,6 +2678,9 @@ msgstr "Nukopijuota: {what}"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Kopijų skaičius, dvipusis spausdinimas ir spalvos pasirenkami naršyklės spausdinimo dialoge."
 
@@ -2492,11 +2702,23 @@ msgstr "Pirmiausia nukopijuokite komentarus"
 msgid "Copy example"
 msgstr ""
 
+msgid "Copy field into grid"
+msgstr ""
+
 msgid "Copy Image"
 msgstr "Kopijuoti paveikslėlį"
 
 msgid "Copy Image in Original Format"
 msgstr "Kopijuoti paveikslėlį originaliu formatu"
+
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
 
 msgid "Copy or cut pages first"
 msgstr "Pirmiausia nukopijuokite arba iškirpkite puslapius"
@@ -2545,6 +2767,9 @@ msgstr "pataisyta"
 
 msgid "Corrected scan"
 msgstr "Pataisytas nuskaitytas vaizdas"
+
+msgid "Corrected text"
+msgstr ""
 
 msgid "Corrected text (Enter commits)"
 msgstr "Pataisytas tekstas (Enter patvirtina)"
@@ -2612,6 +2837,9 @@ msgstr "Nepavyko importuoti parašo paveikslėlio: {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Nepavyko atverti versijos {n}: {e}"
 
@@ -2629,6 +2857,9 @@ msgstr "Nepavyko atverti pasirašytos versijos: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
 msgstr "Nepavyko atverti „Windows“ numatytųjų programų parametrų: {error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr ""
 
 msgid "Couldn't optimize the file"
 msgstr "Nepavyko optimizuoti failo"
@@ -2650,6 +2881,9 @@ msgstr "Nepavyko perskaityti ICC profilio {name}: {e}"
 
 msgid "Couldn't read {name}: {e}"
 msgstr "Nepavyko perskaityti {name}: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Nepavyko atkurti {name}: {e}"
@@ -2777,6 +3011,9 @@ msgstr "Sukurti PDF iš iškarpinės"
 msgid "Create PDF from file…"
 msgstr "Sukurti PDF iš failo…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "Kurti PDF iš paveikslėlių"
 
@@ -2834,6 +3071,9 @@ msgstr "Kūrimo programa"
 msgid "Credit Cards"
 msgstr "Mokėjimo kortelių numeriai"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr "Sertifikatų atšaukimo sąrašo pasirašymas"
 
@@ -2880,6 +3120,9 @@ msgstr ""
 msgid "Cursor coordinates"
 msgstr "Žymeklio koordinatės"
 
+msgid "Custom calculation script:"
+msgstr ""
+
 msgid "Custom Color"
 msgstr ""
 
@@ -2888,6 +3131,9 @@ msgstr "Pasirinktinis šriftas"
 
 msgid "Custom page…"
 msgstr "Pasirinktinis puslapis…"
+
+msgid "Custom properties"
+msgstr ""
 
 msgid "Custom role"
 msgstr "Pasirinktinis vaidmuo"
@@ -2904,14 +3150,26 @@ msgstr "Pasirinktinis rinkinys"
 msgid "Custom size"
 msgstr "Pasirinktinis dydis"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Žiniatinklio versijoje pasirinktiniai antspaudai bus prieinami įdiegus paveikslėlių failų pasirinkimą"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "Pasirinktinis tekstas:"
 
 msgid "Custom theme"
 msgstr "Pasirinktinė tema"
+
+msgid "Custom zoom (%)"
+msgstr ""
 
 msgid "Custom:"
 msgstr "Pasirinktinis:"
@@ -3107,6 +3365,9 @@ msgstr "Naikinti puslapį"
 msgid "Delete page {label}"
 msgstr "Naikinti puslapį {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "Naikinti puslapius"
 
@@ -3199,6 +3460,12 @@ msgstr "Aptiktas 1 formos laukas"
 msgid "Detected {n} form fields"
 msgstr "Aptikta formos laukų: {n}"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "Naudojamos įrenginio spalvos, tačiau nėra PDF/A išvesties profilio"
 
@@ -3220,6 +3487,9 @@ msgstr "Naudojama „DeviceRGB“, tačiau PDF/A išvesties profilis nėra RGB"
 msgid "Diagnostic details"
 msgstr "Diagnostikos informacija"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "Skaitmeninis ID"
 
@@ -3228,6 +3498,9 @@ msgstr "Skaitmeninio ID slaptažodis"
 
 msgid "Digital ID required"
 msgstr "Reikia skaitmeninio ID"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr "Skaitmeninis parašas"
@@ -3276,6 +3549,12 @@ msgstr "Pašalinti įdėtąsias puslapių miniatiūras"
 
 msgid "Discard embedded print settings"
 msgstr "Pašalinti įdėtąsias spausdinimo nuostatas"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "Pašalinti paslėptų sluoksnių turinį"
@@ -3412,6 +3691,9 @@ msgstr "Dokumento laiko žyma"
 msgid "Document title is showing in title bar"
 msgstr "Lango antraštėje rodomas dokumento pavadinimas"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "Dokumentas: {name}"
 
@@ -3460,6 +3742,9 @@ msgstr "Atsisiuntimo dydis: {size}"
 msgid "Download with Ollama"
 msgstr "Atsisiųsti su „Ollama“"
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "Atsisiųsta: {name}"
 
@@ -3490,6 +3775,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "Sumažinti raišką iki"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI nustato spausdinamo puslapio dydį nekeičiant paveikslėlio raiškos."
@@ -3602,6 +3890,12 @@ msgstr "Nuvilkite PDF failus ar aplankus čia arba pasirinkite juos."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Įkelkite PDF, paveikslėlius, tekstinius failus ar aplankus čia arba pasirinkite juos."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "Išskleidžiamasis sąrašas"
 
@@ -3640,6 +3934,9 @@ msgstr "Dubliuoti puslapius — laukai pervadinti"
 
 msgid "Duplicate Tab"
 msgstr "Dubliuoti kortelę"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Pagal šabloną išdėstyta dinaminė XFA forma: {pages}, {fields}."
@@ -3717,6 +4014,9 @@ msgstr "Redaguoti PDF"
 msgid "Edit Action"
 msgstr "Redaguoti veiksmą"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "Redaguoti komentarą"
 
@@ -3725,6 +4025,9 @@ msgstr "Taisyti turinį"
 
 msgid "Edit content"
 msgstr "Redaguoti turinį"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "Redaguoti dokumento „JavaScript“ scenarijų"
@@ -3761,6 +4064,9 @@ msgstr "Redaguoti tekstą…"
 
 msgid "Edit this PDF"
 msgstr "Redaguoti šį PDF"
+
+msgid "Edit toolbar"
+msgstr ""
 
 msgid "Edit {field}'s formula"
 msgstr "Redaguoti lauko {field} formulę"
@@ -3838,6 +4144,9 @@ msgstr "Galutinis subjektas"
 msgid "Endpoints"
 msgstr "Galiniai taškai"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "VARIKLIS · STRATEGIJA"
 
@@ -3907,6 +4216,9 @@ msgstr "Įveskite teisių slaptažodį, kad galėtumėte sujungti"
 msgid "Enter token PIN"
 msgstr ""
 
+msgid "Enter valid page numbers"
+msgstr ""
+
 msgid "Entire page"
 msgstr "Visas puslapis"
 
@@ -3928,6 +4240,9 @@ msgstr "Klaidos"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "Apskaičiuotas dydis: apie {size}"
@@ -4145,6 +4460,9 @@ msgstr "Eksportuota: {name}"
 msgid "Exported {n} images"
 msgstr "Eksportuota paveikslėlių: {n}"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "Eksportuojama… {d} iš {t}"
 
@@ -4270,6 +4588,9 @@ msgstr "Laukas {field}, puslapis {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Atkuriami laukai (atskirti kableliais; tuščia reikšmė – visi)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Paveikslas {i} iš {n}{page}"
 
@@ -4311,6 +4632,9 @@ msgstr "Failai: {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Čia rodomi „PdfCraft“ atverti failai. Įkelkite PDF bet kurioje vietoje, kad jį atvertumėte."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "Pildyti ir pasirašyti"
@@ -4768,6 +5092,9 @@ msgstr "formos pildymas"
 msgid "Form fill-in and digital signatures"
 msgstr "Formų pildymas ir skaitmeniniai parašai"
 
+msgid "Form mode"
+msgstr ""
+
 msgid "Form sent to {url} (HTTP {status})."
 msgstr "Forma išsiųsta čia: {url} (HTTP {status})."
 
@@ -4829,6 +5156,9 @@ msgstr "Iš spalvos"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Iš Finder: pažymėkite failus, tada dešinysis spustelėjimas > Greiti veiksmai > “Combine files in PdfCraft”. Nėra sąraše? Vieną kartą įjunkite per Greiti veiksmai > Tinkinti."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "Iš skaitytuvo…"
 
@@ -4856,11 +5186,17 @@ msgstr "Nuskaityta pirmųjų pusių: {n}. Apverskite krūvą, kad viršuje būt�
 msgid "Full area"
 msgstr "Visas plotas"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "Viso ekrano veiksena"
 
 msgid "Full screen mode ({key}); Esc leaves it"
 msgstr "Viso ekrano veiksena ({key}); Esc"
+
+msgid "Full screen mode with menu bar"
+msgstr ""
 
 msgid "Full-side strip"
 msgstr ""
@@ -4940,6 +5276,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "Grupės pasirinkimas"
 
@@ -4985,6 +5324,9 @@ msgstr "Turi JavaScript veiksmų (bus vykdomi M6 etape)"
 msgid "Header and footer"
 msgstr "Antraštė ir poraštė"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Antraščių langeliai (TH) nurodo klausytojui kiekvieno stulpelio ar eilutės paskirtį. Pažymėkite antraščių langelius."
 
@@ -5014,6 +5356,9 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "Spausdintuvo sulaikyta"
+
+msgid "Held for a capture"
+msgstr ""
 
 msgid "Help…"
 msgstr "Žinynas…"
@@ -5102,6 +5447,9 @@ msgstr "Paryškinti padengimą virš"
 msgid "Highlight fields"
 msgstr "Paryškinti laukus"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "Paryškinimo stilius:"
 
@@ -5131,6 +5479,9 @@ msgid "Home / End"
 msgstr "Home / End"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5196,6 +5547,9 @@ msgstr "Paveikslėliai ir tekstas (konvertuoti į PDF)"
 msgid "Images on dark pages"
 msgstr "Vaizdai tamsiuose puslapiuose"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5220,6 +5574,12 @@ msgstr "Importuoti {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Žiniatinklio versijoje duomenis bus galima importuoti įdiegus duomenų failų pasirinkimą"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "Keliuose failuose"
 
@@ -5234,6 +5594,9 @@ msgstr "LZW koduotiems srautams naudoti „Flate“"
 
 msgid "In tab order"
 msgstr "Skirtukų tvarka"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "Šiame faile"
@@ -5261,6 +5624,9 @@ msgstr "Įtrauka"
 
 msgid "Information"
 msgstr "Informacija"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "Pradinis rodinys"
@@ -5488,6 +5854,9 @@ msgstr "pašalinus jis vis dar buvo dokumente, todėl pakeitimas atšauktas"
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "Elementų sąrašas"
 
@@ -5503,6 +5872,9 @@ msgstr "alternatyvusis tekstas yra kito elemento alternatyviojo teksto viduje ir
 msgid "its alternate text, actual text or expansion has no language (Lang)"
 msgstr "jo alternatyvusis tekstas, tikrasis tekstas ar išplėtimas neturi kalbos (Lang)"
 
+msgid "Its certificate chains to {} in the trust list “{}”."
+msgstr ""
+
 msgid "its ID is another Note's too"
 msgstr "tokį patį ID turi ir kitas Note"
 
@@ -5514,6 +5886,12 @@ msgstr "Jo scenarijus taip pat skaito laukus, kurių pavadinimus sudaro vykdymo 
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Saugos nuostatos neleidžia kopijuoti puslapių"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "sausis"
@@ -5735,6 +6113,9 @@ msgstr "Kairysis antraštės tekstas"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "Neįtraukti: {names}"
 
@@ -5771,6 +6152,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Kaip „macOS“ (pilnesni brūkšniai, subpikselinis išdėstymas)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "Riba:"
 
@@ -5783,11 +6167,20 @@ msgstr "Linijos spalva"
 msgid "Line ending"
 msgstr "Linijos galas"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "Linijos nepermatomumas"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "Linijos stilius:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "Linijos storis"
@@ -5818,6 +6211,9 @@ msgstr "Saito išvaizda"
 
 msgid "Link Properties"
 msgstr "Saito savybės"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "Saito tipas:"
@@ -5905,6 +6301,9 @@ msgstr "Įtvirtinti dabar"
 
 msgid "Lock your signature into the page?"
 msgstr "Įtvirtinti parašą puslapyje?"
+
+msgid "locked field"
+msgstr ""
 
 msgid "Logical Reading Order"
 msgstr "Loginė skaitymo tvarka"
@@ -6060,6 +6459,9 @@ msgstr "Pažymėti puslapių intervalą"
 msgid "Mark pages for redaction"
 msgstr "Pažymėti puslapius konfidencialios informacijos šalinimui"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "Pažymėti šį puslapį kaip peržiūrėtą (Ctrl+T)"
 
@@ -6068,6 +6470,9 @@ msgstr "Pažymėti varnele"
 
 msgid "Marked"
 msgstr "Pažymėta"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr "MarkInfo Suspects yra true: žymos pažymėtos kaip nepatikimos"
@@ -6124,6 +6529,9 @@ msgstr ""
 msgid "Measure area"
 msgstr "Matuoti plotą"
 
+msgid "Measure diameter"
+msgstr ""
+
 msgid "Measure distance"
 msgstr "Matuoti atstumą"
 
@@ -6135,6 +6543,9 @@ msgstr "Liniuote išmatuokite vieną iš toliau esančių linijų nuo vienos gal
 
 msgid "Measure perimeter"
 msgstr "Matuoti perimetrą"
+
+msgid "Measure radius"
+msgstr ""
 
 msgid "Measured length"
 msgstr "Išmatuotas ilgis"
@@ -6153,6 +6564,9 @@ msgstr "Matavimo pritraukimas"
 
 msgid "Measuring tool"
 msgstr "Matavimo įrankis"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr "VIDUTINIS (70-89%)"
@@ -6180,6 +6594,12 @@ msgstr "Duomenų failams sujungti reikalinga darbalaukio programa"
 
 msgid "metadata"
 msgstr "metaduomenys"
+
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
 
 msgid "Metres"
 msgstr ""
@@ -6220,6 +6640,9 @@ msgstr "Modelis:"
 
 msgid "Modern print"
 msgstr "Šiuolaikinis spaudinys"
+
+msgid "Modes"
+msgstr ""
 
 msgid "Modify page"
 msgstr "Keisti puslapį"
@@ -6335,6 +6758,9 @@ msgstr "Perkelti žymą vėliau"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "Perkelti į grupę"
 
@@ -6356,6 +6782,9 @@ msgstr "Perkelti aukštyn"
 msgid "Moved page"
 msgstr "Perkeltas puslapis"
 
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
+
 msgid "Moves only what must move"
 msgstr "Perkelia tik tai, ką būtina"
 
@@ -6376,6 +6805,9 @@ msgstr "Keli žodžiai ar frazės"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Padaugina foną su puslapiu: baltose vietose jis matomas, o tekstas lieka tamsus."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N arba {row} – eilutės numeris, {col} – stulpelio numeris, {seq} – langelio numeris. Jei nė vieno nėra, eilutės numeris pridedamas gale."
@@ -6478,6 +6910,12 @@ msgstr "Naujas failas:"
 
 msgid "New file: {name}"
 msgstr "Naujas failas: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "Nauja žyma"
@@ -6611,6 +7049,9 @@ msgstr "Puslapiuose nenaudojami jokie šriftai."
 msgid "No form fields were detected"
 msgstr "Formos laukų neaptikta"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6703,6 +7144,9 @@ msgstr "Nėra įdiegtų papildinių. Papildinys yra vienas .wasm failas; įdieki
 
 msgid "No preview"
 msgstr "Peržiūros nėra"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "Spausdintuvų nerasta. Patikrinkite, ar spausdintuvas įdiegtas ir ar veikia spausdinimo eilė, tada vėl atverkite Spausdinti."
@@ -6933,6 +7377,9 @@ msgstr "Nėra ko anuliuoti"
 msgid "nothing to undo"
 msgstr "nėra ką atšaukti"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "lapkritis"
 
@@ -6955,11 +7402,17 @@ msgstr "Numeruoti puslapius"
 msgid "Number pages…"
 msgstr "Numeruoti puslapius…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Numeruotas sąrašas"
 
 msgid "OCR complete — no text recognized on this page."
 msgstr "OCR baigtas — šiame puslapyje tekstas neatpažintas."
+
+msgid "OCR options"
+msgstr ""
 
 msgid "OCR results rejected."
 msgstr "OCR rezultatai atmesti."
@@ -7090,6 +7543,9 @@ msgstr "Siųskite tik tuo atveju, jei pasitikite šiuo dokumentu ir paskirties v
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr "Siųskite tik tuo atveju, jei pasitikite šiuo dokumentu ir paskirties vieta. Formos duomenys palieka šį kompiuterį."
 
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
+
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "Dokumento apsaugą gali keisti tik savininkas (atverkite dokumentą naudodami teisių slaptažodį)"
 
@@ -7101,6 +7557,9 @@ msgstr "Keičiamas tik puslapio turinys: saitai, komentarai, formos laukai ir ž
 
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "Dokumentą gali atverti tik gavėjai, kiekvienas savo sertifikato privačiuoju raktu."
+
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
 
 msgid "Open a document first"
 msgstr "Pirmiausia atverkite dokumentą"
@@ -7204,6 +7663,9 @@ msgstr "atverkite ir peržiūrėkite turinį"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "Atverta iš CAdES parašo voko — tik skaityti."
 
@@ -7234,6 +7696,9 @@ msgstr "Atveriamos spausdintuvo tvarkyklės nuostatos. Jos įrašomos visiems š
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr "OpenType šriftų programoms reikia PDF 1.6, naujesnės versijos nei leidžia {}"
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Optinė skyra {x} × {y} dpi."
 
@@ -7258,6 +7723,9 @@ msgstr "Optimizuoti nuskaitytus dokumentus"
 msgid "Optimize scanned documents…"
 msgstr "Optimizuoti nuskaitytus dokumentus…"
 
+msgid "Optimizing"
+msgstr ""
+
 msgid "Optimizing… cleaning up"
 msgstr "Optimizuojama… tvarkoma"
 
@@ -7269,6 +7737,12 @@ msgstr "Optimizuojama… jungiami vienodi objektai"
 
 msgid "Optimizing… merging image fragments"
 msgstr "Optimizuojama… jungiami vaizdo fragmentai"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "Optimizuojama… šalinami naudotojo duomenys"
@@ -7314,6 +7788,9 @@ msgstr "Originalas (be nuostolių)"
 
 msgid "Original: replace pages"
 msgstr "Pradinis dokumentas: pakeisti puslapius"
+
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
 
 msgid "other changes"
 msgstr "kiti pakeitimai"
@@ -7372,6 +7849,9 @@ msgstr "Išvesties paskirtys su profiliais nenaudoja vieno bendro profilio"
 msgid "Output preview"
 msgstr "Išvesties peržiūra"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Savininko slaptažodis (apribojimai netaikomi)"
 
@@ -7380,6 +7860,9 @@ msgstr "Paketas: {name}"
 
 msgid "PAGE"
 msgstr "PUSLAPIS"
+
+msgid "Page actions"
+msgstr ""
 
 msgid "Page background"
 msgstr "Puslapio fonas"
@@ -7392,6 +7875,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "Puslapio turinys"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "puslapio turinys"
@@ -7417,14 +7903,29 @@ msgstr "Puslapių žymos"
 msgid "Page layout"
 msgstr "Puslapio išdėstymas"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "Puslapio didžiausia vertė: {n} %"
 
 msgid "Page navigation"
 msgstr "Naršymas puslapiuose"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "Puslapio numeris"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "Tik puslapis"
@@ -7452,6 +7953,12 @@ msgstr "Puslapių intervalas"
 
 msgid "Page Range Options"
 msgstr "Puslapių intervalo parinktys"
+
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
 
 msgid "Page size"
 msgstr "Puslapio dydis"
@@ -7501,6 +8008,9 @@ msgstr "Puslapis {n} iš {total}"
 msgid "Page {old} → Page {new}"
 msgstr "{old} puslapis → {new} puslapis"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Puslapis pasikeitė po fono pridėjimo, todėl jo baltas užpildas lieka išjungtas: {pages}. Ant balto popieriaus jis atrodo taip pat."
 
@@ -7509,6 +8019,15 @@ msgstr "Puslapis su savo baltu užpildu, kuris paslėptų foną: {pages}. Pakeis
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "{page} puslapyje yra daugiau turinio, nei PdfCraft gali perskaityti: dalis nepiešiama, o rasti ar nukopijuoti galima tik dalį jo teksto."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "{p} puslapis"
@@ -7546,8 +8065,14 @@ msgstr "Puslapis {p}: turinio elementų be žymų: {n}"
 msgid "Page {p}: {n} untagged content items"
 msgstr "Puslapis {p}: turinio elementų be žymų: {n}"
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
 msgstr "Puslapis {} turi papildomų veiksmų"
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
+msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
 msgstr "{} puslapio TrimBox, BleedBox ir CropBox nepersidengia"
@@ -7591,6 +8116,9 @@ msgstr "Puslapiai, kuriuose naudojami Type 3 šriftai, spausdinami kaip vaizdai,
 msgid "Pages to Print"
 msgstr "Spausdinami puslapiai"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Puslapiai, kurių teksto nepavyko perskaityti: {n}. Atitikmenys juose neišvardyti."
 
@@ -7602,6 +8130,9 @@ msgstr "Puslapiai su atvaizduojamu tekstu paliekami nepakeisti ir nurodomi kaip 
 
 msgid "Pages without a TrimBox"
 msgstr "Puslapiai be TrimBox"
+
+msgid "Pages {pages}"
+msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
 msgstr "Puslapiai pasikeitė po fono pridėjimo, todėl jų balti užpildai lieka išjungti: {pages}. Ant balto popieriaus jie atrodo taip pat."
@@ -7642,6 +8173,9 @@ msgstr "Tarpas tarp pastraipų"
 msgid "Part of"
 msgstr "Dalis iš"
 
+msgid "part of the content isn't drawn"
+msgstr ""
+
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "Dalis šio puslapio nerodoma: jo turinys viršija didžiausią kiekį, kurį PdfCraft nupiešia vienam puslapiui."
 
@@ -7668,6 +8202,9 @@ msgstr "Įdėti po"
 
 msgid "Paste an OpenRouter key"
 msgstr "Įklijuokite OpenRouter raktą"
+
+msgid "Paste bookmarks"
+msgstr ""
 
 msgid "Paste comments"
 msgstr "Įklijuoti komentarus"
@@ -7735,11 +8272,17 @@ msgstr "PDF, paveikslėliai ir tekstas"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, paveikslėliai, tekstas ir Office dokumentai"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr "Patarimai dėl PDF/A ir standartų"
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
 msgstr "PDF/A įterpia išvesties paskirties ICC profilį: pasirinkite profilio failą"
+
+msgid "PDF/A problems"
+msgstr ""
 
 msgid "PDF/A…"
 msgstr "PDF/A…"
@@ -7783,6 +8326,12 @@ msgstr ""
 msgid "PdfCraft {v} is available."
 msgstr "Išleista „PdfCraft“ versija {v}."
 
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
+
 msgid "PdfCraft's own"
 msgstr "PdfCraft"
 
@@ -7811,6 +8360,12 @@ msgid "Pick a tool in the quick bar, or type above."
 msgstr "Pasirinkite įrankį sparčiojoje juostoje arba įveskite paieškos tekstą aukščiau."
 
 msgid "Pick page position"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
 msgstr ""
 
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
@@ -7845,6 +8400,9 @@ msgstr "Prisegti įrankį…"
 
 msgid "Pin folder to Home…"
 msgstr "Prisegti aplanką prie pradžios lango…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "Prisegti pradžioje"
@@ -7968,6 +8526,9 @@ msgstr "Parengti platinimui"
 
 msgid "Prepare for distribution…"
 msgstr "Parengti platinimui…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr "Ruošiamas formų aptikimas…"
@@ -8237,6 +8798,12 @@ msgstr "Iš naujo atpažinti visą puslapį"
 msgid "Re-OCR this region"
 msgstr "Iš naujo atpažinti šią sritį"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "Pakartokite slaptažodį"
 
@@ -8294,6 +8861,9 @@ msgstr "Skaitymo nuostatos"
 msgid "Reading preferences…"
 msgstr "Skaitymo nuostatos…"
 
+msgid "Reading the drawing for snapping…"
+msgstr ""
+
 msgid "Reading the printer's settings…"
 msgstr "Skaitomi spausdintuvo nustatymai…"
 
@@ -8314,6 +8884,9 @@ msgstr "Skaito {name}, kuris skaičiuojamas vėliau, todėl rodo seną reikšmę
 
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Skaito {name}, kurio formoje nėra, todėl iš ten negauna jokios reikšmės."
+
+msgid "Real distance"
+msgstr ""
 
 msgid "Real length"
 msgstr ""
@@ -8381,6 +8954,9 @@ msgstr "1 faile atpažinta žodžių: {w}"
 msgid "Recognized {w} words in {n} files"
 msgstr "{n} failuose atpažinta žodžių: {w}"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Atpažįstamas tekstas… failas {d} iš {t}"
 
@@ -8416,6 +8992,9 @@ msgstr "Pašalinti konfidencialią informaciją iš puslapių…"
 
 msgid "Redact text and images"
 msgstr "Pašalinti konfidencialią informaciją iš teksto ir paveikslėlių"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "Šalinamos srities užpildo spalva:"
@@ -8558,6 +9137,9 @@ msgstr "Pašalinti apkarpymą"
 msgid "Remove crop"
 msgstr "Pašalinti apkarpymą"
 
+msgid "Remove from group"
+msgstr ""
+
 msgid "Remove from hotbar"
 msgstr ""
 
@@ -8599,6 +9181,9 @@ msgstr "Pašalinti konfidencialios informacijos šalinimo žymas"
 
 msgid "Remove saved {what}"
 msgstr "Pašalinti įrašytą {what}"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "Pašalinti apsaugą"
@@ -8756,6 +9341,9 @@ msgstr "Pakeisti paveikslėlį"
 msgid "Replace Image…"
 msgstr "Pakeisti paveikslėlį…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "Pakeisti puslapį"
 
@@ -8802,6 +9390,9 @@ msgstr "Pakaitinis dokumentas: {name} puslapiai"
 
 msgid "Replaces the existing one on those pages."
 msgstr "Tuose puslapiuose pakeičia esamą."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "Pakeisti…"
@@ -8974,6 +9565,9 @@ msgstr "Dešinysis poraštės tekstas"
 msgid "Right Header Text"
 msgstr "Dešinysis antraštės tekstas"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9092,6 +9686,9 @@ msgid "Rule Name"
 msgstr "Taisyklės pavadinimas"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9227,8 +9824,14 @@ msgstr "Įrašyti priedą…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Prieš užveriant įrašyti „{name}“ pakeitimus?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "Įrašyti pakeitimus?"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr "Išsaugoti el. laiško juodraštį…"
@@ -9308,8 +9911,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "Matavimai įrašyti."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "Išsaugoti nustatymai"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "Spausdinimui parengtas PDF įrašytas į {path}"
@@ -9524,8 +10133,14 @@ msgstr "Ieškoti komentaruose"
 msgid "Search complete."
 msgstr "Paieška baigta."
 
+msgid "Search for"
+msgstr ""
+
 msgid "Search panel"
 msgstr "Paieškos skydelis"
+
+msgid "Search printers"
+msgstr ""
 
 msgid "Search results"
 msgstr "Paieškos rezultatai"
@@ -9638,6 +10253,9 @@ msgstr "Pasirinkite formato kategoriją:"
 msgid "Select Icon"
 msgstr "Pasirinkti piktogramą"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "Pasirinkti puslapį {label}"
 
@@ -9652,6 +10270,9 @@ msgstr "Pirmiausia pažymėkite tekstą, teksto laukelį arba paveikslėlį"
 
 msgid "Select the items to remove from this document."
 msgstr "Pasirinkite iš dokumento šalinamus elementus."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Pažymėti {n} puslapius su atitikmeniu išskleidimui, spausdinimui ar trynimui"
@@ -9677,6 +10298,15 @@ msgstr "Pasirinkta sritis ({page} puslapis, {size})"
 msgid "Selected image files: {count}"
 msgstr "Pasirinkti paveikslėlių failai: {count}"
 
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
+
 msgid "Selected points: {n}"
 msgstr ""
 
@@ -9685,6 +10315,9 @@ msgstr ""
 
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Pasirinkus rezultatą ši užklausa pritaikoma tikslinio dokumento paieškai."
+
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
 
 msgid "Self-signed"
 msgstr "Savarankiškai pasirašytas"
@@ -9749,6 +10382,9 @@ msgstr ""
 
 msgid "Separating page {n}…"
 msgstr "Atskiriamos {n} puslapio spalvos…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "Skirtuko stilius:"
@@ -10010,6 +10646,9 @@ msgstr "Rodyti slaptažodį"
 msgid "Show Report"
 msgstr "Rodyti ataskaitą"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "Rodyti šabloną {name}"
 
@@ -10094,6 +10733,9 @@ msgstr "Parašas"
 msgid "signature"
 msgstr "parašas"
 
+msgid "Signature actions"
+msgstr ""
+
 msgid "Signature added. Others can move it until it's locked."
 msgstr "Parašas pridėtas. Kiti gali jį perkelti, kol jis neįtvirtintas."
 
@@ -10123,6 +10765,12 @@ msgstr "Parašas įtvirtintas puslapyje."
 
 msgid "Signature panel"
 msgstr "Parašų skydelis"
+
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
 
 msgid "Signature valid"
 msgstr "Parašas galioja"
@@ -10241,6 +10889,9 @@ msgstr "Vienas puslapis, nepertraukiamas rodinys"
 msgid "Single word or phrase"
 msgstr "Vienas žodis ar frazė"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "Praleisti failus, kuriuose jau yra teksto"
 
@@ -10302,6 +10953,9 @@ msgstr "Prilipti prie taškų ir linijų (Alt praleidžia)"
 msgid "Snapping"
 msgstr "Pritraukimas"
 
+msgid "Snapshot area"
+msgstr ""
+
 msgid "Social Security Number"
 msgstr "Socialinio draudimo numeris"
 
@@ -10325,6 +10979,9 @@ msgstr "Kai kurios žymelės nerodomos: skydelyje pateikiamas ribotas jų skaič
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Dalies turinio nepavyko patikimai klasifikuoti, todėl jis liko įtrauktas į skaičių."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Kai kurie pavadinimai sudaromi vykdymo metu"
@@ -10369,6 +11026,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "apima dvi pastraipas"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr "Greitis:"
 
@@ -10387,6 +11047,9 @@ msgstr "Rašybos žymės nekeičia dokumento. Pasiūlymus pamatysite spustelėj�
 msgid "Spelling suggestions"
 msgstr "Rašybos pasiūlymai"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "Skaidyti dokumentą"
 
@@ -10401,6 +11064,9 @@ msgstr "Skaidyti į failus…"
 
 msgid "Split right"
 msgstr "Skaidyti į dešinę"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr "Taškinė spalva {}"
@@ -10476,8 +11142,14 @@ msgstr "Pradėti"
 msgid "Start Checking"
 msgstr "Pradėti tikrinimą"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "Pradinio puslapio numeris"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "Veiksmai"
@@ -10518,17 +11190,26 @@ msgstr "Saugoti JPEG paveikslus kaip JPEG XL (mažesni, galima atšaukti; reikia
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "Ištiesinti nuskaitytą puslapį"
 
 msgid "Straighten skewed scans"
 msgstr "Ištiesinti pakrypusius nuskaitytus vaizdus"
 
+msgid "Straighten skewed text lines"
+msgstr ""
+
 msgid "Straighten the page"
 msgstr "Ištiesinti puslapį"
 
 msgid "Straightens skewed text lines before reading"
 msgstr "Prieš skaitant ištiesina pasvirusias teksto eilutes"
+
+msgid "Strategy"
+msgstr ""
 
 msgid "Strength: {s}"
 msgstr "Stiprumas: {s}"
@@ -10580,6 +11261,9 @@ msgstr ""
 msgid "Success"
 msgstr "Pavyko"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "Siūlyti pakeitimus"
 
@@ -10604,6 +11288,9 @@ msgstr "Apibendrinti su DI"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr "Santrauka: klaidų – {errors}, įspėjimų – {warnings}, informacijos – {info}"
 
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10622,6 +11309,9 @@ msgstr "Išjunkite ir vėl įjunkite skaitytuvą, palaukite, kol jis bus paruoš
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Išjunkite ir vėl įjunkite skaitytuvą, palaukite, kol jis bus paruoštas, tada pasirinkite Bandyti dar kartą."
 
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Norėdami pakeisti pasirinktus puslapius, perjunkite sąrašo rodinį."
 
@@ -10636,6 +11326,9 @@ msgstr "Sistemos šriftas"
 
 msgid "System print dialog…"
 msgstr "Sistemos spausdinimo dialogas…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10667,6 +11360,9 @@ msgstr "Skirtukų tvarka: lauką perkelkite rodyklėmis."
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: kitas taškas po žymekliu"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Lentelės langeliai turi priklausyti eilutei. Pataisykite lentelės žymas."
 
@@ -10693,6 +11389,9 @@ msgstr "Pažymėti turinį kaip {type}"
 
 msgid "Tag form fields"
 msgstr "Žymėti formos laukus"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "Žymos tipas"
@@ -10730,6 +11429,9 @@ msgstr "Pašalinti šį popieriaus dydį iš sąrašo"
 msgid "Task"
 msgstr "Užduotis"
 
+msgid "Tesseract"
+msgstr ""
+
 msgid "Test voice"
 msgstr "Išbandyti balsą"
 
@@ -10744,6 +11446,9 @@ msgstr "Teksto ir pridėtų elementų negalima naikinti su šiuo pasirinkimu."
 
 msgid "Text box"
 msgstr "Teksto laukelis"
+
+msgid "Text box actions"
+msgstr ""
 
 msgid "Text box width"
 msgstr ""
@@ -10881,6 +11586,9 @@ msgstr "Siauriausioje pusėje užlaida yra {} mm"
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Žymelės neturi kalbos: dokumente ji nenurodyta (Lang)"
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr "Integruotas variklis (gryna Rust)"
 
@@ -10945,6 +11653,18 @@ msgstr "Nukopijuoti komentarai didesni už šį puslapį; jie įdėti tokie, kok
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Nepavyko įrašyti pridedamos kopijos: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr "Numatytoji pasirenkamojo turinio konfigūracija (D) neturi Name"
 
@@ -10955,6 +11675,9 @@ msgid "The device's digital ID isn't available any more; start signing again to 
 msgstr "Įrenginio skaitmeninis ID nebepasiekiamas; pradėkite pasirašyti iš naujo, kad jis būtų parodytas."
 
 msgid "The display datum transformation is approximate."
+msgstr ""
+
+msgid "The dock does not allow that change to this panel"
 msgstr ""
 
 msgid "The Dock shows it the next time PdfCraft opens."
@@ -10977,6 +11700,9 @@ msgstr "Renkantis failą dokumentas pasikeitė, todėl pakeitimai nepritaikyti."
 
 msgid "The document changed while you were editing field properties."
 msgstr "Redaguojant lauko savybes dokumentas pasikeitė."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "Nepavyko paruošti dokumento"
@@ -11065,6 +11791,9 @@ msgstr "Dokumentas dabar atitinka {level}; įrašykite jį, kad išsaugotumėte 
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Dokumentą galima atverti be slaptažodžio; šis slaptažodis reikalingas apribojimams keisti. Jis pritaikomas įrašant dokumentą."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr "Dokumente nenurodyta kalba (Lang), jo žymose taip pat"
 
@@ -11103,6 +11832,9 @@ msgstr "Dokumento saugos nuostatos neleidžia spausdinti"
 
 msgid "The document's security settings don't allow this change"
 msgstr "Dokumento saugos nuostatos neleidžia atlikti šio pakeitimo"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr "Juodraštyje yra PDF priedų. Atverkite jį pašto programa, palaikančia .eml juodraščius; „Outlook.com“ sukurkite laišką ir patys pridėkite išsaugotus PDF failus."
@@ -11146,14 +11878,29 @@ msgstr "Nepavyko pakeisti lauko savybių."
 msgid "The field properties dialog is no longer open."
 msgstr "Lauko savybių dialogas jau užvertas."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "Lauko {name} nebėra."
 
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Laukus, kuriuos užrakino šis parašas ({names}), vėl bus galima keisti."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
 msgstr "Faile yra nuorodos XObject (Ref)"
+
+msgid "the file has no content"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
+msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
 msgstr "Failas užšifruotas, bet jo šifravimo žodyne nėra leidimų (P)"
@@ -11167,11 +11914,20 @@ msgstr "Failas yra PDF {}"
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr "Failas yra PDF {}, naujesnis, nei leidžia profilis"
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
 msgstr "Failo pabaigos įraše (trailer) nėra dokumento ID"
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr ""
+
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "pirmoji antraštė yra H{n}; antraščių lygiai neturi būti praleidžiami"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr "pirmosios eilutės numeris gali būti ne didesnis nei {max}"
@@ -11205,6 +11961,9 @@ msgstr "Formos paskirtis ir jos laukai (pavadinimai, tipai, tabuliatoriaus seka)
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "Jau nuskaitytos pirmosios pusės paliekamos kitų pusių perėjimui."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11302,11 +12061,20 @@ msgstr "Modulio žetonuose nėra skaitmeninio ID, kuriuo „PdfCraft“ galėtų
 msgid "the name is not a plain file name"
 msgstr "vardas nėra paprastas failo vardas"
 
+msgid "the new document could not be opened"
+msgstr ""
+
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "Naujame faile nebeliko nė vieno parašo ir nėra ankstesnės redakcijos, kurioje jis būtų."
 
 msgid "The newest {n} of {total} PDFs"
 msgstr "Naujausi PDF failai: {n} iš {total}"
+
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
 
 msgid "The objects are already aligned."
 msgstr "Objektai jau sulygiuoti."
@@ -11349,6 +12117,9 @@ msgstr "Išvesties paskirties profilis nėra išvesties (spausdintuvo) profilis"
 
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr "Išvesties profilis negali konvertuoti spalvos į CMYK ({})"
+
+msgid "The page can't be previewed"
+msgstr ""
 
 msgid "The page could not be separated: {error}"
 msgstr "Nepavyko atskirti puslapio spalvų: {error}"
@@ -11428,6 +12199,9 @@ msgstr "PDF/X išvesties paskirtis neturi įdėto profilio (DestOutputProfile)"
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr "PDF/X išvesties paskirtis neturi OutputConditionIdentifier"
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN siunčiamas tik kortelei; PdfCraft jo nesaugo."
 
@@ -11436,6 +12210,9 @@ msgstr "PIN kodas neteisingas."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "Nepavyko gauti „PKCS #11“ raktuose esančių skaitmeninių ID sąrašo: {e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr ""
 
 msgid "The preview could not be shown."
 msgstr "Nepavyko parodyti peržiūros."
@@ -11473,17 +12250,26 @@ msgstr "Spausdintuvas atmetė užklausą"
 msgid "The printer stopped the job"
 msgstr "Spausdintuvas sustabdė užduotį"
 
+msgid "The printer's paper sizes are still being read"
+msgstr ""
+
 msgid "The printer's reply couldn't be understood"
 msgstr "Spausdintuvo atsakymo nepavyko suprasti"
 
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "Teikėjo puslapis laiku negrįžo. Bandykite dar kartą."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "Pirminis tekstas sutrumpintas."
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "Pakartotinis skaitymas teksto nerado; esami žodžiai nepakeisti"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "Užtušavimas netelpa {page} puslapyje; puslapiai nepažymėti."
@@ -11752,6 +12538,9 @@ msgstr "Padalyti failai neapsaugoti: originalo saugumo nustatymai neperkeliami."
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr "Taškinė spalva {} turi alternatyvą, kurios dar negalima konvertuoti į CMYK"
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "Standartiniai šriftai negali atvaizduoti simbolio „{c}“ ({code}). Kol kas galima įvesti tik Vakarų Europos simbolius."
 
@@ -11760,6 +12549,9 @@ msgstr "Standartas, kurio reikia laikytis, ir kur eina failas"
 
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr "Standartinis struktūros tipas {} susietas su nestandartiniu tipu"
+
+msgid "The start number must be at least 1."
+msgstr ""
 
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr "Struktūros tipas {} nėra standartinis ir nesusietas su standartiniu tipu"
@@ -11833,6 +12625,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr "Rakto Trapped ir metaduomenų pdf:Trapped reikšmės nesutampa"
 
@@ -11866,6 +12661,30 @@ msgstr "Nepavyko gauti „Windows“ saugykloje esančių skaitmeninių ID sąra
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
 msgstr "XFA formai reikia dinaminio atvaizdavimo (dynamicRender)"
 
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
+msgstr ""
+
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
 msgstr "Spalvų erdvė {} neleidžiama: PDF/X-1a leidžia tik CMYK, pilkas ir taškines (spot) spalvas"
 
@@ -11898,6 +12717,9 @@ msgstr "nėra pritaikytinų konfidencialios informacijos šalinimo žymų"
 
 msgid "There is more than one PDF/X output intent"
 msgstr "Yra daugiau nei viena PDF/X išvesties paskirtis"
+
+msgid "There is no document to print."
+msgstr ""
 
 msgid "There is no folder to save the digital ID in."
 msgstr "Nėra aplanko skaitmeniniam ID įrašyti."
@@ -12070,11 +12892,20 @@ msgstr "Šis dokumentas dar nėra jokiame aplanke: pirmiausia jį įrašykite"
 msgid "This document isn't password-protected"
 msgstr "Šis dokumentas neapsaugotas slaptažodžiu"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
+msgid "This document's script is asking"
+msgstr "Šio dokumento scenarijus klausia"
+
 msgid "This drawing exceeds the snapping limit; only the first paths are used."
 msgstr "Brėžinys viršija pritraukimo ribą; naudojami tik pirmieji keliai."
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Šis laukas užrakintas. Atrakinkite jį, kad galėtumėte keisti savybes."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Šio lauko šriftas negali atvaizduoti simbolio „{c}“ ({code}), todėl „PdfCraft“ vietoj jo rodo ?. Reikšmė įrašoma, o kitos PDF žiūryklės pagal ją iš naujo atvaizduoja lauką."
@@ -12211,8 +13042,17 @@ msgstr "Šis spausdintuvas spausdina tik vienoje pusėje."
 msgid "This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…"
 msgstr "Šio spausdintuvo tvarkyklė neperima dvipusio spausdinimo nuostatų iš kitų programų, todėl taikoma jos nuostata. Pakeiskite ją skiltyje „Savybės“…"
 
+msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
+msgstr "Ši užklausa gauta iš dokumento, o ne iš PdfCraft. Slaptažodį įveskite tik tada, jei pasitikite šiuo dokumentu."
+
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "šio parašo negalima pašalinti atskirai"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr "Šis parašas naudoja trumpesnį nei 2048 bitų RSA raktą, kuris parašams nebelaikomas pakankamai stipriu. Parašas vis dar patvirtinamas, tačiau juo nereikėtų pasikliauti."
@@ -12271,8 +13111,14 @@ msgstr ""
 msgid "to"
 msgstr "iki"
 
+msgid "to (of {n})"
+msgstr ""
+
 msgid "To change locked fields, also set Locked to No."
 msgstr "Norėdami keisti užrakintus laukus, nustatykite „Užrakinta“ į „Ne“."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12319,6 +13165,9 @@ msgstr "Per daug langų šiam dokumentui"
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12336,6 +13185,9 @@ msgstr "Patarimas:"
 
 msgid "Top left"
 msgstr "Viršuje kairėje"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "Viršuje dešinėje"
@@ -12404,6 +13256,12 @@ msgstr "Paversti JPEG XL paveikslus atgal į JPEG, iš kurių jie sukurti"
 msgid "Turn off continuous scrolling"
 msgstr "Išjungti nepertraukiamą slinkimą"
 
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
+
 msgid "Turn on continuous scrolling"
 msgstr "Įjungti nepertraukiamą slinkimą"
 
@@ -12424,6 +13282,9 @@ msgstr "Prieš skaitant pasuka šonu ar aukštyn kojomis nuskaitytus puslapius s
 
 msgid "two cells would both be named {name}"
 msgstr "du langeliai būtų pavadinti {name}"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "Dviejų puslapių rodinys"
@@ -12549,6 +13410,9 @@ msgstr "Atsegti"
 msgid "Unpin from Home"
 msgstr "Atsegti nuo pradžios"
 
+msgid "Unpin tab"
+msgstr ""
+
 msgid "Unpin tool"
 msgstr "Atsegti įrankį"
 
@@ -12578,6 +13442,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "Nepalaikomi matavimo vienetai"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "Nepažymėtas turinys"
@@ -12782,6 +13649,9 @@ msgstr "patikra: galioja"
 msgid "validated: validity unknown"
 msgstr "patikra: galiojimas nežinomas"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "Galiojimo pabaiga"
 
@@ -12846,6 +13716,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -12972,6 +13845,9 @@ msgstr "Ko norite pasiekti (tvarka, išskirti, skaidyti, sujungti)"
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "Kur eina failas ir kas svarbu (dydis, kokybė, suderinamumas)"
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "Balta juodame fone"
 
@@ -13029,6 +13905,9 @@ msgstr "Šalinami žodžiai ar frazės"
 
 msgid "Work, Personal, a name…"
 msgstr "Darbas, Asmeninis, vardas…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "Darbo srities veiksenos"
@@ -13321,6 +14200,9 @@ msgstr "{label} (problemų: {n})"
 msgid "{label} failed: {e}"
 msgstr "Veiksmas {label} nepavyko: {e}"
 
+msgid "{list} and {last}"
+msgstr ""
+
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} MiB ({bytes} baitai)"
 
@@ -13345,17 +14227,35 @@ msgstr "{names} patvirtina šį dokumentą, o parašo šalinimas nėra pakeitima
 msgid "{name} (default)"
 msgstr "{name} (numatytasis)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (jūs)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "{name} nepavyko sujungti: {why}"
 
+msgid "{name} can't be copied into a grid: only text fields and check boxes with one export value can"
+msgstr ""
+
 msgid "{name} has no action"
 msgstr "{name} neturi veiksmo"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name} skirtas tik skaityti"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} per didelis žodžių sąrašui (leidžiama iki 1 MB)."
@@ -13371,6 +14271,12 @@ msgstr "{name}, {date} ir {time} tampa jūsų vardu, data ir laiku."
 
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: žiniatinklio versijoje paveikslėlius bus galima pasirinkti įdiegus jų failų pasirinkimą"
+
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
 
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: veiksmas {other} dar nepalaikomas"
@@ -13526,6 +14432,9 @@ msgstr "Puslapių: {n}, žymelių nėra"
 
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "Nepavyko ieškoti {n} puslapiuose; rezultatai neišsamūs."
+
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
 
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "{n} puslapiuose yra daugiau turinio, nei PdfCraft gali perskaityti, pirmasis – {page} puslapis: jų dalys nepiešiamos, o rasti ar nukopijuoti galima tik dalį jų teksto."

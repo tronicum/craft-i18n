@@ -205,6 +205,12 @@ msgstr "단추"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "클린룸 방식으로 개발된 Rust 기반 오픈 소스 PDF 응용 프로그램입니다. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -244,6 +250,9 @@ msgstr "문서는 페이지를 하나 이상 유지해야 함"
 msgid "A document needs at least one page: copy instead"
 msgstr "문서에는 페이지가 최소한 하나 있어야 합니다. 대신 복사하세요."
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "문서 타임스탬프는 파일 전체에 적용되며 누구의 서명도 아니므로 단독으로 제거할 수 없습니다."
 
@@ -259,6 +268,9 @@ msgstr "글꼴이 포함되어 있지 않습니다"
 msgid "A form field has additional actions"
 msgstr "양식 필드에 추가 동작이 있습니다"
 
+msgid "A form field has text that can't be kept yet."
+msgstr ""
+
 msgid "A form XObject is a transparency group"
 msgstr ""
 
@@ -268,16 +280,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +347,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "제목 표시줄이 있을 자리인 탭 왼쪽에 로고나 이름을 표시합니다. PdfCraft 기본 로고나 회사 로고를 쓸 수 있습니다."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +385,17 @@ msgstr "PNG 또는 SVG 파일입니다. PdfCraft를 시작할 때마다 이 위�
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "스크립트"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -382,6 +436,9 @@ msgstr ""
 msgid "A stream uses LZW compression"
 msgstr "스트림이 LZW 압축을 사용합니다"
 
+msgid "A string is longer than 32767 bytes"
+msgstr ""
+
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "요약은 표의 용도와 구조를 설명합니다. 각 표에 Summary 속성을 추가하세요."
 
@@ -393,6 +450,9 @@ msgstr "표의 행 수는 1~{max}개입니다"
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "여러 페이지에 걸친 표는 하나로 유지되며, 페이지가 시트 아래로 이어집니다."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr "{} 동작은 허용되지 않습니다"
@@ -436,6 +496,9 @@ msgstr ""
 msgid "Accept entire page"
 msgstr ""
 
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
+
 msgid "Accepted"
 msgstr "수락됨"
 
@@ -463,6 +526,9 @@ msgstr "접근성 권한 플래그가 설정되어 있습니다"
 msgid "Accessibility Report"
 msgstr "접근성 보고서"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -477,6 +543,12 @@ msgstr "Acrobat 7.0 이상(128비트 AES)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X 이상(256비트 AES)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "동작 이름:"
@@ -498,6 +570,9 @@ msgstr "실제 크기"
 
 msgid "Actual text"
 msgstr "실제 텍스트"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "파일마다 책갈피 추가"
@@ -582,6 +657,12 @@ msgstr "배경 추가"
 
 msgid "Add background…"
 msgstr "배경 추가…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
+
+msgid "Add Bates numbering to files…"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Bates 번호 매기기 추가…"
@@ -748,6 +829,12 @@ msgstr "스티커 메모 추가"
 msgid "Add strikethrough"
 msgstr "취소선 추가"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "텍스트 추가"
 
@@ -808,6 +895,9 @@ msgstr "두 번 이상 추가됨"
 msgid "Added text"
 msgstr "추가한 텍스트"
 
+msgid "Added text frame"
+msgstr ""
+
 msgid "Added the first {n} files in {folder}"
 msgstr "{folder}에서 처음 {n}개 파일을 추가했습니다"
 
@@ -854,6 +944,9 @@ msgid "Advanced…"
 msgstr "Advanced…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
+msgstr ""
+
+msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
 msgid "AI Assistant"
@@ -1015,13 +1108,22 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
+msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
 msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1052,6 +1154,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "다른 파일 대화 상자가 아직 열려 있습니다. 먼저 그 대화 상자를 마치세요."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1136,6 +1241,12 @@ msgstr "임의 마스크"
 msgid "Archive documents"
 msgstr "문서 보관"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1207,6 +1318,9 @@ msgstr "하나 이상의 서명이 유효하지 않습니다."
 
 msgid "At most"
 msgstr "최대"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr ""
@@ -1375,6 +1489,9 @@ msgstr "숫자 앞"
 msgid "Behind text and images"
 msgstr "텍스트와 이미지 뒤"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr ""
 
@@ -1414,6 +1531,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr ""
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "흰 바탕에 검은 글자"
 
@@ -1432,11 +1552,17 @@ msgstr "페이지 내용과 혼합"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "소책자"
 
 msgid "Booklet subset:"
 msgstr "소책자 인쇄 면:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "책갈피 옵션"
@@ -1477,6 +1603,9 @@ msgstr ""
 msgid "Bottom left"
 msgstr "왼쪽 아래"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "오른쪽 아래"
 
@@ -1492,6 +1621,9 @@ msgstr ""
 msgid "Box"
 msgstr "박스"
 
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
+
 msgid "Bring All to Front"
 msgstr "모두 앞으로 가져오기"
 
@@ -1506,6 +1638,9 @@ msgstr "자체 모델 사용(기본적으로 꺼져 있음)"
 
 msgid "Browser's print dialog"
 msgstr "브라우저 인쇄 대화 상자"
+
+msgid "Built-in"
+msgstr ""
 
 msgid "Bulleted list"
 msgstr "Bulleted list"
@@ -1528,6 +1663,12 @@ msgstr "단추 스타일:"
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "이름과 값이 같은 단추는 함께 선택됩니다"
 
+msgid "by"
+msgstr ""
+
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "표준 장치 공식을 사용하며, 프로파일은 적용되지 않습니다."
 
@@ -1540,8 +1681,14 @@ msgstr ""
 msgid "CAdES signature envelope"
 msgstr ""
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Calculation order"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "두 점으로 보정"
@@ -1555,6 +1702,9 @@ msgstr ""
 msgid "Callout"
 msgstr "설명선"
 
+msgid "Camera image"
+msgstr ""
+
 msgid "Can't be read: {e}"
 msgstr "읽을 수 없음: {e}"
 
@@ -1566,6 +1716,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "그리기 취소"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Cancel reverse sides"
@@ -1587,6 +1740,9 @@ msgstr "카드 드라이버(PKCS #11)"
 
 msgid "Card PIN"
 msgstr "카드 PIN"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "대/소문자 구분"
@@ -1626,6 +1782,12 @@ msgstr "인증서"
 
 msgid "Certificate authority"
 msgstr "인증 기관"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "저장할 때 인증서 암호화가 적용됩니다"
@@ -1698,6 +1860,9 @@ msgstr "키워드 변경"
 
 msgid "Change link properties"
 msgstr "링크 속성 변경"
+
+msgid "Change marked text"
+msgstr ""
 
 msgid "Change reading options"
 msgstr "읽기 옵션 변경"
@@ -1783,6 +1948,9 @@ msgstr "접근성 검사"
 msgid "Check for accessibility…"
 msgstr "접근성 검사…"
 
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
+
 msgid "Check for updates…"
 msgstr "업데이트 확인…"
 
@@ -1843,6 +2011,9 @@ msgstr ""
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "검사 옵션(모든 범주 32개 중 {on}개)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "페이지 확인 중…"
 
@@ -1867,6 +2038,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1884,6 +2058,9 @@ msgstr "내보낸 파일을 저장할 폴더 선택"
 
 msgid "Choose a folder for the extracted pages"
 msgstr "추출한 페이지를 저장할 폴더 선택"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "결과를 저장할 폴더 선택"
@@ -1905,6 +2082,9 @@ msgstr "레이아웃 선택:"
 
 msgid "Choose a logo"
 msgstr "로고 선택"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "PNG 또는 JPEG 이미지를 선택하세요(최대 4 MiB). 투명도는 유지됩니다."
@@ -1990,6 +2170,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "서명된 파일을 저장할 위치를 선택하세요. 선택하면 서비스가 서명합니다."
 
@@ -2006,6 +2189,9 @@ msgctxt "@plural"
 msgid "Cleaned up the scan on {n} page."
 msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2100,6 +2286,9 @@ msgstr ""
 msgid "Close file"
 msgstr "파일 닫기"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2150,6 +2339,9 @@ msgstr ""
 
 msgid "Code sent"
 msgstr "코드를 보냈습니다"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "모두 접기"
@@ -2211,11 +2403,20 @@ msgstr "열 너비"
 msgid "Column {n}"
 msgstr "열 {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "균등 배치"
 
 msgid "Comb of characters"
 msgstr "문자 빗살"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "파일 결합"
@@ -2253,6 +2454,9 @@ msgstr "주석 및 검토"
 msgid "Comment list"
 msgstr "주석 목록"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "주석 달기"
 
@@ -2273,6 +2477,9 @@ msgstr "주석 및 양식 필드"
 
 msgid "Comments and markups"
 msgstr "주석 및 마크업"
+
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
 
 msgid "Comments only"
 msgstr "주석만"
@@ -2469,6 +2676,9 @@ msgstr "{what}를 복사했습니다"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "복사 매수, 양면 인쇄 및 색상은 브라우저의 인쇄 대화 상자에서 선택합니다."
 
@@ -2490,11 +2700,23 @@ msgstr "먼저 주석을 복사하세요"
 msgid "Copy example"
 msgstr ""
 
+msgid "Copy field into grid"
+msgstr ""
+
 msgid "Copy Image"
 msgstr "이미지 복사"
 
 msgid "Copy Image in Original Format"
 msgstr "원본 형식으로 이미지 복사"
+
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
 
 msgid "Copy or cut pages first"
 msgstr "먼저 페이지를 복사하거나 잘라내세요"
@@ -2543,6 +2765,9 @@ msgstr ""
 
 msgid "Corrected scan"
 msgstr "보정된 스캔"
+
+msgid "Corrected text"
+msgstr ""
 
 msgid "Corrected text (Enter commits)"
 msgstr ""
@@ -2610,6 +2835,9 @@ msgstr "서명 이미지를 가져올 수 없습니다: {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "수정 버전 {n}을(를) 열 수 없습니다: {e}"
 
@@ -2626,6 +2854,9 @@ msgid "Couldn't open the signed version: {e}"
 msgstr "서명된 버전을 열 수 없습니다: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
+msgstr ""
+
+msgid "couldn't open {name}: {e}"
 msgstr ""
 
 msgid "Couldn't optimize the file"
@@ -2648,6 +2879,9 @@ msgstr ""
 
 msgid "Couldn't read {name}: {e}"
 msgstr "{name}을(를) 읽을 수 없습니다: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "{name}을(를) 복구할 수 없습니다: {e}"
@@ -2775,6 +3009,9 @@ msgstr "클립보드에서 PDF 만들기"
 msgid "Create PDF from file…"
 msgstr "파일에서 PDF 만들기…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "이미지로 PDF 만들기"
 
@@ -2832,6 +3069,9 @@ msgstr "작성 프로그램"
 msgid "Credit Cards"
 msgstr "신용 카드"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr "CRL 서명"
 
@@ -2878,6 +3118,9 @@ msgstr ""
 msgid "Cursor coordinates"
 msgstr ""
 
+msgid "Custom calculation script:"
+msgstr ""
+
 msgid "Custom Color"
 msgstr ""
 
@@ -2887,11 +3130,14 @@ msgstr "사용자 지정 글꼴"
 msgid "Custom page…"
 msgstr "사용자 지정 페이지…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr ""
 
 msgid "Custom scale"
-msgstr ""
+msgstr "사용자 지정 배율"
 
 msgid "Custom scale:"
 msgstr "사용자 지정 배율:"
@@ -2902,13 +3148,25 @@ msgstr "사용자 지정 선택"
 msgid "Custom size"
 msgstr "사용자 지정 크기"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "사용자 지정 스탬프는 웹에서 파일 선택 기능과 함께 제공될 예정입니다"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "사용자 지정 텍스트:"
 
 msgid "Custom theme"
+msgstr ""
+
+msgid "Custom zoom (%)"
 msgstr ""
 
 msgid "Custom:"
@@ -3105,6 +3363,9 @@ msgstr "페이지 삭제"
 msgid "Delete page {label}"
 msgstr "{label} 페이지 삭제"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "페이지 삭제"
 
@@ -3193,6 +3454,12 @@ msgstr "양식 필드 1개가 감지되었습니다"
 msgid "Detected {n} form fields"
 msgstr "양식 필드 {n}개가 감지되었습니다"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "장치 색상이 사용되지만 PDF/A 출력 의도가 없습니다"
 
@@ -3214,6 +3481,9 @@ msgstr "DeviceRGB를 사용하지만 PDF/A 출력 인텐트가 RGB 프로필이 
 msgid "Diagnostic details"
 msgstr "진단 세부 정보"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "디지털 ID"
 
@@ -3222,6 +3492,9 @@ msgstr "디지털 ID 암호"
 
 msgid "Digital ID required"
 msgstr "디지털 ID 필요"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr "디지털 서명"
@@ -3270,6 +3543,12 @@ msgstr "포함된 페이지 축소판 삭제"
 
 msgid "Discard embedded print settings"
 msgstr "포함된 인쇄 설정 삭제"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "숨겨진 레이어 콘텐츠 삭제"
@@ -3406,8 +3685,11 @@ msgstr "문서 타임스탬프"
 msgid "Document title is showing in title bar"
 msgstr "문서 제목이 제목 표시줄에 표시됩니다"
 
-msgid "Document: {name}"
+msgid "Document view"
 msgstr ""
+
+msgid "Document: {name}"
+msgstr "문서: {name}"
 
 msgid "Documents and view"
 msgstr "문서 및 보기"
@@ -3454,6 +3736,9 @@ msgstr ""
 msgid "Download with Ollama"
 msgstr ""
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "{name}을(를) 다운로드했습니다"
 
@@ -3482,6 +3767,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "다운샘플링"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI는 이미지를 다시 샘플링하지 않고 인쇄되는 페이지 크기를 정합니다."
@@ -3594,6 +3882,12 @@ msgstr "PDF 또는 폴더를 여기에 놓거나 직접 선택하세요."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "PDF, 이미지, 텍스트 파일 또는 폴더를 여기로 끌어다 놓거나 선택하세요."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "드롭다운 목록"
 
@@ -3632,6 +3926,9 @@ msgstr "페이지 복제 — 필드 이름 변경됨"
 
 msgid "Duplicate Tab"
 msgstr "탭 복제"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "템플릿에 따라 배치된 동적 XFA 양식: {pages}, {fields}."
@@ -3709,6 +4006,9 @@ msgstr "PDF 편집"
 msgid "Edit Action"
 msgstr "동작 편집"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "주석 편집"
 
@@ -3717,6 +4017,9 @@ msgstr "콘텐츠 편집"
 
 msgid "Edit content"
 msgstr "콘텐츠 편집"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "문서 JavaScript 편집"
@@ -3753,6 +4056,9 @@ msgstr "텍스트 편집…"
 
 msgid "Edit this PDF"
 msgstr "이 PDF 편집"
+
+msgid "Edit toolbar"
+msgstr ""
 
 msgid "Edit {field}'s formula"
 msgstr "Edit {field}'s formula"
@@ -3830,6 +4136,9 @@ msgstr "최종 엔터티"
 msgid "Endpoints"
 msgstr "끝점"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr ""
 
@@ -3899,6 +4208,9 @@ msgstr "결합을 허용하려면 권한 암호를 입력하세요"
 msgid "Enter token PIN"
 msgstr ""
 
+msgid "Enter valid page numbers"
+msgstr ""
+
 msgid "Entire page"
 msgstr "전체 페이지"
 
@@ -3920,6 +4232,9 @@ msgstr "오류"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr ""
@@ -4137,6 +4452,9 @@ msgstr "{name}을(를) 내보냈습니다"
 msgid "Exported {n} images"
 msgstr "이미지 {n}개를 내보냈습니다"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "내보내는 중… {d}/{t}"
 
@@ -4262,6 +4580,9 @@ msgstr "필드: {p} 페이지의 {field}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "재설정할 필드(쉼표로 구분, 비워 두면 모두)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "그림 {n}개 중 {i}{page}"
 
@@ -4303,6 +4624,9 @@ msgstr "{name}의 파일"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "PdfCraft에서 연 파일이 여기에 표시됩니다. PDF를 아무 곳에나 끌어다 놓으면 열립니다."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "채우기 및 서명"
@@ -4760,6 +5084,9 @@ msgstr "양식 채우기"
 msgid "Form fill-in and digital signatures"
 msgstr "양식 채우기 및 디지털 서명"
 
+msgid "Form mode"
+msgstr ""
+
 msgid "Form sent to {url} (HTTP {status})."
 msgstr ""
 
@@ -4821,6 +5148,9 @@ msgstr "색상 사용"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Finder에서 파일을 선택한 후 마우스 오른쪽 버튼 > 빠른 동작 > PdfCraft로 파일 결합을 선택하세요. 목록에 없으면 빠른 동작 > 사용자 설정에서 한 번 켜세요."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "From scanner…"
 
@@ -4848,10 +5178,16 @@ msgstr "Fronts scanned: {n}. Flip the stack so the last sheet is on top, reload 
 msgid "Full area"
 msgstr "Full area"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "전체 화면 모드"
 
 msgid "Full screen mode ({key}); Esc leaves it"
+msgstr ""
+
+msgid "Full screen mode with menu bar"
 msgstr ""
 
 msgid "Full-side strip"
@@ -4932,6 +5268,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "그룹 선택"
 
@@ -4977,6 +5316,9 @@ msgstr "JavaScript 동작 있음(M6에서 실행)"
 msgid "Header and footer"
 msgstr "머리글 및 바닥글"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "머리글 셀(TH)은 각 열이나 행에 무엇이 있는지 듣는 사람에게 알려 줍니다. 머리글 셀을 표시하세요."
 
@@ -5006,6 +5348,9 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "프린터에서 보류됨"
+
+msgid "Held for a capture"
+msgstr ""
 
 msgid "Help…"
 msgstr "도움말…"
@@ -5094,6 +5439,9 @@ msgstr "다음 값을 넘는 커버리지 강조"
 msgid "Highlight fields"
 msgstr "필드 강조 표시"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "강조 스타일:"
 
@@ -5123,6 +5471,9 @@ msgid "Home / End"
 msgstr "Home / End 키"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5188,6 +5539,9 @@ msgstr "이미지 및 텍스트(PDF로 변환)"
 msgid "Images on dark pages"
 msgstr ""
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5212,6 +5566,12 @@ msgstr "{name} 가져오기"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "데이터 가져오기는 웹에서 데이터 파일 선택 기능과 함께 제공될 예정입니다"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "여러 파일에서"
 
@@ -5226,6 +5586,9 @@ msgstr "LZW 인코딩 스트림을 Flate로 인코딩"
 
 msgid "In tab order"
 msgstr "탭 순서대로"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "이 파일에서"
@@ -5253,6 +5616,9 @@ msgstr "들여쓰기"
 
 msgid "Information"
 msgstr "정보"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "초기 보기"
@@ -5480,6 +5846,9 @@ msgstr "제거 후에도 문서에 남아 있어 변경을 취소했습니다"
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "항목 목록"
 
@@ -5495,6 +5864,9 @@ msgstr "대체 텍스트가 다른 요소의 대체 텍스트 안에 있어 읽�
 msgid "its alternate text, actual text or expansion has no language (Lang)"
 msgstr ""
 
+msgid "Its certificate chains to {} in the trust list “{}”."
+msgstr ""
+
 msgid "its ID is another Note's too"
 msgstr ""
 
@@ -5506,6 +5878,12 @@ msgstr "Its script also reads fields whose names it builds as it runs, so those 
 
 msgid "Its security settings don't allow copying pages"
 msgstr "보안 설정에서 페이지 복사를 허용하지 않습니다"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "1월"
@@ -5727,6 +6105,9 @@ msgstr "왼쪽 머리글 텍스트"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "제외: {names}"
 
@@ -5763,6 +6144,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "macOS처럼(더 굵은 획, 서브픽셀 배치)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "최대"
 
@@ -5775,11 +6159,20 @@ msgstr "선 색상"
 msgid "Line ending"
 msgstr "선 끝"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "선 불투명도"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "선 스타일:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "선 굵기"
@@ -5810,6 +6203,9 @@ msgstr "링크 모양"
 
 msgid "Link Properties"
 msgstr "링크 속성"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "링크 유형:"
@@ -5897,6 +6293,9 @@ msgstr "지금 고정"
 
 msgid "Lock your signature into the page?"
 msgstr "서명을 페이지에 고정하시겠습니까?"
+
+msgid "locked field"
+msgstr ""
 
 msgid "Logical Reading Order"
 msgstr "논리적 읽기 순서"
@@ -6052,6 +6451,9 @@ msgstr "페이지 범위 표시"
 msgid "Mark pages for redaction"
 msgstr "페이지 내용 제거 대상으로 표시"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr ""
 
@@ -6060,6 +6462,9 @@ msgstr "확인 표시 설정"
 
 msgid "Marked"
 msgstr "표시됨"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6116,6 +6521,9 @@ msgstr ""
 msgid "Measure area"
 msgstr "면적 측정"
 
+msgid "Measure diameter"
+msgstr ""
+
 msgid "Measure distance"
 msgstr "거리 측정"
 
@@ -6127,6 +6535,9 @@ msgstr ""
 
 msgid "Measure perimeter"
 msgstr "둘레 측정"
+
+msgid "Measure radius"
+msgstr ""
 
 msgid "Measured length"
 msgstr ""
@@ -6145,6 +6556,9 @@ msgstr "측정 스냅"
 
 msgid "Measuring tool"
 msgstr "측정 도구"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr ""
@@ -6172,6 +6586,12 @@ msgstr "데이터 파일 병합에는 데스크톱 앱이 필요합니다"
 
 msgid "metadata"
 msgstr "메타데이터"
+
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
 
 msgid "Metres"
 msgstr ""
@@ -6212,6 +6632,9 @@ msgstr ""
 
 msgid "Modern print"
 msgstr "현대 인쇄체"
+
+msgid "Modes"
+msgstr ""
 
 msgid "Modify page"
 msgstr "페이지 수정"
@@ -6327,6 +6750,9 @@ msgstr "태그를 뒤로 이동"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "그룹으로 이동"
 
@@ -6348,6 +6774,9 @@ msgstr "위로 이동"
 msgid "Moved page"
 msgstr "이동한 페이지"
 
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
+
 msgid "Moves only what must move"
 msgstr "Moves only what must move"
 
@@ -6368,6 +6797,9 @@ msgstr "여러 단어 또는 구문"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "배경을 페이지와 곱합니다. 흰색 영역에는 배경이 보이고 텍스트는 어둡게 유지됩니다."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N 또는 {row}는 행 번호, {col}은 열 번호, {seq}는 셀 번호입니다. 아무것도 없으면 행 번호가 끝에 붙습니다."
@@ -6470,6 +6902,12 @@ msgstr "새 파일:"
 
 msgid "New file: {name}"
 msgstr "새 파일: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "새 태그"
@@ -6583,7 +7021,7 @@ msgid "No errors: the structure follows the Arlington PDF Model."
 msgstr "오류 없음: 구조가 Arlington PDF 모델을 따릅니다."
 
 msgid "No field in this form calculates its value yet. Give a field a calculation on the Calculate tab of its properties, and it shows here."
-msgstr ""
+msgstr "이 양식에는 아직 계산식이 설정된 필드가 없습니다. 필드 속성의 계산 탭에서 계산식을 지정하면 여기에 표시됩니다."
 
 msgid "No field reads it"
 msgstr "No field reads it"
@@ -6602,6 +7040,9 @@ msgstr "페이지에서 참조하는 글꼴이 없습니다."
 
 msgid "No form fields were detected"
 msgstr "양식 필드가 감지되지 않았습니다"
+
+msgid "No free file name for {name}"
+msgstr ""
 
 msgid "No guide set has the shortcut {n}"
 msgstr ""
@@ -6695,6 +7136,9 @@ msgstr ""
 
 msgid "No preview"
 msgstr "미리 보기 없음"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "프린터를 찾을 수 없습니다. 프린터가 설치되어 있고 인쇄 스풀러가 실행 중인지 확인한 다음 인쇄를 다시 여세요."
@@ -6925,6 +7369,9 @@ msgstr "취소할 작업이 없습니다"
 msgid "nothing to undo"
 msgstr "실행 취소할 작업 없음"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "11월"
 
@@ -6947,10 +7394,16 @@ msgstr "페이지 번호 매기기"
 msgid "Number pages…"
 msgstr "페이지 번호 매기기…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Numbered list"
 
 msgid "OCR complete — no text recognized on this page."
+msgstr ""
+
+msgid "OCR options"
 msgstr ""
 
 msgid "OCR results rejected."
@@ -7082,6 +7535,9 @@ msgstr ""
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr ""
 
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
+
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "문서 소유자만 보안을 변경할 수 있습니다(권한 암호로 여세요)"
 
@@ -7093,6 +7549,9 @@ msgstr "페이지 콘텐츠만 변경됩니다: 원본 페이지의 링크, 주�
 
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "수신자만 각자 인증서의 개인 키로 문서를 열 수 있습니다."
+
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
 
 msgid "Open a document first"
 msgstr "먼저 문서를 열어 주세요"
@@ -7196,6 +7655,9 @@ msgstr "열어서 포함될 내용을 확인하세요"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr ""
 
@@ -7226,6 +7688,9 @@ msgstr "프린터 드라이버 기본 설정을 엽니다. 이 설정은 이 컴
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Optical resolution {x} × {y} dpi."
 
@@ -7250,6 +7715,9 @@ msgstr "스캔한 문서 최적화"
 msgid "Optimize scanned documents…"
 msgstr "스캔한 문서 최적화…"
 
+msgid "Optimizing"
+msgstr ""
+
 msgid "Optimizing… cleaning up"
 msgstr "최적화 중… 정리 중"
 
@@ -7261,6 +7729,12 @@ msgstr "최적화 중… 동일한 개체 병합 중"
 
 msgid "Optimizing… merging image fragments"
 msgstr "최적화 중… 이미지 조각 병합 중"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "최적화 중… 사용자 데이터 제거"
@@ -7306,6 +7780,9 @@ msgstr ""
 
 msgid "Original: replace pages"
 msgstr "원본: 페이지 교체"
+
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
 
 msgid "other changes"
 msgstr "기타 변경"
@@ -7364,6 +7841,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "출력 미리 보기"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "소유자 암호(제한이 적용되지 않음)"
 
@@ -7371,6 +7851,9 @@ msgid "Package: {name}"
 msgstr ""
 
 msgid "PAGE"
+msgstr ""
+
+msgid "Page actions"
 msgstr ""
 
 msgid "Page background"
@@ -7384,6 +7867,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "페이지 콘텐츠"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "페이지 콘텐츠"
@@ -7409,14 +7895,29 @@ msgstr "페이지 레이블"
 msgid "Page layout"
 msgstr "페이지 레이아웃"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "페이지 최대값: {n}%"
 
 msgid "Page navigation"
 msgstr "페이지 탐색"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "페이지 번호"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "페이지만"
@@ -7444,6 +7945,12 @@ msgstr "페이지 범위"
 
 msgid "Page Range Options"
 msgstr "페이지 범위 옵션"
+
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
 
 msgid "Page size"
 msgstr "페이지 크기"
@@ -7493,6 +8000,9 @@ msgstr "{n}/{total}페이지"
 msgid "Page {old} → Page {new}"
 msgstr "{old} 페이지 → {new} 페이지"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "배경을 추가한 뒤 {pages}페이지가 바뀌어서 자체 흰색 채우기가 꺼진 채로 남습니다. 흰 종이에서는 똑같이 보입니다."
 
@@ -7501,6 +8011,15 @@ msgstr "{pages}페이지에는 배경을 가리는 자체 흰색 채우기가 �
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "{page}페이지에는 PdfCraft가 읽을 수 있는 것보다 많은 내용이 있습니다. 일부가 그려지지 않으며, 텍스트는 일부만 찾거나 복사할 수 있습니다."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "{p}페이지"
@@ -7538,8 +8057,14 @@ msgstr "{p}페이지: 태그 없는 콘텐츠 항목 {n}개"
 msgid "Page {p}: {n} untagged content items"
 msgstr "{p}페이지: 태그 없는 콘텐츠 항목 {n}개"
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
 msgstr "{}페이지에 추가 동작이 있습니다"
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
+msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
 msgstr ""
@@ -7583,6 +8108,9 @@ msgstr ""
 msgid "Pages to Print"
 msgstr "인쇄할 페이지"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "텍스트를 읽을 수 없는 페이지: {n}. 해당 페이지의 일치 항목은 목록에 없습니다."
 
@@ -7593,6 +8121,9 @@ msgid "Pages with renderable text are left alone and reported as skipped"
 msgstr ""
 
 msgid "Pages without a TrimBox"
+msgstr ""
+
+msgid "Pages {pages}"
 msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -7634,6 +8165,9 @@ msgstr "Paragraph spacing"
 msgid "Part of"
 msgstr "소속"
 
+msgid "part of the content isn't drawn"
+msgstr ""
+
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "이 페이지의 일부가 표시되지 않습니다. 내용이 PdfCraft가 한 페이지에 그리는 최대치를 넘습니다."
 
@@ -7659,6 +8193,9 @@ msgid "Paste after"
 msgstr "뒤에 붙여넣기"
 
 msgid "Paste an OpenRouter key"
+msgstr ""
+
+msgid "Paste bookmarks"
 msgstr ""
 
 msgid "Paste comments"
@@ -7727,10 +8264,16 @@ msgstr "PDF, 이미지 및 텍스트"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, 이미지, 텍스트 및 Office 문서"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr ""
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
+msgstr ""
+
+msgid "PDF/A problems"
 msgstr ""
 
 msgid "PDF/A…"
@@ -7775,6 +8318,12 @@ msgstr "PdfCraft {c}은(는) 최신 버전입니다."
 msgid "PdfCraft {v} is available."
 msgstr "PdfCraft {v}을(를) 사용할 수 있습니다."
 
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
+
 msgid "PdfCraft's own"
 msgstr "PdfCraft 기본값"
 
@@ -7803,6 +8352,12 @@ msgid "Pick a tool in the quick bar, or type above."
 msgstr "빠른 도구 모음에서 도구를 선택하거나 위에 입력하세요."
 
 msgid "Pick page position"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
 msgstr ""
 
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
@@ -7837,6 +8392,9 @@ msgstr "도구 고정…"
 
 msgid "Pin folder to Home…"
 msgstr "홈에 폴더 고정…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "홈에 고정"
@@ -7960,6 +8518,9 @@ msgstr "배포 준비"
 
 msgid "Prepare for distribution…"
 msgstr "배포 준비…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr ""
@@ -8229,6 +8790,12 @@ msgstr ""
 msgid "Re-OCR this region"
 msgstr ""
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "암호 재입력"
 
@@ -8286,6 +8853,9 @@ msgstr ""
 msgid "Reading preferences…"
 msgstr ""
 
+msgid "Reading the drawing for snapping…"
+msgstr ""
+
 msgid "Reading the printer's settings…"
 msgstr "Reading the printer's settings…"
 
@@ -8306,6 +8876,9 @@ msgstr "Reads {name}, which calculates later, so it shows an old value."
 
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Reads {name}, which the form doesn't have, so it gets no value there."
+
+msgid "Real distance"
+msgstr ""
 
 msgid "Real length"
 msgstr ""
@@ -8373,6 +8946,9 @@ msgstr "파일 1개에서 단어 {w}개를 인식했습니다"
 msgid "Recognized {w} words in {n} files"
 msgstr "파일 {n}개에서 단어 {w}개를 인식했습니다"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "텍스트 인식 중… 파일 {d}/{t}"
 
@@ -8408,6 +8984,9 @@ msgstr "페이지 내용 제거 대상 표시…"
 
 msgid "Redact text and images"
 msgstr "텍스트·이미지 제거 대상 표시"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "제거 영역 채우기 색:"
@@ -8550,6 +9129,9 @@ msgstr "자르기 제거"
 msgid "Remove crop"
 msgstr "자르기 제거"
 
+msgid "Remove from group"
+msgstr ""
+
 msgid "Remove from hotbar"
 msgstr ""
 
@@ -8591,6 +9173,9 @@ msgstr "제거 대상 표시 삭제"
 
 msgid "Remove saved {what}"
 msgstr "저장된 {what} 제거"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "보안 제거"
@@ -8653,7 +9238,7 @@ msgid "Remove {n} pages"
 msgstr "페이지 {n}개 제거"
 
 msgid "Remove {standard} identification"
-msgstr ""
+msgstr "{standard} 식별 정보 제거"
 
 msgid "removed"
 msgstr ""
@@ -8748,6 +9333,9 @@ msgstr "이미지 교체"
 msgid "Replace Image…"
 msgstr "이미지 교체…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "페이지 바꾸기"
 
@@ -8794,6 +9382,9 @@ msgstr "교체 내용: {name}의 페이지"
 
 msgid "Replaces the existing one on those pages."
 msgstr "해당 페이지의 기존 항목을 대체합니다."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "바꾸기…"
@@ -8850,7 +9441,7 @@ msgid "Reset to printer defaults"
 msgstr "프린터 기본값으로 재설정"
 
 msgid "Reshape comment"
-msgstr ""
+msgstr "주석 모양 변경"
 
 msgid "Resize comment"
 msgstr "주석 크기 조정"
@@ -8965,6 +9556,9 @@ msgstr "오른쪽 바닥글 텍스트"
 
 msgid "Right Header Text"
 msgstr "오른쪽 머리글 텍스트"
+
+msgid "Right margin"
+msgstr ""
 
 msgid "Right to left (RTL)"
 msgstr ""
@@ -9084,6 +9678,9 @@ msgid "Rule Name"
 msgstr "규칙 이름"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9219,8 +9816,14 @@ msgstr "첨부 파일 저장…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "닫기 전에 “{name}”의 변경 사항을 저장하시겠습니까?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "변경 내용을 저장할까요?"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr ""
@@ -9300,8 +9903,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "측정값이 저장되었습니다."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "저장된 설정"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "인쇄 준비가 완료된 PDF를 {path}에 저장했습니다"
@@ -9516,8 +10125,14 @@ msgstr "주석 검색"
 msgid "Search complete."
 msgstr ""
 
+msgid "Search for"
+msgstr ""
+
 msgid "Search panel"
 msgstr "검색 패널"
+
+msgid "Search printers"
+msgstr ""
 
 msgid "Search results"
 msgstr "검색 결과"
@@ -9630,6 +10245,9 @@ msgstr "형식 카테고리 선택:"
 msgid "Select Icon"
 msgstr "아이콘 선택"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "{label} 페이지 선택"
 
@@ -9644,6 +10262,9 @@ msgstr "먼저 텍스트, 텍스트 상자 또는 이미지를 선택하세요"
 
 msgid "Select the items to remove from this document."
 msgstr "이 문서에서 제거할 항목을 선택하세요."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "추출, 인쇄 또는 삭제할 수 있도록 일치 항목이 있는 {n}개 페이지 선택"
@@ -9669,6 +10290,15 @@ msgstr "선택 영역 ({page}페이지, {size})"
 msgid "Selected image files: {count}"
 msgstr "선택한 이미지 파일: {count}개"
 
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
+
 msgid "Selected points: {n}"
 msgstr ""
 
@@ -9676,6 +10306,9 @@ msgid "Selected unit"
 msgstr ""
 
 msgid "Selecting a result applies this query to the destination’s Find."
+msgstr ""
+
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
 msgid "Self-signed"
@@ -9742,6 +10375,9 @@ msgstr ""
 msgid "Separating page {n}…"
 msgstr "{n}페이지 분판 중…"
 
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
+
 msgid "Separator style:"
 msgstr "구분 기호 스타일:"
 
@@ -9781,7 +10417,7 @@ msgid "Set bookmark destination"
 msgstr "책갈피 대상 설정"
 
 msgid "Set calculation order"
-msgstr ""
+msgstr "계산 순서 설정"
 
 msgid "Set document title"
 msgstr "문서 제목 설정"
@@ -10002,6 +10638,9 @@ msgstr "암호 표시"
 msgid "Show Report"
 msgstr "보고서 표시"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "템플릿 {name} 표시"
 
@@ -10086,6 +10725,9 @@ msgstr "서명"
 msgid "signature"
 msgstr "서명"
 
+msgid "Signature actions"
+msgstr ""
+
 msgid "Signature added. Others can move it until it's locked."
 msgstr "서명이 추가되었습니다. 고정하기 전까지 다른 사람이 이동할 수 있습니다."
 
@@ -10115,6 +10757,12 @@ msgstr "서명이 페이지에 고정되었습니다."
 
 msgid "Signature panel"
 msgstr "서명 패널"
+
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
 
 msgid "Signature valid"
 msgstr "서명 유효"
@@ -10233,6 +10881,9 @@ msgstr "단일 연속 페이지"
 msgid "Single word or phrase"
 msgstr "단어 또는 구문 하나"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr ""
 
@@ -10294,6 +10945,9 @@ msgstr ""
 msgid "Snapping"
 msgstr "스냅"
 
+msgid "Snapshot area"
+msgstr ""
+
 msgid "Social Security Number"
 msgstr "사회 보장 번호"
 
@@ -10317,6 +10971,9 @@ msgstr "일부 책갈피는 여기에 표시되지 않습니다. 패널에 나�
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "일부 콘텐츠는 안전하게 분류할 수 없어 개수에 그대로 포함되었습니다."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Some names are built as it runs"
@@ -10361,6 +11018,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "두 단락에 걸쳐 있음"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr ""
 
@@ -10379,6 +11039,9 @@ msgstr "맞춤법 표시는 문서를 변경하지 않습니다. 밑줄 친 단�
 msgid "Spelling suggestions"
 msgstr "맞춤법 제안"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "문서 분할"
 
@@ -10393,6 +11056,9 @@ msgstr "파일로 분할…"
 
 msgid "Split right"
 msgstr "오른쪽으로 분할"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr ""
@@ -10468,8 +11134,14 @@ msgstr "시작"
 msgid "Start Checking"
 msgstr "검사 시작"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "시작 페이지 번호"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "단계"
@@ -10510,16 +11182,25 @@ msgstr "JPEG 이미지를 JPEG XL로 저장(더 작고 되돌릴 수 있음, JPE
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr ""
 
 msgid "Straighten skewed scans"
 msgstr "기울어진 스캔 바로잡기"
 
+msgid "Straighten skewed text lines"
+msgstr ""
+
 msgid "Straighten the page"
 msgstr "Straighten the page"
 
 msgid "Straightens skewed text lines before reading"
+msgstr ""
+
+msgid "Strategy"
 msgstr ""
 
 msgid "Strength: {s}"
@@ -10572,6 +11253,9 @@ msgstr ""
 msgid "Success"
 msgstr "성공"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "수정 제안"
 
@@ -10596,6 +11280,9 @@ msgstr ""
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10614,6 +11301,9 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "가져올 페이지를 바꾸려면 목록 보기로 전환하세요."
 
@@ -10628,6 +11318,9 @@ msgstr "시스템 글꼴"
 
 msgid "System print dialog…"
 msgstr "시스템 인쇄 대화 상자…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10659,6 +11352,9 @@ msgstr "탭 순서: 필드의 화살표로 필드를 이동하세요."
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: 포인터 아래의 다음 대상"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "표 셀은 행에 속해야 합니다. 표의 태그를 수정하세요."
 
@@ -10685,6 +11381,9 @@ msgstr ""
 
 msgid "Tag form fields"
 msgstr "양식 필드 태그 지정"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "태그 유형"
@@ -10722,6 +11421,9 @@ msgstr "목록에서 이 용지 크기 제거"
 msgid "Task"
 msgstr ""
 
+msgid "Tesseract"
+msgstr ""
+
 msgid "Test voice"
 msgstr ""
 
@@ -10736,6 +11438,9 @@ msgstr "이 선택 항목으로는 텍스트와 추가된 항목을 삭제할 �
 
 msgid "Text box"
 msgstr "텍스트 상자"
+
+msgid "Text box actions"
+msgstr ""
 
 msgid "Text box width"
 msgstr ""
@@ -10873,13 +11578,16 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr ""
 
 msgctxt "@plural"
 msgid "The calculation order has {n} entry that calculates nothing. Fix order removes it."
 msgid_plural "The calculation order has {n} entries that calculate nothing. Fix order removes them."
-msgstr[0] ""
+msgstr[0] "계산하지 않는 항목이 {n}개 있습니다. 순서 수정을 실행하면 제거됩니다."
 
 msgid "The catalog has no metadata stream (XMP)"
 msgstr ""
@@ -10894,7 +11602,7 @@ msgid "The certificate of {} does not allow this many CA certificates below it (
 msgstr "{}의 인증서는 그 아래에 이만큼의 CA 인증서를 허용하지 않으므로(경로 길이) {}을(를) 보증하는 데 사용되지 않습니다."
 
 msgid "The certificate of {} has critical extensions PdfCraft does not recognize, so it is not used to vouch for {}."
-msgstr ""
+msgstr "{}의 인증서에 PdfCraft가 인식하지 못하는 중요 확장이 있으므로 {}의 신뢰성을 보증하는 데 사용하지 않습니다."
 
 msgid "The certificate of {} is not a CA certificate that may issue certificates, so it is not used to vouch for {}."
 msgstr "{}의 인증서는 인증서를 발급할 수 있는 CA 인증서가 아니므로 {}을(를) 보증하는 데 사용되지 않습니다."
@@ -10935,6 +11643,18 @@ msgstr "복사한 주석이 이 페이지보다 큽니다. 그대로 배치했�
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "첨부할 사본을 쓸 수 없습니다: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10945,6 +11665,9 @@ msgid "The device's digital ID isn't available any more; start signing again to 
 msgstr ""
 
 msgid "The display datum transformation is approximate."
+msgstr ""
+
+msgid "The dock does not allow that change to this panel"
 msgstr ""
 
 msgid "The Dock shows it the next time PdfCraft opens."
@@ -10967,6 +11690,9 @@ msgstr "파일을 선택하는 동안 문서가 변경되어 아무것도 변경
 
 msgid "The document changed while you were editing field properties."
 msgstr "필드 속성을 편집하는 동안 문서가 변경되었습니다."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "문서를 준비할 수 없습니다"
@@ -11055,6 +11781,9 @@ msgstr "문서가 이제 {level}을(를) 준수합니다. 변경 내용을 유�
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "문서는 암호 없이 열리며 이 암호는 제한을 변경할 때 필요합니다. 저장할 때 적용됩니다."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11093,6 +11822,9 @@ msgstr "The document's security settings don't allow printing"
 
 msgid "The document's security settings don't allow this change"
 msgstr "문서의 보안 설정에서 이 변경을 허용하지 않습니다"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr ""
@@ -11136,13 +11868,28 @@ msgstr "필드 속성을 변경할 수 없습니다."
 msgid "The field properties dialog is no longer open."
 msgstr "필드 속성 대화 상자가 더 이상 열려 있지 않습니다."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "{name} 필드가 더 이상 존재하지 않습니다."
 
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "이 서명이 잠근 필드({names})를 다시 변경할 수 있게 됩니다."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "the file has no content"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11157,11 +11904,20 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
+msgstr ""
+
+msgid "the files come to more than {n} MB at {name}"
 msgstr ""
 
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "첫 제목이 H{n}입니다. 제목 수준을 건너뛰면 안 됩니다"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr "첫 행 번호는 최대 {max}입니다"
@@ -11195,6 +11951,9 @@ msgstr ""
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "The fronts already scanned are kept for the reverse-side pass."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11292,11 +12051,20 @@ msgstr ""
 msgid "the name is not a plain file name"
 msgstr "이름이 일반 파일 이름이 아닙니다"
 
+msgid "the new document could not be opened"
+msgstr ""
+
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "새 파일에는 남은 서명도, 서명을 담은 이전 개정판도 없습니다."
 
 msgid "The newest {n} of {total} PDFs"
 msgstr "전체 {total}개 PDF 중 최신 {n}개"
+
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
 
 msgid "The objects are already aligned."
 msgstr ""
@@ -11338,6 +12106,9 @@ msgid "The output intent's profile isn't an output (printer) profile"
 msgstr ""
 
 msgid "The output profile can't convert colour to CMYK ({})"
+msgstr ""
+
+msgid "The page can't be previewed"
 msgstr ""
 
 msgid "The page could not be separated: {error}"
@@ -11418,6 +12189,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN은 카드로만 전달되며 PdfCraft는 저장하지 않습니다."
 
@@ -11425,6 +12199,9 @@ msgid "The PIN is incorrect."
 msgstr "PIN 번호가 올바르지 않습니다."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
+msgstr ""
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
 msgstr ""
 
 msgid "The preview could not be shown."
@@ -11463,16 +12240,25 @@ msgstr "프린터가 요청을 거부했습니다"
 msgid "The printer stopped the job"
 msgstr "프린터가 작업을 중지했습니다"
 
+msgid "The printer's paper sizes are still being read"
+msgstr ""
+
 msgid "The printer's reply couldn't be understood"
 msgstr "프린터의 응답을 이해할 수 없습니다"
 
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "공급자 페이지가 제때 돌아오지 않았습니다. 다시 시도하세요."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr ""
 
 msgid "The re-read found no text; the existing words are unchanged"
+msgstr ""
+
+msgid "The re-read was cancelled; the words are unchanged"
 msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
@@ -11662,13 +12448,13 @@ msgid "The signature's byte range does not match the file."
 msgstr "서명의 바이트 범위가 파일과 일치하지 않습니다."
 
 msgid "The signature's signed attributes have no content type, which CMS requires; it was read anyway."
-msgstr ""
+msgstr "이 서명의 서명된 속성에는 CMS에서 요구하는 콘텐츠 유형이 없지만, 해당 서명은 읽었습니다."
 
 msgid "The signature's signed attributes have no message digest, so the signature does not cover the document."
-msgstr ""
+msgstr "이 서명의 서명된 속성에는 메시지 다이제스트가 없어 문서 내용이 서명의 검증 대상에 포함되지 않습니다."
 
 msgid "The signature's signed attributes name a content type other than data, so it is not a signature of the document."
-msgstr ""
+msgstr "이 서명의 서명된 속성에는 데이터가 아닌 콘텐츠 유형이 지정되어 있어 문서에 대한 서명이 아닙니다."
 
 msgid "The signature's timestamp token could not be verified ({})."
 msgstr "서명의 타임스탬프 토큰을 검증할 수 없습니다({})."
@@ -11742,6 +12528,9 @@ msgstr ""
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "표준 글꼴이 “{c}”({code})를 그릴 수 없습니다. 현재는 서유럽 문자만 텍스트로 추가할 수 있습니다."
 
@@ -11749,6 +12538,9 @@ msgid "The standard it must meet and where the file goes"
 msgstr ""
 
 msgid "The standard structure type {} is mapped to a type that isn't standard"
+msgstr ""
+
+msgid "The start number must be at least 1."
 msgstr ""
 
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
@@ -11776,7 +12568,7 @@ msgid "The text's own font can't show {chars}, so the edited text is set in {fon
 msgstr ""
 
 msgid "The timestamp authority's certificate is not issued for time stamping."
-msgstr ""
+msgstr "타임스탬프 발급 기관의 인증서는 타임스탬프 발급 용도로 발급되지 않았습니다."
 
 msgid "The timestamp authority's certificate was not valid at the time of timestamping."
 msgstr "타임스탬프 기관의 인증서는 타임스탬프 시점에 유효하지 않았습니다."
@@ -11823,6 +12615,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11856,6 +12651,30 @@ msgstr "Windows 저장소의 디지털 ID를 나열할 수 없습니다: {e}"
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
 msgstr ""
 
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
+msgstr ""
+
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
 msgstr ""
 
@@ -11887,6 +12706,9 @@ msgid "there are no redaction marks to apply"
 msgstr "적용할 제거 대상 표시가 없음"
 
 msgid "There is more than one PDF/X output intent"
+msgstr ""
+
+msgid "There is no document to print."
 msgstr ""
 
 msgid "There is no folder to save the digital ID in."
@@ -12060,11 +12882,20 @@ msgstr "이 문서는 아직 폴더에 없습니다: 먼저 저장하세요"
 msgid "This document isn't password-protected"
 msgstr "이 문서는 암호로 보호되어 있지 않습니다"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
+msgid "This document's script is asking"
+msgstr "이 문서의 스크립트가 묻고 있습니다"
+
 msgid "This drawing exceeds the snapping limit; only the first paths are used."
 msgstr "이 도면은 스냅 한도를 초과하여 처음 경로만 사용됩니다."
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "이 필드는 잠겨 있습니다. 속성을 변경하려면 잠금을 해제하세요."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "이 필드의 글꼴은 “{c}”({code})를 그릴 수 없어 PdfCraft가 그 자리에 ?를 표시합니다. 값은 저장되며 다른 PDF 뷰어에서 이를 기준으로 필드를 다시 그립니다."
@@ -12201,11 +13032,20 @@ msgstr "이 프린터는 단면 인쇄만 지원합니다."
 msgid "This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…"
 msgstr "이 프린터의 드라이버는 다른 프로그램의 양면 인쇄 설정을 받지 않으므로 자체 설정이 적용됩니다. 변경하려면 속성…"
 
+msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
+msgstr "이 요청은 PdfCraft가 아니라 문서에서 온 것입니다. 이 문서를 신뢰하는 경우에만 암호를 입력하세요."
+
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "이 서명은 단독으로 제거할 수 없습니다"
 
-msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
 msgstr ""
+
+msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
+msgstr "이 서명은 2048비트보다 짧은 RSA 키를 사용합니다. 이러한 키는 더 이상 서명에 충분히 안전한 것으로 간주되지 않습니다. 유효성 검사를 통과하더라도 이 서명을 신뢰해서는 안 됩니다."
 
 msgid "This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on."
 msgstr "이 서명은 더 이상 디지털 서명에 권장되지 않는 기존 160비트 해시 알고리즘 RIPEMD-160을 사용합니다. 유효성 검사를 통과하더라도 이 서명을 신뢰해서는 안 됩니다."
@@ -12261,8 +13101,14 @@ msgstr ""
 msgid "to"
 msgstr "~"
 
+msgid "to (of {n})"
+msgstr ""
+
 msgid "To change locked fields, also set Locked to No."
 msgstr "잠긴 필드를 변경하려면 잠금도 '아니요'로 설정하세요."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12309,6 +13155,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12326,6 +13175,9 @@ msgstr "도구 설명:"
 
 msgid "Top left"
 msgstr "왼쪽 위"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "오른쪽 위"
@@ -12394,6 +13246,12 @@ msgstr "JPEG XL 이미지를 원래의 JPEG로 되돌리기"
 msgid "Turn off continuous scrolling"
 msgstr "연속 스크롤 끄기"
 
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
+
 msgid "Turn on continuous scrolling"
 msgstr "연속 스크롤 켜기"
 
@@ -12414,6 +13272,9 @@ msgstr ""
 
 msgid "two cells would both be named {name}"
 msgstr "두 셀의 이름이 모두 {name}이(가) 됩니다"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "두 페이지 보기"
@@ -12539,6 +13400,9 @@ msgstr "고정 해제"
 msgid "Unpin from Home"
 msgstr "홈에서 고정 해제"
 
+msgid "Unpin tab"
+msgstr ""
+
 msgid "Unpin tool"
 msgstr "도구 고정 해제"
 
@@ -12568,6 +13432,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "지원되지 않는 측정값"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "태그가 없는 콘텐츠"
@@ -12772,6 +13639,9 @@ msgstr "검증 결과: 유효함"
 msgid "validated: validity unknown"
 msgstr "검증 결과: 유효성 알 수 없음"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "유효 기간 종료"
 
@@ -12836,6 +13706,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -12962,6 +13835,9 @@ msgstr ""
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr ""
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "검은 바탕에 흰 글자"
 
@@ -13019,6 +13895,9 @@ msgstr "민감 정보를 제거할 단어 또는 구문"
 
 msgid "Work, Personal, a name…"
 msgstr "업무, 개인, 이름…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "작업 영역 모드"
@@ -13172,7 +14051,7 @@ msgstr[0] ""
 msgctxt "@plural"
 msgid "{fields} is missing from the order saved in the PDF, so other PDF viewers may not calculate it."
 msgid_plural "{fields} are missing from the order saved in the PDF, so other PDF viewers may not calculate them."
-msgstr[0] ""
+msgstr[0] "{fields} 필드가 PDF에 저장된 계산 순서에서 빠져 있어 다른 PDF 뷰어에서 계산되지 않을 수 있습니다."
 
 msgctxt "@plural"
 msgid "{fields} is missing"
@@ -13185,12 +14064,12 @@ msgstr "{fields} read each other"
 msgctxt "@plural"
 msgid "{fields} reads it"
 msgid_plural "{fields} read it"
-msgstr[0] ""
+msgstr[0] "{fields} 필드가 이 값을 참조합니다"
 
 msgctxt "@plural"
 msgid "{field} calculates before {fields}, which it reads."
 msgid_plural "{field} calculates before {fields}, which it reads."
-msgstr[0] ""
+msgstr[0] "{field} 필드가 참조하는 {fields} 필드보다 먼저 계산됩니다."
 
 msgid "{field} reads fields named as it runs"
 msgstr "{field} reads fields named as it runs"
@@ -13299,6 +14178,9 @@ msgstr "{label} (문제 {n}개)"
 msgid "{label} failed: {e}"
 msgstr "{label} 실패: {e}"
 
+msgid "{list} and {last}"
+msgstr ""
+
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr ""
 
@@ -13323,17 +14205,35 @@ msgstr "{names}이(가) 이 문서를 인증하며, 서명 제거는 해당 인�
 msgid "{name} (default)"
 msgstr "{name} (기본)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (나)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "{name}은(는) 결합할 수 없습니다: {why}"
 
+msgid "{name} can't be copied into a grid: only text fields and check boxes with one export value can"
+msgstr ""
+
 msgid "{name} has no action"
 msgstr "{name}에는 작업이 없습니다"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name}은(는) 읽기 전용입니다"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name}은(는) 단어 목록으로 사용하기에 너무 큽니다(최대 1 MB)."
@@ -13350,6 +14250,12 @@ msgstr "{name}, {date}, {time}은(는) 이름, 날짜, 시간으로 바뀝니다
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: 이미지 선택은 웹에서 파일 선택 기능과 함께 제공될 예정입니다"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: {other} 작업은 아직 지원되지 않습니다"
 
@@ -13362,7 +14268,7 @@ msgstr "{name}_서명없음.pdf"
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
 msgid_plural "{n} calculations now use the new name."
-msgstr[0] ""
+msgstr[0] "계산식 {n}개가 새 이름을 사용합니다."
 
 msgctxt "@plural"
 msgid "{n} comment"
@@ -13386,7 +14292,7 @@ msgstr[0] "필드 이름 {n}개가 앞선 파일과 충돌하여 이름이 바�
 msgctxt "@plural"
 msgid "{n} field shows an old value"
 msgid_plural "{n} fields show old values"
-msgstr[0] ""
+msgstr[0] "필드 {n}개에 이전 값이 표시됩니다"
 
 msgid "{n} fields selected"
 msgstr "필드 {n}개 선택됨"
@@ -13448,7 +14354,7 @@ msgstr "측정값 {n}개가 지원되지 않는 형식을 사용하여 제외됩
 msgctxt "@plural"
 msgid "{n} more field calculates too early."
 msgid_plural "{n} more fields calculate too early."
-msgstr[0] ""
+msgstr[0] "추가로 필드 {n}개가 너무 일찍 계산됩니다."
 
 msgctxt "@plural"
 msgid "{n} more formula reads a missing field."
@@ -13475,6 +14381,9 @@ msgid "{n} pages and no bookmarks"
 msgstr "{n}페이지, 책갈피 없음"
 
 msgid "{n} pages could not be searched; results are incomplete."
+msgstr ""
+
+msgid "{n} pages have render warnings, page {page} first: {what}."
 msgstr ""
 
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
